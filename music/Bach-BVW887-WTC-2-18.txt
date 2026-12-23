@@ -143,6 +143,12 @@ bpb            4
 42 R1  0b     rC9   C9    s2B   0     rC9   C9    B7
 42 L1  q9d r4 q9 r4 q7 r4 q7 r4 q9 r4 q9 r4 q4 r4 q4 r4
 
+43 R1  0d r7 9 B  Ch B 9d s24b   24  r74 0a
+43 L1  q9d B C r2 4    qC B    9 7 9 B 5 4 2 pC B
+
+44 R1  0b     r9C   A2   91    0     92    A7    74
+44 L1  p9d q9 p9 q9 7 r4 q7 r4 q5 r2 q5 r2 q4 r1 q4 r1
+
 line 1 of last page is 36-38
 
 do re fa sol la
