@@ -68,16 +68,21 @@ And we can just use the multiply sign too if there's a divisor
             1 2 3 4     5   4 3   5
  1 R2  O/2 4A C E F*3/4 H/8 F E/2 J
 
-                            6   7   8
- 2 R1  O*2             O/2 4H   J   L
-       1    4    5 4 3 2 3  2 1 3 4 3  2
+                             6   7   8
+ 2 R1  O*2              O/2 4H   J   L
+       1    4     5 4 3 2 3  2 1 3 4 3  2
  2 R2  4C/2 H*3/4 J H F E F  E C A C A 3L
 
         9      0   9  8    0  6  9     0   9
  3 R1  5A3/4   C/8 A 4L/2 5E 4J 5C*3/4 E/4 C A
-        1     4        5   4   3 4     2
- 3 R2  3J/2  4G       H3/2 G/4 E G/2   C
+        1             5          4   3 4     2
+ 3 R2  3J/2  4G       H*3/2      G/4 E G/2   C
 ```
 
 If this was to be properly shown, pitch classes would have double width and double height than octaves and durations, to make alignments (pretty printing) clearer.
 
+How would guitar chords look in the new tnote?
+
+For drums, one line for bass, one for snare, one for high hat with modifiers, one for crash and ride, one for Tom's unless the fills very involved
+
+Tablatures could just be digitations with an extra digit, one of them representing the finger, the other the string.

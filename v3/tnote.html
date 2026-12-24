@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tnote</title>
+<style>
+   :root {
+      --paper: #fbf8f2;
+      --ink: #1f1c18;
+      --muted: #8c857a;
+      --faint: #e6dfd2;
+      --tie: #b4532a;
+      --left: #6b7f3a;
+      --right: #3c6e8f;
+      --small: 14px;
+      --big: 28px;            /* pitch classes: double size */
+      --o1: #b3261e; --o2: #c8641a; --o3: #b8901a; --o4: #3d8b47;
+      --o5: #2f6fb0; --o6: #4b3f9e; --o7: #8a3f9e;
+   }
+   * { box-sizing: border-box; }
+   body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+   }
+   header {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 56px 32px 24px;
+      border-bottom: 1px solid var(--faint);
+   }
+   header .author { font-size: 15px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+   header h1 { font-weight: normal; font-size: 34px; line-height: 1.2; margin: 8px 0 4px; }
+   header .sub { color: var(--muted); font-style: italic; }
+   header .meta { margin-top: 14px; font-size: 14px; color: var(--muted); display: flex; gap: 24px; flex-wrap: wrap; align-items: center; }
+   header .meta b { color: var(--ink); font-weight: normal; }
+   .toggles label { cursor: pointer; user-select: none; margin-right: 14px; }
+   .toggles input { accent-color: var(--ink); vertical-align: -1px; }
+
+   main { max-width: 1100px; margin: 0 auto; padding: 24px 32px 96px; }
+
+   .bar {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      padding: 22px 0 18px;
+      border-bottom: 1px solid var(--faint);
+      overflow-x: auto;
+   }
+   .barno {
+      flex: 0 0 44px;
+      text-align: right;
+      font-size: 22px;
+      color: var(--muted);
+      font-variant-numeric: oldstyle-nums;
+      padding-top: 6px;
+   }
+   .grid {
+      display: grid;
+      align-items: baseline;
+      column-gap: 0;
+      row-gap: 0;
+   }
+   .vname {
+      font-size: 12px;
+      letter-spacing: .08em;
+      color: var(--muted);
+      padding-right: 16px;
+      text-transform: uppercase;
+   }
+
+   /* the three sub-columns of every time slot */
+   .pre  { font-size: var(--small); text-align: right; padding-left: 10px; white-space: nowrap; }
+   .pc   { font-size: var(--big); line-height: 1.15; white-space: nowrap; }
+   .post { font-size: var(--small); color: var(--muted); white-space: nowrap; padding-right: 2px; }
+
+   .pc .l, .fing .l { display: inline-block; width: .68em; text-align: center; }
+   .pc .rest { color: #c9c1b3; }
+   .oct { font-feature-settings: "lnum"; }
+   .tie { color: var(--tie); font-weight: bold; font-size: 1.5em; line-height: 0; margin-left: 1px; }
+   .orn { color: var(--tie); margin-left: 1px; }
+   .err { color: #c00; font-size: var(--small); }
+
+   .fing { font-size: var(--big); line-height: 1; }
+   .fing small { font-size: .46em; font-weight: bold; }
+   .fing .lh { color: var(--left); }
+   .fing .rh { color: var(--right); }
+   .nofing .fing, .nofing .fingrow { display: none; }
+
+   /* sustain line: how long each note sounds */
+   .sus {
+      align-self: end;
+      height: 2px;
+      margin: 0 4px 2px 0;
+      border-radius: 1px;
+      opacity: .28;
+      pointer-events: none;
+   }
+   .nosus .sus { display: none; }
+
+   .o1 { color: var(--o1); } .o2 { color: var(--o2); } .o3 { color: var(--o3); } .o4 { color: var(--o4); }
+   .o5 { color: var(--o5); } .o6 { color: var(--o6); } .o7 { color: var(--o7); }
+   .sus.o1 { background: var(--o1); } .sus.o2 { background: var(--o2); } .sus.o3 { background: var(--o3); }
+   .sus.o4 { background: var(--o4); } .sus.o5 { background: var(--o5); } .sus.o6 { background: var(--o6); }
+   .sus.o7 { background: var(--o7); }
+   body:not(.colorpc) .pc [class^="l o"] { color: var(--ink); }
+
+   /* playback */
+   .grid .pre, .grid .pc, .grid .post { cursor: pointer; }
+   .pc.playing, .pre.playing, .post.playing { background: rgba(240, 196, 92, .42); }
+   .pc.playing { border-radius: 3px 3px 0 0; }
+   .play {
+      position: fixed; right: 32px; bottom: 32px;
+      width: 64px; height: 64px; border-radius: 50%;
+      border: 1px solid var(--faint); background: var(--ink); cursor: pointer;
+      box-shadow: 0 6px 24px rgba(31, 28, 24, .18);
+      display: flex; align-items: center; justify-content: center;
+      transition: transform .15s ease;
+   }
+   .play:hover { transform: scale(1.06); }
+   .play .tri { width: 0; height: 0; margin-left: 5px; border-style: solid; border-width: 11px 0 11px 18px; border-color: transparent transparent transparent var(--paper); }
+   .play .pause { width: 18px; height: 20px; border-left: 6px solid var(--paper); border-right: 6px solid var(--paper); }
+
+   /* hovering a note lights up everything that starts at the same time */
+   .hl { background: rgba(214, 196, 160, .28); }
+   .pc .plus { font-size: .5em; color: var(--muted); vertical-align: middle; }
+   /* loader */
+   .loader { display: flex; gap: 8px; margin-top: 18px; max-width: 760px; }
+   .loader input[type=text] {
+      flex: 1; font: inherit; font-size: 14px; padding: 7px 10px;
+      border: 1px solid var(--faint); border-radius: 4px; background: #fff; color: var(--ink);
+   }
+   .loader button {
+      font: inherit; font-size: 14px; padding: 7px 16px; cursor: pointer;
+      border: 1px solid var(--ink); border-radius: 4px; background: var(--ink); color: var(--paper);
+   }
+   .status { margin-top: 10px; font-size: 13px; color: var(--muted); min-height: 1em; }
+   .status.bad { color: #b3261e; }
+   .warnings { margin: 18px 0 0; padding: 12px 16px; background: #fbefe6; border-radius: 4px; font-size: 13px; color: #8a4b20; }
+   .warnings summary { cursor: pointer; }
+   .warnings ul { margin: 8px 0 0; padding-left: 18px; }
+   .section-title { font-weight: normal; font-size: 28px; margin: 48px 0 0; }
+   .section-title:first-child { margin-top: 8px; }
+   .section-meta { color: var(--muted); font-size: 14px; margin: 4px 0 8px; }
+   .barno { cursor: pointer; }
+   .barno:hover { color: var(--ink); }
+   body.dragging main { outline: 2px dashed var(--muted); outline-offset: -12px; }
+</style>
+</head>
+<body class="colorpc">
+
+<header>
+   <div class="author" id="author"></div>
+   <h1 id="title">tnote</h1>
+   <div class="sub" id="sub"></div>
+   <div class="meta">
+      <span id="info"></span>
+      <span class="toggles">
+         <label><input type="checkbox" id="t-fing" checked> fingering</label>
+         <label><input type="checkbox" id="t-sus" checked> durations</label>
+         <label><input type="checkbox" id="t-col" checked> octave colours</label>
+      </span>
+   </div>
+   <form class="loader" id="loader">
+      <input type="text" id="url" placeholder="Link to a tnote file" spellcheck="false">
+      <button type="submit">Load</button>
+   </form>
+   <div class="status" id="status"></div>
+</header>
+
+<main id="music"></main>
+
+<script src="parse.js"></script>
+<script>
+(function () {
+   var $ = function (id) {return document.getElementById (id)};
+   var el = function (tag, cls, html) {
+      var e = document.createElement (tag);
+      if (cls) e.className = cls;
+      if (html !== undefined) e.innerHTML = html;
+      return e;
+   };
+   var place = function (e, row, col) {
+      e.style.gridRow = row; e.style.gridColumn = col;
+      return e;
+   };
+   var esc = function (s) {return String (s).replace (/[&<>"]/g, function (c) {return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'} [c]})};
+
+   var setStatus = function (text, bad) {
+      $('status').textContent = text;
+      $('status').className = 'status' + (bad ? ' bad' : '');
+   };
+
+   // *** RENDERER ***
+   // Draws the tokens of the parser: every distinct start time in a bar is a slot of three sub-columns
+   // (octave | pitch class | duration), so tokens that start together have their pitch classes aligned.
+
+   var Q = 960;
+
+   var renderBar = function (bar, section) {
+      var wrap = bar.el = el ('section', 'bar');
+      var barno = el ('div', 'barno', bar.n);
+      barno.title = 'Play from here';
+      barno.addEventListener ('click', function () {Player.from (bar.start)});
+      wrap.appendChild (barno);
+
+      var barStart = (bar.n - 1) * section.bpb;
+      var keys = {};
+      bar.voices.forEach (function (v) {v.tokens.forEach (function (t) {t.key = Math.round ((t.time - barStart) * Q); keys [t.key] = true})});
+      var slots = Object.keys (keys).map (Number).sort (function (a, b) {return a - b});
+      var slotOf = {}; slots.forEach (function (k, i) {slotOf [k] = i});
+
+      var grid = el ('div', 'grid');
+      grid.style.gridTemplateColumns = 'auto repeat(' + slots.length + ', auto auto auto)';
+      var row = 1, lastLine = 2 + 3 * slots.length;
+
+      bar.voices.forEach (function (v) {
+         if (v.tokens.some (function (t) {return t.fingers.some (function (f) {return f !== null})})) {
+            var frow = row++;
+            grid.appendChild (place (el ('div', 'fingrow'), frow, 1));
+            v.tokens.forEach (function (t) {
+               if (! t.fingers.some (function (f) {return f !== null})) return;
+               var html = t.letters.split ('').map (function (L, i) {
+                  var f = t.fingers [i];
+                  if (L === '+') return '<span class="l plus"></span>';
+                  var hand = f === null ? '' : (f >= 1 && f <= 5 ? 'lh' : 'rh');
+                  return '<span class="l ' + hand + '"><small>' + (f === null ? '&nbsp;' : f) + '</small></span>';
+               }).join ('');
+               var cell = place (el ('div', 'fing', html), frow, 3 + 3 * slotOf [t.key]);
+               cell.dataset.slot = slotOf [t.key];
+               grid.appendChild (cell);
+            });
+         }
+
+         var nrow = row++;
+         grid.appendChild (place (el ('div', 'vname', esc (v.name)), nrow, 1));
+         v.tokens.forEach (function (t) {
+            var s = slotOf [t.key], base = 2 + 3 * s;
+            var o = t.octaves.filter (function (x) {return x !== null}) [0];
+            var pre  = (t.tieIn ? '<span class="tie">‿</span>' : '') + (t.octaveMark ? '<span class="oct o' + o + '">' + t.octaveMark + '</span>' : '');
+            var pc   = t.letters.split ('').map (function (L, i) {
+               if (L === '+') return '<span class="plus">+</span>';
+               return '<span class="l ' + (t.rest ? 'rest' : 'o' + t.octaves [i]) + '">' + L + '</span>';
+            }).join ('');
+            var marks = t.text.replace (/^.*?(\*\d+(?:\/\d+)?|\/\d+)?([_^~!]*)$/, '$2').replace (/_/g, '');
+            var post = esc (t.durationMark.replace ('*', '×')) + (marks ? '<span class="orn">' + esc (marks) + '</span>' : '') + (t.tieOut ? '<span class="tie">‿</span>' : '');
+
+            t.cells = [];
+            [[pre, 'pre', base], [pc, 'pc', base + 1], [post, 'post', base + 2]].forEach (function (c) {
+               var cell = place (el ('div', c [1], c [0]), nrow, c [2]);
+               cell.dataset.slot = s;
+               cell.title = 'Click to play from here, shift-click to hear it alone\n' + t.text + '  ·  beat ' + (t.time - barStart + 1) + '  ·  ' + t.beats + (t.beats === 1 ? ' beat' : ' beats');
+               // Click: play everything from this point. Shift-click: hear just this note or chord.
+               cell.addEventListener ('click', function (e) {
+                  if (e.shiftKey) {if (! t.rest) Player.token (t); return;}
+                  Player.from (t.start);
+               });
+               t.cells.push (cell);
+               grid.appendChild (cell);
+            });
+
+            if (! t.rest) {
+               var endKey = Math.round ((t.time + t.beats - barStart) * Q), endLine = lastLine;
+               for (var j = s + 1; j < slots.length; j++) if (slots [j] >= endKey) {endLine = 2 + 3 * j; break;}
+               grid.appendChild (place (el ('div', 'sus o' + o), nrow, (base + 1) + ' / ' + endLine));
+            }
+         });
+      });
+
+      var unhl = function () {grid.querySelectorAll ('.hl').forEach (function (x) {x.classList.remove ('hl')})};
+      grid.addEventListener ('mouseover', function (e) {
+         var slot = e.target.closest ('[data-slot]');
+         unhl ();
+         if (slot) grid.querySelectorAll ('[data-slot="' + slot.dataset.slot + '"]').forEach (function (x) {x.classList.add ('hl')});
+      });
+      grid.addEventListener ('mouseleave', unhl);
+
+      wrap.appendChild (grid);
+      return wrap;
+   };
+
+   var render = function (piece) {
+      var meta = piece.meta;
+      $('author').textContent = meta.author || '';
+      $('title').textContent  = meta.title || 'Untitled';
+      $('sub').textContent    = meta.transcription ? 'transcription by ' + meta.transcription.replace (/\s*<[^>]*>/, '') : '';
+      document.title = 'tnote · ' + (meta.title || 'Untitled');
+      var totalBars = piece.sections.reduce (function (a, s) {return a + s.bars}, 0);
+      var seconds = piece.sections.reduce (function (a, s) {return a + s.duration}, 0);
+      $('info').innerHTML = '<b>' + piece.sections.length + '</b> section' + (piece.sections.length === 1 ? '' : 's') + ' &nbsp;·&nbsp; <b>' + totalBars + '</b> bars &nbsp;·&nbsp; <b>' + Math.floor (seconds / 60) + ':' + ('0' + Math.round (seconds % 60)).slice (-2) + '</b>';
+
+      // Group tokens: section → bar → voice, in the order they appear in the file.
+      var sections = piece.sections.map (function (s) {return {s: s, bars: [], byBar: {}}});
+      piece.tokens.forEach (function (t) {
+         var S = sections [t.section], bar = S.byBar [t.bar];
+         if (! bar) {
+            bar = S.byBar [t.bar] = {n: t.bar, voices: [], byVoice: {}, start: Infinity};
+            S.bars.push (bar);
+         }
+         var v = bar.byVoice [t.voice];
+         if (! v) bar.voices.push (v = bar.byVoice [t.voice] = {name: t.voice, tokens: []});
+         v.tokens.push (t);
+         bar.start = Math.min (bar.start, t.start);
+         t.barObj = bar;
+      });
+
+      var music = $('music');
+      music.innerHTML = '';
+      if (piece.warnings.length) {
+         var w = el ('details', 'warnings');
+         w.innerHTML = '<summary>' + piece.warnings.length + ' warning' + (piece.warnings.length === 1 ? '' : 's') + ' from the parser</summary><ul>' +
+            piece.warnings.map (function (x) {return '<li>' + esc (x) + '</li>'}).join ('') + '</ul>';
+         music.appendChild (w);
+      }
+      sections.forEach (function (S) {
+         music.appendChild (el ('h2', 'section-title', esc (S.s.title)));
+         music.appendChild (el ('div', 'section-meta', '♩ = ' + S.s.bpm + ' &nbsp;·&nbsp; ' + S.s.bpb + ' beats per bar &nbsp;·&nbsp; ' + S.s.bars + ' bars'));
+         S.bars.sort (function (a, b) {return a.n - b.n}).forEach (function (bar) {music.appendChild (renderBar (bar, S.s))});
+      });
+   };
+
+   // *** PLAYER ***
+   // The piano sound is Keith Horwood's audiosynth waveform (via tnote/synth.js), rendered into Web Audio buffers
+   // and scheduled on the audio clock. The parser gives notes in seconds, with ties already merged.
+
+   var Player = (function () {
+      var SR = 20000, ATTACK = 0.002, VOLUME = 0.5, TAIL = 0.5;
+      var ctx, out, cache = {};
+      var piece = null, notes = [], tokens = [], total = 0;
+      var playing = false, pos = 0, ni = 0, ti = 0, startAt = 0, bus = null, timer = null, timeouts = [];
+
+      var buffer = function (pitch, secs) {
+         secs = Math.round (secs * 100) / 100;
+         var key = pitch + ':' + secs;
+         if (cache [key]) return cache [key];
+         var f = 440 * Math.pow (2, (pitch - 69) / 12);
+         var dampen = Math.pow (0.5 * Math.log ((f * VOLUME * 32768) / SR), 2);
+         var qa = Math.round (SR * ATTACK), len = qa + Math.round (SR * secs);
+         var buf = ctx.createBuffer (1, len, SR), d = buf.getChannelData (0), w = 2 * Math.PI * f / SR;
+         for (var i = 0; i < len; i++) {
+            var x = w * i;
+            var mod = Math.pow (Math.sin (x), 2) + 0.75 * Math.sin (x + 0.25) + 0.1 * Math.sin (x + 0.5);
+            var env = i < qa ? i / qa : Math.pow (Math.max (0, 1 - (i - qa) / (SR * (secs - ATTACK))), dampen);
+            d [i] = VOLUME * env * Math.sin (x + mod);
+         }
+         return cache [key] = buf;
+      };
+
+      var init = function () {
+         if (! ctx) {
+            ctx = new (window.AudioContext || window.webkitAudioContext) ();
+            out = ctx.createDynamicsCompressor ();
+            out.connect (ctx.destination);
+         }
+         ctx.resume ();
+      };
+
+      // Like the old player, a note rings for at most four beats of its section.
+      var sound = function (pitch, secs, maxSecs, when, dest) {
+         var src = ctx.createBufferSource ();
+         src.buffer = buffer (pitch, Math.min (secs, maxSecs) + TAIL);
+         src.connect (dest);
+         src.start (when);
+      };
+      var maxFor = function (sectionIndex) {return 4 * 60 / piece.sections [sectionIndex].bpm};
+
+      var later = function (secs, fn) {timeouts.push (setTimeout (fn, Math.max (0, secs * 1000)))};
+      var lastBar = null;
+
+      var tick = function () {
+         var now = ctx.currentTime, horizon = now + 0.25;
+         while (ni < notes.length && startAt + notes [ni].start < horizon) {
+            var n = notes [ni++];
+            sound (n.pitch, n.duration, maxFor (n.section), Math.max (now, startAt + n.start), bus);
+         }
+         while (ti < tokens.length && startAt + tokens [ti].start < horizon) (function (t) {
+            var wait = startAt + t.start - now;
+            later (wait, function () {
+               t.cells.forEach (function (c) {c.classList.add ('playing')});
+               if (t.barObj !== lastBar) {
+                  lastBar = t.barObj;
+                  var r = t.barObj.el.getBoundingClientRect ();
+                  if (r.top < 0 || r.bottom > window.innerHeight) t.barObj.el.scrollIntoView ({block: 'center', behavior: 'smooth'});
+               }
+            });
+            later (wait + t.duration, function () {t.cells.forEach (function (c) {c.classList.remove ('playing')})});
+         }) (tokens [ti++]);
+         if (ni >= notes.length && ti >= tokens.length && now > startAt + total + 0.3) {pause (); pos = 0;}
+      };
+
+      var clear = function () {
+         timeouts.forEach (clearTimeout); timeouts = [];
+         document.querySelectorAll ('.playing').forEach (function (c) {c.classList.remove ('playing')});
+         lastBar = null;
+      };
+
+      var play = function () {
+         if (! piece) return;
+         init ();
+         playing = true;
+         bus = ctx.createGain (); bus.gain.value = 0.45; bus.connect (out);
+         startAt = ctx.currentTime + 0.1 - pos;
+         ni = 0; while (ni < notes.length  && notes [ni].start  < pos - 1e-6) {
+            // Starting mid-way: notes still sounding at this point are played for what is left of them.
+            var n = notes [ni++], left = n.start + n.duration - pos;
+            if (left > 0.05) sound (n.pitch, left, maxFor (n.section), startAt + pos, bus);
+         }
+         ti = 0; while (ti < tokens.length && tokens [ti].start < pos - 1e-6) (function (t) {
+            var left = t.start + t.duration - pos;
+            if (t.rest || left <= 0) return;
+            t.cells.forEach (function (c) {c.classList.add ('playing')});
+            later (0.1 + left, function () {t.cells.forEach (function (c) {c.classList.remove ('playing')})});
+         }) (tokens [ti++]);
+         tick ();
+         timer = setInterval (tick, 25);
+         button.update ();
+      };
+
+      var pause = function () {
+         if (! playing) return;
+         playing = false;
+         clearInterval (timer);
+         pos = Math.min (total, Math.max (0, ctx.currentTime - startAt));
+         var b = bus, now = ctx.currentTime;
+         b.gain.setValueAtTime (b.gain.value, now);
+         b.gain.linearRampToValueAtTime (0, now + 0.08);
+         setTimeout (function () {b.disconnect ()}, 200);
+         clear ();
+         button.update ();
+      };
+
+      var button = el ('button', 'play');
+      button.title = 'Play / pause (space)';
+      button.update = function () {
+         button.innerHTML = playing ? '<span class="pause"></span>' : '<span class="tri"></span>';
+         button.style.display = piece ? '' : 'none';
+      };
+      button.addEventListener ('click', function () {playing ? pause () : play ()});
+      document.body.appendChild (button);
+      document.addEventListener ('keydown', function (e) {
+         if (e.code !== 'Space' || e.target.tagName === 'INPUT' || ! piece) return;
+         e.preventDefault ();
+         playing ? pause () : play ();
+      });
+
+      return {
+         load: function (p) {
+            pause ();
+            piece = p, pos = 0;
+            notes = p.notes;
+            tokens = p.tokens.slice ().sort (function (a, b) {return a.start - b.start});
+            total = p.sections.reduce (function (a, s) {return a + s.duration}, 0);
+            button.update ();
+         },
+         from: function (seconds) {
+            pause ();
+            pos = seconds;
+            play ();
+         },
+         // Clicking a pitch class plays that token (one note or a chord), for its written length.
+         token: function (t) {
+            init ();
+            t.octaves.forEach (function (o, i) {
+               if (o === null) return;
+               var pitch = 12 * (o + 1) + 'ABCDEFGHIJKL'.indexOf (t.letters [i]);
+               sound (pitch, t.duration, maxFor (t.section), ctx.currentTime, out);
+            });
+         }
+      };
+   }) ();
+
+   // *** LOADING ***
+
+   // A GitHub page link is turned into its raw file.
+   var rawLink = function (url) {
+      var m = url.match (/^https?:\/\/github\.com\/([^\/]+)\/([^\/]+)\/blob\/(.+)$/);
+      return m ? 'https://raw.githubusercontent.com/' + m [1] + '/' + m [2] + '/' + m [3] : url;
+   };
+
+   var show = function (text, name) {
+      var piece;
+      try {piece = tnote.parse (text)}
+      catch (error) {return setStatus ('Could not parse ' + name + ': ' + error.message, true)}
+      render (piece);
+      Player.load (piece);
+      setStatus (name + ' · ' + piece.notes.length + ' notes' + (piece.warnings.length ? ' · ' + piece.warnings.length + ' warnings' : ''));
+   };
+
+   var load = function (url) {
+      url = url.trim ();
+      if (! url) return;
+      $('url').value = url;
+      var q = new URLSearchParams (location.search);
+      if (q.get ('file') !== url) {
+         q.set ('file', url);
+         history.replaceState (null, '', '?' + q.toString ());
+      }
+      setStatus ('Loading ' + url + '…');
+      fetch (rawLink (url)).then (function (r) {
+         if (! r.ok) throw new Error ('HTTP ' + r.status);
+         return r.text ();
+      }).then (function (text) {
+         show (text, url);
+      }).catch (function (error) {
+         var hint = location.protocol === 'file:' ? ' Browsers do not fetch files from a page opened from disk: serve this folder (python3 -m http.server) or drop the file on the page.' : '';
+         setStatus ('Could not load ' + url + ': ' + error.message + '.' + hint, true);
+      });
+   };
+
+   $('loader').addEventListener ('submit', function (e) {
+      e.preventDefault ();
+      load ($('url').value);
+   });
+
+   // Dropping a file on the page also works.
+   document.addEventListener ('dragover', function (e) {e.preventDefault (); document.body.classList.add ('dragging')});
+   document.addEventListener ('dragleave', function (e) {if (! e.relatedTarget) document.body.classList.remove ('dragging')});
+   document.addEventListener ('drop', function (e) {
+      e.preventDefault ();
+      document.body.classList.remove ('dragging');
+      var file = e.dataTransfer.files [0];
+      if (! file) return;
+      file.text ().then (function (text) {show (text, file.name)});
+   });
+
+   [['t-fing', 'nofing', true], ['t-sus', 'nosus', true], ['t-col', 'colorpc', false]].forEach (function (t) {
+      $(t [0]).addEventListener ('change', function (e) {
+         document.body.classList.toggle (t [1], t [2] ? ! e.target.checked : e.target.checked);
+      });
+   });
+
+   load (new URLSearchParams (location.search).get ('file') || 'music/Bach-BVW846-WTC1-1.txt');
+}) ();
+</script>
+</body>
+</html>

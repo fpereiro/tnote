@@ -1,0 +1,176 @@
+author         Johann Sebastian Bach
+title          The Well-Tempered Clavier - Book 2 - Prelude & Fugue XVIII - BVW 887
+version        20261223
+transcription  Federico Pereiro <fpereiro@gmail.com>
+
+section_title  Prelude XVIII
+bpm            120
+bpb            4
+
+ 1 R1  4I/4 K L 5B D 4L K I H I K E D    O  O/2
+ 1 L1  3ILD*1      O        IKB     O/4 4B 3L K
+
+ 2 R1  O     IL    IL    KB    O     IL    IL    HK
+ 2 L1  I 4D 3I 4D 3H 4D 3H 4D 3I 4D 3I 4D 3D 4D 3D 4D
+
+ 3 R1   I/4 K L 5B D 4L K I H I K E D    O  O/2
+ 3 L1  3ILD*1      O        IKB     O/4 4B 3L K
+
+ 4 R1  O     LI    LI   5BK    O    4LI    LI    KH
+ 4 L1  I 4D 3I 4D 3H 4D 3H 4D 3I 4D 3I 4D 3D 4D 3D 4D
+
+ 5 R1   O     IL/4 HK IL/2  LI    O     IL    O     K/4 I
+ 5 R2   O*7/2                                      4F/2
+ 5 L1  3I 4D 3I   4D 3G 4D 3G 4D 3F 4B 3F 4B 3B 4B 3B  4B
+
+ 6 R1   O/2   GK/4 FI GK/2  KG    O   GK   O     I/4 G
+ 6 R2   O*7/2                                    D/2
+ 6 L1  3G 4B 3G   4B 3F 4B 3F 4B 3D L D L 2L 3L 2L  3L
+
+ 7 R1  O/2 CI/4 DG FI/2 IF  O   FI   O     G/4 F
+ 7 R2  O*7/2                               C/2
+ 7 L1  F L F    L  D L  D L C K C K 2K 3K 2K  3K
+
+ 8 R1  DG*1    O/4 K I G F D F I H F H K
+ 8 L1  D G I K L/2   D   C   L   K   B
+
+ 9 R1  K/2   I   O/4 G E D B A B E D B D G
+ 9 L1  A/4 D F H I/2  2L   K  3H   G  2J
+
+10 R1  G/2    E   O/4 D B 3L K I K 4B A 3K 4A D
+10 L1  I/4 3A B D E/2  2I    H  3E    D    2G
+
+11 R1  3I H I L K I K 4B 3H 4E D B K B K B
+11 L1   F  3C   B  2E     D    F   H   D
+
+12 R1  A J I G 5D 4G 5D 4G F C B 3L 4I 3L 4I 3L
+12 L1  I   K   3A    2I   3B   D     F     B
+
+13 R1  K 4H G E 5B 4E 5B 4E D G I K L G F D
+13 L1  G    I    K     G    L   K   I   G
+
+14 R1  C L K I 5F 4I 5F 4I G K 5D F G D A D
+14 L1  F   I    C    2K   3D    B   A  2K
+
+15 R1  4J 5G F D 6A 5D 6A 5D C D F K 4K    O O/2
+15 L1  3A    D   2J     F    K   O    O/4 4I G F
+
+16 R1  O/4 5C D F G/8 F D/4 IL/2 IL  CK   O*1
+16 L1  D    F G I K     G   F D  C D F 3L K I G F
+
+17 R1  O/2 DG  DG  FI  O   DG   DG    CF
+17 L1  D K D K C K C K D K D K 2K 3I 2K 3I
+
+18 R1   O     D     D/4! C  D/2   O     D     B/4 4L 5B  K
+18 L1  2L 3G 2L 3G 2K   3G 2K 3G 2L 3G 2L 3G 2H   3E 2H 3E
+
+19 R1  4L/2   O    5B       O    4L     O         K     O
+19 R2   O     D     D/4! C  D/2   O     E/8 D C/4 D/2  5D
+19 L1  2I 3D 2I 3D 2H   3D 2H 3D 2I 3D 2I    3D  2G 3D 2G 3D
+
+20 R1   O   5F/4 D F/2 I    C    F    4K*1_
+20 R2  4I*2_                I*3/4  G/4 F D  F  C
+20 L1  2F 3D C   A C I F I 2K 3K A K   C K 2K 3I
+
+21 R1 _K/2 K/4 I K/2 5G   O   D    O     A
+21 R2  D/2 G/4 F G/2  K   O   G    O     F/4 D
+21 L1  D G D   G B K  B K A I A I 2I 3I 2I  3G
+
+22 R1  O  4I/4 G I/2 5F    O     B     O    4K
+22 R2  O/2 F/4 D F/2  I    O     F     O     D/4 C
+22 L1  B F B   F A I  A I 2K 3G 2K 3G 2G 3G 2G  3F
+
+23 R1  O   J      K    5D     O     D       C     L
+23 R2  O/2 G/4 F  G  D 5A/2   O     A/4 4K  L  I 5I/2_
+23 L1  A D A   D 2K 3G 2K 3G 2J 3F 2J   3F 2F 3F 2F 3D
+
+24 R1  K*1           O/4 K F I I/2 H        O*1
+24 R2 _I/4 G/8 F D/2 C*1_      C/2 D        O*1
+24 L1  C  2K    3D G K/2  2K   D*3/4 H/8 K 3D*1
+
+25 R1  D/4 F H   I K E D B A B D 4J I G E D
+25 L1  O/2   D/4 F H/2 K  4D   B    A  3I
+
+26 R1   E 5B 4E 5B 4F 5C 4F 5C B 4J I G F 5C B 4L
+26 L1  4B    3B    2L    3L    J   2J   I   3I
+
+27 R1  K L 5B D E 4L J I H I K E D B 3L K
+27 L1  G   2G  3B    E  2K  3B  2H   3D
+
+28 R1  L 4I 3L 4I A J A J I E D B A J I G
+28 L1  I    2I    G  3G   E  2E   D  3D
+
+29 R1  F G I K L   5C B 4L K L 5B 4I G   E D B
+29 L1  B  2B   O/4 4B D  F G/2 3G    O/4 G I K
+
+30 R1  D E  G I J  5B 4L J I J  L G E   C B 3L
+30 L1  L/2 2L   O/4 L 3B D E/2 2E   O/4 E G  I
+
+31 R1  4B/2   BJ    BJ    CL    O     BJ   3LI*1
+31 L1   J 3E 2J 3E 2I 3E 2I 3E 2J 3E 2J 3E 2F 3C 2F 3C
+
+32 R1   O/2   JG/4 LI 4BJ/2  IB    O   HE    ID  KB
+32 L1  2G 3B 2G   3B  2E 3B 2E 3B 2D H K 3B 2L K I H
+
+33 R1  O     IL/4 HK IL/2  KD    O    JG  KF  5AD
+33 L1  I 3D 2I   3D 2G 3D 2G 3D 2F J 3A D B A 2K J
+
+34 R1  4F/4 L K I 5F 4I 5F 4I H 5E D B K B K B
+34 R2   C/4 O O/2  O*1        O*2
+34 L1   K/2  3A    C    2K   3D    F   H   D
+
+35 R1  A 4J I G 5D 4G 5D 4G F 5C B 4L 5I 4L 5I 4L
+35 L1  I    K   4A    3I   4B    D     F     B
+
+36 R1  K 5B D F G/2  4K   J    5G   F  4I
+36 L1  G*1      O/4 F D B A 3K 4A D C A C F
+
+37 R1  H/4 K 5A C D/2   4G   F  5C   B  4E
+37 L1  F/2    D   O/4 B 3L K I H I L K I K 4B
+
+38 R1  D/4 H I K L/2   D   C   L   K   B
+38 L1  B/2  3L   O/4 K I G F D F I H F H K
+
+39 R1  A   J   I  3L   K  4I   H  3J
+39 L1  D C D G E D E I C A C F D C D G
+
+40 R1  I    4G   F  3IE   IE   HD    O*1
+40 L1  A 2K 3A D B A B E 2K L 3B 2L 3B H K B
+
+41 R1  4I/4 K L 5B D 4L K I H I  K E D    O  O/2
+41 L1  2L   K I  K L 3B D E E/2 2H   O/4 4B 3L K
+
+42 R1  O     LI    LI   5BK    O    4LI    LI    KH
+42 L1  I 4D 3I 4D 3H 4D 3H 4D 3I 4D 3I 4D 3D 4D 3D 4D
+
+43 R1   O/4 H I  K L/8 K I/4 5BE/2 BE 4HD  O*1
+43 L1  3I   K L 4B D    3L    K I  H I K E D B 2L K
+
+44 R1  O/2   IL   JB    IA    O     IB    JG    GD
+44 L1  I 3I 2I 3I G 4D 3G 4D 3E 4B 3E 4B 3D 4A 3D 4A
+
+45 R1   O     IE   5CG    BF    O     K      EK    EK
+45 R2   O                       O/2   B      B     B
+45 R3   O*2                     O/2  5E/4 D  O*1
+45 L1  3B 4B 3B 4B 3L 4I 3L 4I 3K 4H 3K  4H 3I 4I 3I 4I
+
+46 R1  EK*1    O/4 E  D B 4L 5B D 4I L K I H
+46 R2  B*1     O           O*2
+46 L1  H I K E D   B 3L K  I/2  L   4B   D
+
+47 R1  I L I L G 5D 4G 5D 4F 5B 4F  5B 4B L B L
+47 R2  O*1     O/2  3J     O     I      I   I
+47 L1  E  3E   O     AD    O     B/4 D  F/2 F
+
+48 R1  G K G K E 5B 4E 5B 4D L D    L 3L 4K 3L 4K
+48 R2  G*1     O/2   H     O   G       G     G
+48 L1  E  2G   O     KB    O   L/4 3B  D/2   D
+
+49 R1  E I E I D L D L C K C    K 3K 4I 3K 4I
+49 R2  E*1     O/2 G   O   F       F     E
+49 L1  D  2E   O   IL  O   K/4 3A  C/2   B_
+
+50 R1   H    D I    K L/2  HK_     HK   DI      O*1
+50 R2   O/4 4D*3/4_   D/4 D/2 B/4_ B/2 3L       O*1
+50 R3  3D/2   4I*1         O*5/2
+50 L1   B     2L/4 3B D/2 2D       I*3/4 L/8 3D I*1
