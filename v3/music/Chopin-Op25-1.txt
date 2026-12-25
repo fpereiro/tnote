@@ -8,373 +8,373 @@ section_title  Allegro sostenuto
 bpm            104
 bpb            4
 
- 1 R1  O*3 5D*1
+ 1 R1  O*3 5K*1
 
         9
- 2 R1  5D*1                 D                D                D
+ 2 R1  5K*1                 K                K                K
              7  8
- 2 R2   O/6 4I 5A 4D  I 5A  O 4I 5A 4D  I 5A O 4I 5A 4D  I 5A O 4I 5A 4D  I 5A
- 2 L1  1I*1                2I                I                I
+ 2 R2   O/6 4B 5D 4K  B 5D  O 4B 5D 4K  B 5D O 4B 5D 4K  B 5D O 4B 5D 4K  B 5D
+ 2 L1  1B*1                2B                B                B
              3
- 2 L2   O/6 3D  I 4A 3I  D  O  D  I 4A 3I  D O  D  I 4A 3I  D O  D  I 4A 3I  D
+ 2 L2   O/6 3K  B 4D 3B  K  O  K  B 4D 3B  K O  K  B 4D 3B  K O  K  B 4D 3B  K
 
         0                  9
- 3 R1  5F*1                D                D                D
- 3 R2   O/6 4I 5A 4D  I 5A O 4I 5A 4D  I 5A O 4I 5A 4D  I 5A O 4I 5A 4D  I 5A
- 3 L1  2I*1                I                I                I
- 3 L2   O/6 3D  I 4A 3I  D O  D  I 4A 3I  D O  D  I 4A 3I  D O  D  I 4A 3I  D
+ 3 R1  5F*1                K                K                K
+ 3 R2   O/6 4B 5D 4K  B 5D O 4B 5D 4K  B 5D O 4B 5D 4K  B 5D O 4B 5D 4K  B 5D
+ 3 L1  2B*1                B                B                B
+ 3 L2   O/6 3K  B 4D 3B  K O  K  B 4D 3B  K O  K  B 4D 3B  K O  K  B 4D 3B  K
 
         9                                   0                9
- 4 R1  5D*1                D                F                D
- 4 R2   O/6 4K 5B 4D  K 5B O 4K 5B 4D  K 5B O 4K 5B 4D  K 5B O 4K 5B 4D  K 5B
- 4 L1  2I*1                I                I                I
+ 4 R1  5K*1                K                F                K
+ 4 R2   O/6 4T 5J 4K  T 5J O 4T 5J 4K  T 5J O 4T 5J 4K  T 5J O 4T 5J 4K  T 5J
+ 4 L1  2B*1                B                B                B
              3
- 4 L2   O/6 3D  H 4B 3H  D O  D  H 4B 3H  D O  D  H 4B 3H  D O  D  H 4B 3H  D
+ 4 L2   O/6 3K  S 4J 3S  K O  K  S 4J 3S  K O  K  S 4J 3S  K O  K  S 4J 3S  K
 
- 5 R1  5K*1              I             I             I
+ 5 R1  5T*1              B             B             B
              7 8                         7 9
- 5 R2   O/6 5A D 4D 5A D O A D 4D 5A D O A E 4E 5A E O A E 4E 5A E
- 5 L1  2I*1              I             I             I
+ 5 R2   O/6 5D K 4K 5D K O D K 4K 5D K O D M 4M 5D M O D M 4M 5D M
+ 5 L1  2B*1              B             B             B
              3                           3
- 5 L2   O/6 3D I 4A 3I D O D I 4A 3I D O E I 4A 3I E O E I 4A 3I E
+ 5 L2   O/6 3K B 4D 3B K O K B 4D 3B K O M B 4D 3B M O M B 4D 3B M
 
         0                   9                               0
- 6 R1  5I*1                 I               I               K
+ 6 R1  5B*1                 B               B               T
              7  9        8                                    7
- 6 R2   O/6 5B  F 4I 5B  F  O B  F 4I 5B  F O B  F 4I 5B  F O B  F 4H 5B  F
- 6 L1  2B*1                3B               B               B
+ 6 R2   O/6 5J  F 4B 5J  F  O J  F 4B 5J  F O J  F 4B 5J  F O J  F 4S 5J  F
+ 6 L1  2J*1                3J               J               J
              3                                                2
- 6 L2   O/6 3I 4B  F  B 3I  O I 4B  F  B 3I O I 4B  F  B 3I O H 4B  F  B 3H
+ 6 L2   O/6 3B 4J  F  J 3B  O B 4J  F  J 3B O B 4J  F  J 3B O S 4J  F  J 3S
 
         0                   0               0                0
- 7 R1  6A*1                5K               I                F
+ 7 R1  6D*1                5T               B                F
              7  9             7  8               9              7  8
- 7 R2   O/6 5A  F 4H 5A  F  O A  E 4H 5A  E O A  F 4I 5A  F  O 4L 5D 4F  L 5D
- 7 L1  3A*1                 A               F               2L
+ 7 R2   O/6 5D  F 4S 5D  F  O D  M 4S 5D  M O D  F 4B 5D  F  O 4Z 5K 4F  Z 5K
+ 7 L1  3D*1                 D               F               2Z
              3                3           2                     3
- 7 L2   O/6 3H 4A  F  A 3H  O H 4A  E  A 3H O I 4A  F  A 3I  O  F  I 4D 3I  F
+ 7 L2   O/6 3S 4D  F  D 3S  O S 4D  M  D 3S O B 4D  F  D 3B  O  F  B 4K 3B  F
 
         0                                   0                9
- 8 R1  5F*1                H                I               4K
+ 8 R1  5F*1                S                B               4T
              7  9        8                     7  8
- 8 R2   O/6 4K 5D 4F  K 5D O 4K 5D 4F  K 5D O 4K 5C 4F  I K  O F I 3K 4F I
- 8 L1  2K*1                K                K                K
- 8 L2   O/6 3F  I 4D 3I  F O  F  I 4D 3I  F O  F  I 4C 3I F  O F I 4C 3I F
+ 8 R2   O/6 4T 5K 4F  T 5K O 4T 5K 4F  T 5K O 4T 5R 4F  B T  O F B 3T 4F B
+ 8 L1  2T*1                T                T                T
+ 8 L2   O/6 3F  B 4K 3B  F O  F  B 4K 3B  F O  F  B 4R 3B F  O F B 4R 3B F
 
         9                   0                                9
- 9 R1  4K*1                5A               B               4D
+ 9 R1  4T*1                5D               J               4K
                                                        7  8
- 9 R2   O/6 4D  I 3K 4D  I  O D  I 3K 4D  I O D  H 3K 4B  D  O 3K 4B 3D K 4B
- 9 L1  2D*1                 D               D                D
+ 9 R2   O/6 4K  B 3T 4K  B  O K  B 3T 4K  B O K  S 3T 4J  K  O 3T 4J 3K T 4J
+ 9 L1  2K*1                 K               K                K
              3  4             3  4
- 9 L2   O/6 2K 3D 4B 3D 2K  O K 3D  I  D 2K O K 3D  H  D 2K  O  K 3D  H D 2K
+ 9 L2   O/6 2T 3K 4J 3K 2T  O T 3K  B  K 2T O T 3K  S  K 2T  O  T 3K  S K 2T
 
         0                   9
-10 R1  5D*1                 D                D                D
+10 R1  5K*1                 K                K                K
              7  9        8
-10 R2   O/6 4I 5A 4D  I 5A  O 4I 5A 4D  I 5A O 4I 5A 4D  I 5A O 4I 5A 4D  I 5A
-10 L1  1I*1                2I                I                I
+10 R2   O/6 4B 5D 4K  B 5D  O 4B 5D 4K  B 5D O 4B 5D 4K  B 5D O 4B 5D 4K  B 5D
+10 L1  1B*1                2B                B                B
              3
-10 L2   O/6 3D  I 4A 3I  D  O  D  I 4A 3I  D O  D  I 4A 3I  D O  D  I 4A 3I  D
+10 L2   O/6 3K  B 4D 3B  K  O  K  B 4D 3B  K O  K  B 4D 3B  K O  K  B 4D 3B  K
 
         0                  9
-11 R1  5F*1                D                D                D
-11 R2   O/6 4I 5A 4D  I 5A O 4I 5A 4D  I 5A O 4I 5A 4D  I 5A O 4I 5A 4D  I 5A
-11 L1  2I*1                I                I                I
-11 L2   O/6 3D  I 4A 3I  D O  D  I 4A 3I  D O  D  I 4A 3I  D O  D  I 4A 3I  D
+11 R1  5F*1                K                K                K
+11 R2   O/6 4B 5D 4K  B 5D O 4B 5D 4K  B 5D O 4B 5D 4K  B 5D O 4B 5D 4K  B 5D
+11 L1  2B*1                B                B                B
+11 L2   O/6 3K  B 4D 3B  K O  K  B 4D 3B  K O  K  B 4D 3B  K O  K  B 4D 3B  K
 
         9                  0
-12 R1  5D*1                K                6A                5H
+12 R1  5K*1                T                6D                5S
                          8    7  8
-12 R2   O/6 4K 5B 4D  K 5B O 4K 5B 4D  K 5B  O 4K 5B 4D  K 5B  O 4K 5B 4D  K 5B
-12 L1  2I*1                I                 I                 I
+12 R2   O/6 4T 5J 4K  T 5J O 4T 5J 4K  T 5J  O 4T 5J 4K  T 5J  O 4T 5J 4K  T 5J
+12 L1  2B*1                B                 B                 B
              3
-12 L2   O/6 3D  H 4B 3H  D O  D  H 4B 3H  D  O  D  H 4B 3H  D  O  D  H 4B 3H  D
+12 L2   O/6 3K  S 4J 3S  K O  K  S 4J 3S  K  O  K  S 4J 3S  K  O  K  S 4J 3S  K
 
-13 R1  5K*1              I             I             I
+13 R1  5T*1              B             B             B
              7 8                         7 9
-13 R2   O/6 5A D 4D 5A D O A D 4D 5A D O A E 4E 5A E O A E 4E 5A E
-13 L1  2I*1              I             I             I
+13 R2   O/6 5D K 4K 5D K O D K 4K 5D K O D M 4M 5D M O D M 4M 5D M
+13 L1  2B*1              B             B             B
                                          3
-13 L2   O/6 3D I 4A 3I D O D I 4A 3I D O E I 4A 3I E O E I 4A 3I E
+13 L2   O/6 3K B 4D 3B K O K B 4D 3B K O M B 4D 3B M O M B 4D 3B M
 
         0                   9                               0
-14 R1  5I*1                 I               I               K
+14 R1  5B*1                 B               B               T
              7  9        8                                    7
-14 R2   O/6 5B  F 4I 5B  F  O B  F 4I 5B  F O B  F 4I 5B  F O B  F 4H 5B  F
-14 L1  2B*1                3B               B               B
+14 R2   O/6 5J  F 4B 5J  F  O J  F 4B 5J  F O J  F 4B 5J  F O J  F 4S 5J  F
+14 L1  2J*1                3J               J               J
              3                                                2
-14 L2   O/6 3I 4B  F  B 3I  O I 4B  F  B 3I O I 4B  F  B 3I O H 4B  F  B 3H
+14 L2   O/6 3B 4J  F  J 3B  O B 4J  F  J 3B O B 4J  F  J 3B O S 4J  F  J 3S
 
         0
-15 R1  6A*1                5H               H               H
+15 R1  6D*1                5S               S               S
              7  9                                9
-15 R2   O/6 5A  F 4H 5A  F  O A  F 4H 5A  F O A  E 4H 5A  E O A  E 4H 5A  E
-15 L1  3A*1                 A               A               A
+15 R2   O/6 5D  F 4S 5D  F  O D  F 4S 5D  F O D  M 4S 5D  M O D  M 4S 5D  M
+15 L1  3D*1                 D               D               D
              3                                3
-15 L2   O/6 3H 4A  F  A 3H  O H 4A  F  A 3H O H 4A  E  A 3H O H 4A  E  A 3H
+15 L2   O/6 3S 4D  F  D 3S  O S 4D  F  D 3S O S 4D  M  D 3S O S 4D  M  D 3S
 
-16 R1  5H*1               H               H                H
+16 R1  5S*1               S               S                S
                 9               8               9                9
-16 R2   O/6 4L 5E 4F L 5E O 4L 5C 4F L 5C O 4L 5F 4F  L 5F O 4L 5E 4F  L 5E
-16 L1  2H*1               H               H                H
+16 R2   O/6 4Z 5M 4F Z 5M O 4Z 5R 4F Z 5R O 4Z 5F 4F  Z 5F O 4Z 5M 4F  Z 5M
+16 L1  2S*1               S               S                S
              3                                                            3
-16 L2   O/6 3C  H  L H  C O  C  H  L H  C O  C  H 4C 3H  C O  C  H 4C 3H  C
+16 L2   O/6 3R  S  Z S  R O  R  S  Z S  R O  R  S 4R 3S  R O  R  S 4R 3S  R
 
         0
-17 R1  5C*1              A             A             A
+17 R1  5R*1              D             D             D
              7
-17 R2   O/6 4F  H A F  H O E  H A E  H O C  H A C  H O E  H A   E   H
-17 L1  2A*1              A             A             A
+17 R2   O/6 4F  S D F  S O M  S D M  S O R  S D R  S O M  S D   M   S
+17 L1  2D*1              D             D             D
              3  4
-17 L2   O/6 2H 3A H A 2H O H 3A H A 2H O H 3A H A 2H O H 3A H/4   A
+17 L2   O/6 2S 3D S D 2S O S 3D S D 2S O S 3D S D 2S O S 3D S/4   D
 
         0                   9               0               9
-18 R1  5A*1                 A               B               A
+18 R1  5D*1                 D               J               D
                       7   8                               8
-18 R2   O/6 4H    K A H   K O H   K A H   K O H   K A H   K O H   K A H   K
-18 L1  2E*1                 E               E               E
+18 R2   O/6 4S    T D S   T O S   T D S   T O S   T D S   T O S   T D S   T
+18 L1  2M*1                 M               M               M
                 4
-18 L2   O/4    3A   K   A   O   A   K   A   O   A   K   A   O   A   K   A
+18 L2   O/4    3D   T   D   O   D   T   D   O   D   T   D   O   D   T   D
 
         9                   0
-19 R1  5A*1                 C               E                  F
+19 R1  5D*1                 R               M                  F
                               7   8           7    9              7    9
-19 R2   O/6 4F    K A F   K O F   I A F   I O H   5A 4A H   5A O 4I   5A 4A I   5A
+19 R2   O/6 4F    T D F   T O F   B D F   B O S   5D 4D S   5D O 4B   5D 4D B   5D
 19 L1  2F*1                 F               F                  F
                                     5                 5                   5
-19 L2   O/4    3A   K   A   O   A   I   A   O   A     H   A    O    A     F   A
+19 L2   O/4    3D   T   D   O   D   B   D   O   D     S   D    O    D     F   D
 
         0                       9                    0                    9
-20 R1  5D*1                     D                    F                    D
+20 R1  5K*1                     K                    F                    K
                         7     8                                         8
-20 R2   O/6 4K    5B 4D K    5B O 4K   5B 4D K    5B O 4K   5B 4D K    5B O 4K   5B 4D K    5B
-20 L1  2H*1                     H                    H                    H
+20 R2   O/6 4T    5J 4K T    5J O 4T   5J 4K T    5J O 4T   5J 4K T    5J O 4T   5J 4K T    5J
+20 L1  2S*1                     S                    S                    S
                 4
-20 L2   O/4    3D    4B   3D    O    D    4B   3D    O    D    4B   3D    O    D    4B   3D
+20 L2   O/4    3K    4J   3K    O    K    4J   3K    O    K    4J   3K    O    K    4J   3K
 
                                 0
-21 R1  5D*1                     F                    H                   I
+21 R1  5K*1                     F                    S                   B
                    8                    8               7    8              7    8
-21 R2   O/6 4I    5B 4D I    5B O 4I   5A 4D I    5A O 4I   5A 4D I   5A O 4I   5A 4D I   5A
-21 L1  2I*1                     I                    I                   I
+21 R2   O/6 4B    5J 4K B    5J O 4B   5D 4K B    5D O 4B   5D 4K B   5D O 4B   5D 4K B   5D
+21 L1  2B*1                     B                    B                   B
                                            5                    5                   5
-21 L2   O/4    3D    4B   3D    O    D    4A   3D    O    D     K   D    O    D     I   D
+21 L2   O/4    3K    4J   3K    O    K    4D   3K    O    K     T   K    O    K     B   K
 
         0                                                              0
-22 R1  5H*1                     H                   I                  F
+22 R1  5S*1                     S                   B                  F
                   9                                       8                    8         9
-22 R2   O/6 5A    D 4H 5A    D  O A   D 4H 5A    D  O A   C 4I 5A    C O 4L   5C 4F   L 5C
-22 L1  2D*1                    3A                  2F                  H
+22 R2   O/6 5D    K 4S 5D    K  O D   K 4S 5D    K  O D   R 4B 5D    R O 4Z   5R 4F   Z 5R
+22 L1  2K*1                    3D                  2F                  S
                 4                                       2                   2
-22 L2   O/4    3H   4A    3H    O   H   4A    3H    O   C   4A    3C   O    C     L/6 H  C
+22 L2   O/4    3S   4D    3S    O   S   4D    3S    O   R   4D    3R   O    R     Z/6 S  R
 
         0                  0
-23 R1  5E*1                C            F             E
+23 R1  5M*1                R            F             M
              7  9             7 8
-23 R2   O/6 4H 5A 4E  H 5A O 4I L C I L O I L  F  I L O I L  E  I L
-23 L1  3A*1                A            A             A
+23 R2   O/6 4S 5D 4M  S 5D O 4B Z R B Z O B Z  F  B Z O B Z  M  B Z
+23 L1  3D*1                D            D             D
              3           2    3                         2
-23 L2   O/6 3E  H 4A 3H  E O  F I L I F O F I 4C 3I F O E I 4C 3I E
+23 L2   O/6 3M  S 4D 3S  M O  F B Z B F O F B 4R 3B F O M B 4R 3B M
 
-24 R1  5E*1                 C            F             E
+24 R1  5M*1                 R            F             M
                          9       8
-24 R2   O/6 4H 5A 4E  H 5A  O 4I L C I L O I L  F  I L O I L  E  I L
-24 L1  3A*1                2L            L             L
+24 R2   O/6 4S 5D 4M  S 5D  O 4B Z R B Z O B Z  F  B Z O B Z  M  B Z
+24 L1  3D*1                2Z            Z             Z
              3                                           3
-24 L2   O/6 3E  H 4A 3H  E  O  F I L I F O F I 4C 3I F O E I 4C 3I E
+24 L2   O/6 3M  S 4D 3S  M  O  F B Z B F O F B 4R 3B F O M B 4R 3B M
 
-25 R1  5E*1                C            G             E
+25 R1  5M*1                R            P             M
                 9               8                       7  9
-25 R2   O/6 4J 5B 4E  J 5B O 4J L C J L O J L  G  J L O I 5C 4E  I 5C
-25 L1  2J*1                J            J             J
+25 R2   O/6 4L 5J 4M  L 5J O 4L Z R L Z O L Z  P  L Z O B 5R 4M  B 5R
+25 L1  2L*1                L            L             L
              3                3                         3
-25 L2   O/6 3E  J 4B 3J  E O  G J L J G O G J 4C 3J G O E  I 4C 3I  E
+25 L2   O/6 3M  L 4J 3L  M O  P L Z L P O P L 4R 3L P O M  B 4R 3B  M
 
         0                  0
-26 R1  5E*1                J             L             6A
+26 R1  5M*1                L             Z             6D
                 8            7             7 8
-26 R2   O/6 4J 5B 4E  J 5B O B E 4J 5B E O D G 4J 5D G  O D G 4I 5D G
-26 L1  2J*1                J             J              I
+26 R2   O/6 4L 5J 4M  L 5J O J M 4L 5J M O K P 4L 5K P  O K P 4B 5K P
+26 L1  2L*1                L             L              B
              3                             3
-26 L2   O/6 3E  J 4B 3J  E O E J 4B 3J E O D G 4A 3G D  O D G 4A 3G D
+26 L2   O/6 3M  L 4J 3L  M O M L 4J 3L M O K P 4D 3P K  O K P 4D 3P K
 
-27 R1  6A*1              5K             6B                5F
+27 R1  6D*1              5T             6J                5F
              7 9     7 8                    7  8
-27 R2   O/6 5B F 4F 5B F  O B F 4F 5B F  O 4K 5B 4F  K 5B  O 4K 5B 4F  K 5B
-27 L1  2B*1              3B             2B                3B
+27 R2   O/6 5J F 4F 5J F  O J F 4F 5J F  O 4T 5J 4F  T 5J  O 4T 5J 4F  T 5J
+27 L1  2J*1              3J             2J                3J
              3                              3
-27 L2   O/6 3I K 4B 3K I  O I K 4B 3K I  O  I  K 4B 3K  I  O  I  K 4B 3K  I
+27 L2   O/6 3B T 4J 3T B  O B T 4J 3T B  O  B  T 4J 3T  B  O  B  T 4J 3T  B
 
-28 R1  5K*1               I             6A                5D
+28 R1  5T*1               B             6D                5K
              7 8                            7  9
-28 R2   O/6 5A D 4D 5A D  O A D 4D 5A D  O 4I 5A 4D  I 5A  O 4I 5A 4D  I 5A
+28 R2   O/6 5D K 4K 5D K  O D K 4K 5D K  O 4B 5D 4K  B 5D  O 4B 5D 4K  B 5D
                           1                                1
-28 L1  2D*1              3A             2D                3A
+28 L1  2K*1              3D             2K                3D
              3         2                    3           2
-28 L2   O/6 3D I 4A 3I D  O D I 4A 3I D  O  D  I 4A 3I  D  O  D  I 4A 3I  D
+28 L2   O/6 3K B 4D 3B K  O K B 4D 3B K  O  K  B 4D 3B  K  O  K  B 4D 3B  K
 
-29 R1  5D*1              E             F             D
+29 R1  5K*1              M             F             K
              7 8
-29 R2   O/6 4H K  B  H K O H K  B  H K O H K  B  H K O H K  B  H K
-29 L1  2D*1              K             D             K
+29 R2   O/6 4S T  J  S T O S T  J  S T O S T  J  S T O S T  J  S T
+29 L1  2K*1              T             K             T
              3
-29 L2   O/6 3D H 4D 3H D O D H 4D 3H D O D H 4D 3H D O D H 4D 3H D
+29 L2   O/6 3K S 4K 3S K O K S 4K 3S K O K S 4K 3S K O K S 4K 3S K
 
-30 R1  5B*1                  A                A                 6A
+30 R1  5J*1                  D                D                 6D
                                                                     7   8
-30 R2   O/6 4F    I B F   I  O F   I A   F I  O   D   F A D   F  O 5D   F A   D F
+30 R2   O/6 4F    B J F   B  O F   B D   F B  O   K   F D K   F  O 5K   F D   K F
                              2                                   2
-30 L1  2F*1                 3A               2F                 3A
+30 L1  2F*1                 3D               2F                 3D
                 4   5                               4   5
-30 L2   O/4    3F   I   F    O   F   I/6 F A  O/4   F   J   F    O    F   J/6 F A
+30 L2   O/4    3F   B   F    O   F   B/6 F D  O/4   F   L   F    O    F   L/6 F D
 
-31 R1  6A*1              5K             6B                5E
+31 R1  6D*1              5T             6J                5M
              7 9       8                    7  8
-31 R2   O/6 5B F 4F 5B F  O B F 4F 5B F  O 4K 5B 4E  K 5B  O 4K 5B 4E  K 5B
-31 L1  1K*1              2K             1K                2K
+31 R2   O/6 5J F 4F 5J F  O J F 4F 5J F  O 4T 5J 4M  T 5J  O 4T 5J 4M  T 5J
+31 L1  1T*1              2T             1T                2T
              3                              3
-31 L2   O/6 3F K 4B 3K F  O F K 4B 3K F  O  E  I 4B 3I  E  O  E  I 4B 3I  E
+31 L2   O/6 3F T 4J 3T F  O F T 4J 3T F  O  M  B 4J 3B  M  O  M  B 4J 3B  M
 
-32 R1  5K*1               I             6A                5D
+32 R1  5T*1               B             6D                5K
              7 8                            7  9
-32 R2   O/6 5A D 4D 5A D  O A D 4D 5A D  O 4I 5A 4D  I 5A  O 4I 5A 4D  I 5A
+32 R2   O/6 5D K 4K 5D K  O D K 4K 5D K  O 4B 5D 4K  B 5D  O 4B 5D 4K  B 5D
                           1                                1
-32 L1  2D*1              3A             2D                3A
+32 L1  2K*1              3D             2K                3D
              3         2                    3           2
-32 L2   O/6 3D I 4A 3I D  O D I 4A 3I D  O  D  I 4A 3I  D  O  D  I 4A 3I  D
+32 L2   O/6 3K B 4D 3B K  O K B 4D 3B K  O  K  B 4D 3B  K  O  K  B 4D 3B  K
 
         0
-33 R1  5D*1                      F                     G                       F
+33 R1  5K*1                      F                     P                       F
              7     8
-33 R2   O/6 4J    5A 4D J    5A  O 4J   5A 4D    J 5A  O   4J   5A 4D J    5A  O 4J   5A 4D    J 5A
+33 R2   O/6 4L    5D 4K L    5D  O 4L   5D 4K    L 5D  O   4L   5D 4K L    5D  O 4L   5D 4K    L 5D
                                  2                                             1
-33 L1  2D*1                     3D                    2D                      3D
+33 L1  2K*1                     3K                    2K                      3K
                 4                                             4          3
-33 L2   O/4    3J    4A   3J     O    J    4A/6 3J  D  O/4    J    4A   3J     O    J    4F/6 3J  D
+33 L2   O/4    3L    4D   3L     O    L    4D/6 3L  K  O/4    L    4D   3L     O    L    4F/6 3L  K
 
-34 R1  5F*1                      H                     I                       H
+34 R1  5F*1                      S                     B                       S
              7     8                                        7    8
-34 R2   O/6 4K    5B 4B K    5B  O 4K   5B 4F    K 5B  O   4L   5C 4F L    5C  O 4L   5C 4F    L 5C
+34 R2   O/6 4T    5J 4J T    5J  O 4T   5J 4F    T 5J  O   4Z   5R 4F Z    5R  O 4Z   5R 4F    Z 5R
                                  1                                             1
-34 L1  2D*1                     3D                    2D                      3D
+34 L1  2K*1                     3K                    2K                      3K
                 4                                             4
-34 L2   O/4    3K    4F   3K     O    K    4B/6 3K  D  O/4    L    4C   3L     O    L    4H/6 3L  D
+34 L2   O/4    3T    4F   3T     O    T    4J/6 3T  K  O/4    Z    4R   3Z     O    Z    4S/6 3Z  K
 
-35 R1  5H*1                    I                   J                    6G
+35 R1  5S*1                    B                   L                    6P
              7    8                                                          7  8
-35 R2   O/6 5A    D 4D 5A   D  O A   D 4I   5A  D  O   A    D 4J 5A   D  O   J 6A 5D J 6A
-35 L1  2D*1                   3D                  2D                    3D
+35 R2   O/6 5D    K 4K 5D   K  O D   K 4B   5D  K  O   D    K 4L 5D   K  O   L 6D 5K L 6D
+35 L1  2K*1                   3K                  2K                    3K
                 4                                         4    5             3
-35 L2   O/4    4A    H    A    O   A    D/6  A 3D  O/4   4A    G    A    O/6 A  D  J D  A
+35 L2   O/4    4D    S    D    O   D    K/6  D 3K  O/4   4D    P    D    O/6 D  K  L K  D
 
                             9                                 0
-36 R1  6F*1                5K               6B               5H
+36 R1  6F*1                5T               6J               5S
              7  8                                 8        9
-36 R2   O/6 5F  I 4K 5F  I  O F  I 4K 5F  I  O E  I 4K 5E  I  O B  D 4H 5B  D
-36 L1  3D*1                 D                D                D
+36 R2   O/6 5F  B 4T 5F  B  O F  B 4T 5F  B  O M  B 4T 5M  B  O J  K 4S 5J  K
+36 L1  3K*1                 K                K                K
              3
-36 L2   O/6 3K 4C  I  C 3K  O K 4C  I  C 3K  O K 4B  I  B 3K  O K 4B  D  B 3K
+36 L2   O/6 3T 4R  B  R 3T  O T 4R  B  R 3T  O T 4J  B  J 3T  O T 4J  K  J 3T
 
         0                  9
-37 R1  5I*1                D                D                D
+37 R1  5B*1                K                K                K
              7  8
-37 R2   O/6 4I 5A 4D  I 5A O 4I 5A 4D  I 5A O 4I 5A 4D  I 5A O 4I 5A 4D  I 5A
-37 L1  2I*1                I                I                I
+37 R2   O/6 4B 5D 4K  B 5D O 4B 5D 4K  B 5D O 4B 5D 4K  B 5D O 4B 5D 4K  B 5D
+37 L1  2B*1                B                B                B
              3
-37 L2   O/6 3D  I 4A 3I  D O  D  I 4A 3I  D O  D  I 4A 3I  D O  D  I 4A 3I  D
+37 L2   O/6 3K  B 4D 3B  K O  K  B 4D 3B  K O  K  B 4D 3B  K O  K  B 4D 3B  K
 
                            9
-38 R1  5F*1                D                6A                5H
+38 R1  5F*1                K                6D                5S
              7  8                               7  8
-38 R2   O/6 4K 5B 4D  K 5B O 4K 5B 4D  K 5B  O 4K 5B 4D  K 5B  O 4K 5B 4D  K 5B
-38 L1  2I*1                I                 I                 I
+38 R2   O/6 4T 5J 4K  T 5J O 4T 5J 4K  T 5J  O 4T 5J 4K  T 5J  O 4T 5J 4K  T 5J
+38 L1  2B*1                B                 B                 B
              3
-38 L2   O/6 3D  H 4B 3H  D O  D  H 4B 3H  D  O  D  H 4B 3H  D  O  D  H 4B 3H  D
+38 L2   O/6 3K  S 4J 3S  K O  K  S 4J 3S  K  O  K  S 4J 3S  K  O  K  S 4J 3S  K
 
                            9
-39 R1  5I*1                D                D                D
+39 R1  5B*1                K                K                K
              7  9        8
-39 R2   O/6 4I 5A 4D  I 5A O 4I 5A 4D  I 5A O 4I 5A 4D  I 5A O 4I 5A 4D  I 5A
-39 L1  2I*1                I                I                I
+39 R2   O/6 4B 5D 4K  B 5D O 4B 5D 4K  B 5D O 4B 5D 4K  B 5D O 4B 5D 4K  B 5D
+39 L1  2B*1                B                B                B
              3
-39 L2   O/6 3D  I 4A 3I  D O  D  I 4A 3I  D O  D  I 4A 3I  D O  D  I 4A 3I  D
+39 L2   O/6 3K  B 4D 3B  K O  K  B 4D 3B  K O  K  B 4D 3B  K O  K  B 4D 3B  K
 
                            9
-40 R1  5F*1                D                6F                5H
+40 R1  5F*1                K                6F                5S
                                                 7  8
-40 R2   O/6 4K 5B 4D  K 5B O 4K 5B 4D  K 5B  O 4K 5B 4D  K 5B  O 4K 5B 4D  K 5B
-40 L1  2I*1                I                 I                 I
+40 R2   O/6 4T 5J 4K  T 5J O 4T 5J 4K  T 5J  O 4T 5J 4K  T 5J  O 4T 5J 4K  T 5J
+40 L1  2B*1                B                 B                 B
              3
-40 L2   O/6 3D  H 4B 3H  D O  D  H 4B 3H  D  O  D  H 4B 3H  D  O  D  H 4B 3H  D
+40 L2   O/6 3K  S 4J 3S  K O  K  S 4J 3S  K  O  K  S 4J 3S  K  O  K  S 4J 3S  K
 
                            9                                 9
-41 R1  5I*1                D                F                D
+41 R1  5B*1                K                F                K
              7  8                                               7  8        9
-41 R2   O/6 4I 5A 4D  I 5A O 4I 5A 4D  I 5A O 4I 5A 4D  I 5A O 4I 5A 4D  I 5A
-41 L1  2I*1                I                I                I
+41 R2   O/6 4B 5D 4K  B 5D O 4B 5D 4K  B 5D O 4B 5D 4K  B 5D O 4B 5D 4K  B 5D
+41 L1  2B*1                B                B                B
              3
-41 L2   O/6 3D  I 4A 3I  D O  D  I 4A 3I  D O  D  I 4A 3I  D O  D  I 4A 3I  D
+41 L2   O/6 3K  B 4D 3B  K O  K  B 4D 3B  K O  K  B 4D 3B  K O  K  B 4D 3B  K
 
         0                  0
-42 R1  5B/2       4B      5A      4A      5B      4B      5A      4A
+42 R1  5J/2       4J      5D      4D      5J      4J      5D      4D
              7  8            7
-42 R2   O/6 4D  I  O D  I  O D  I  O D  I  O D  I  O D  I  O D  I  O D  I
-42 L1  2D*1                D               D               D
+42 R2   O/6 4K  B  O K  B  O K  B  O K  B  O K  B  O K  B  O K  B  O K  B
+42 L1  2K*1                K               K               K
              2  4
-42 L2   O/6 2I 3D  I D 2I  O I 3D  I D 2I  O I 3D  I D 2I  O I 3D  I D 2I
+42 L2   O/6 2B 3K  B K 2B  O B 3K  B K 2B  O B 3K  B K 2B  O B 3K  B K 2B
 
         0
-43 R1  4K/2      3K      4I     3I      4K     3K      4I     3I
+43 R1  4T/2      3T      4B     3B      4T     3T      4B     3B
              7 8
-43 R2   O/6 4A D  O  A D  O A D  O  A D  O A D  O  A D  O A D  O  A D
-43 L1  1I*1               I              I              I
+43 R2   O/6 4D K  O  D K  O D K  O  D K  O D K  O  D K  O D K  O  D K
+43 L1  1B*1               B              B              B
              3
-43 L2   O/6 2D I 3D 2I D  O D I 3D 2I D  O D I 3D 2I D  O D I 3D 2I D
+43 L2   O/6 2K B 3K 2B K  O K B 3K 2B K  O K B 3K 2B K  O K B 3K 2B K
 
-44 R1  4K/2      3K      4I     3I      4K     3K      4I     3I
-44 R2   O/6 4A D  O  A D  O A D  O  A D  O A D  O  A D  O A D  O  A D
-44 L1  1I*1               I              I              I
+44 R1  4T/2      3T      4B     3B      4T     3T      4B     3B
+44 R2   O/6 4D K  O  D K  O D K  O  D K  O D K  O  D K  O D K  O  D K
+44 L1  1B*1               B              B              B
              3
-44 L2   O/6 2D I 3D 2I D  O D I 3D 2I D  O D I 3D 2I D  O D I 3D 2I D
+44 L2   O/6 2K B 3K 2B K  O K B 3K 2B K  O K B 3K 2B K  O K B 3K 2B K
 
                                           9                7
-45 R1   O*2                              6I*1             4I
+45 R1   O*2                              6B*1             4B
              6 7  9  6       6       6             9    6    6       6
-45 R2   O/6 3A D  I 4A D  I 5A D  I 6A D  O   D A 5I  D A  O A D  I 6A D
+45 R2   O/6 3D K  B 4D K  B 5D K  B 6D K  O   K D 5B  K D  O D K  B 6D K
         1
-45 L1  1I*1              4A              6A               3I
+45 L1  1B*1              4D              6D               3B
              3 4  5  3       3       3             5    3            3
-45 L2   O/6 2D I 3A  D I  O 4D I 5A  D I  O   I D  A 4I D  O D I 5A  D I
+45 L2   O/6 2K B 3D  K B  O 4K B 5D  K B  O   B K  D 4B K  O K B 5D  K B
 
         9                 7              9              7
-46 R1  6I*1              4I             6I             4I
+46 R1  6B*1              4B             6B             4B
                   9         6       6           9         6       6
-46 R2   O/6 6D A 5I  D A  O A D  I 6A D  O D A 5I  D A  O A D  I 6A D
-46 L1  6A*1              3I             6A             3I
+46 R2   O/6 6K D 5B  K D  O D K  B 6D K  O K D 5B  K D  O D K  B 6D K
+46 L1  6D*1              3B             6D             3B
                   5                 3           5                 3
-46 L2   O/6 5I D  A 4I D  O D I 5A  D I  O I D  A 4I D  O D I 5A  D I
+46 L2   O/6 5B K  D 4B K  O K B 5D  K B  O B K  D 4B K  O K B 5D  K B
 
         9
-47 R1  6I*1               O*3
+47 R1  6B*1               O*3
                   9       7    6 8  0    6  7  6            7  6
-47 R2   O/6 6D A 5I  D A 4I   5A I 6A 5I A 4I 5A I 6A 5I A 4I 5A I 6A 5I A
+47 R2   O/6 6K D 5B  K D 4B   5D B 6D 5B D 4B 5D B 6D 5B D 4B 5D B 6D 5B D
                           1
-47 L1  6A*1              3I                 I               I
+47 L1  6D*1              3B                 B               B
                   5            3 4  5
-47 L2   O/6 5I D  A 4I D  O    D I 5D 4I D  O  D I 5D 4I D  O  D I 5D 4I D
+47 L2   O/6 5B K  D 4B K  O    K B 5K 4B K  O  K B 5K 4B K  O  K B 5K 4B K
 
         7    6
-48 R2  4I/6 5A I 6A 5I A 4I 5A I 6A 5I A 4I 5A I 6A 5I A 4I 5A I 6A 5I A
-48 L1  3I*1               I               I               I
-48 L2   O/6 4D I 5D 4I D  O  D I 5D 4I D  O  D I 5D 4I D  O  D I 5D 4I D
+48 R2  4B/6 5D B 6D 5B D 4B 5D B 6D 5B D 4B 5D B 6D 5B D 4B 5D B 6D 5B D
+48 L1  3B*1               B               B               B
+48 L2   O/6 4K B 5K 4B K  O  K B 5K 4B K  O  K B 5K 4B K  O  K B 5K 4B K
 
                                  70
-49 R1  4I*1 5II  O              4DA
+49 R1  4B*1 5BB  O              4KD
                        3
-49 L1  3I*1 2IDA O*3/4 C/12 D F  D*3/4!  C/8 D
+49 L1  3B*1 2BKD O*3/4 R/12 K F  K*3/4!  R/8 K
 
         69
-50 R1  4AI*4
+50 R1  4DB*4
          54
-50 L1  1IID*4
+50 L1  1BBK*4

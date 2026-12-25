@@ -21,25 +21,42 @@
    * { box-sizing: border-box; }
    body {
       margin: 0;
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
       background: var(--paper);
       color: var(--ink);
       font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
    }
+   /* two lines: author, title and transcriber; then the piece's numbers, the toggles and the loader */
    header {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 56px 32px 24px;
+      padding: 16px 0 10px;
       border-bottom: 1px solid var(--faint);
    }
-   header .author { font-size: 15px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
-   header h1 { font-weight: normal; font-size: 34px; line-height: 1.2; margin: 8px 0 4px; }
-   header .sub { color: var(--muted); font-style: italic; }
-   header .meta { margin-top: 14px; font-size: 14px; color: var(--muted); display: flex; gap: 24px; flex-wrap: wrap; align-items: center; }
+   header .titleline { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 14px; }
+   header .author { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+   header h1 { font-weight: normal; font-size: 22px; line-height: 1.25; margin: 0; }
+   header .sub { color: var(--muted); font-style: italic; font-size: 14px; }
+   header .meta { margin-top: 8px; font-size: 13px; color: var(--muted); display: flex; column-gap: 20px; row-gap: 6px; flex-wrap: wrap; align-items: center; }
    header .meta b { color: var(--ink); font-weight: normal; }
    .toggles label { cursor: pointer; user-select: none; margin-right: 14px; }
    .toggles input { accent-color: var(--ink); vertical-align: -1px; }
 
-   main { max-width: 1100px; margin: 0 auto; padding: 24px 32px 96px; }
+   /* the header and the score are laid out in pages, one screen wide, that turn to the right: each page is a
+      column of #pages, and the column gap equals its horizontal padding, so one page is exactly its width */
+   #pages {
+      flex: 1 1 auto;
+      min-height: 0;
+      width: 100%;
+      padding: 0 32px 96px;
+      column-count: 1;
+      column-gap: 64px;
+      column-fill: auto;
+      overflow: hidden;
+   }
+   header, .bar, .warnings { break-inside: avoid; }
+   .section-title, .section-meta { break-after: avoid; }
 
    .bar {
       display: flex;
@@ -127,34 +144,50 @@
    .hl { background: rgba(214, 196, 160, .28); }
    .pc .plus { font-size: .5em; color: var(--muted); vertical-align: middle; }
    /* loader */
-   .loader { display: flex; gap: 8px; margin-top: 18px; max-width: 760px; }
+   .loader { display: flex; gap: 6px; flex: 0 1 420px; }
    .loader input[type=text] {
-      flex: 1; font: inherit; font-size: 14px; padding: 7px 10px;
+      flex: 1; min-width: 0; font: inherit; font-size: 13px; padding: 3px 8px;
       border: 1px solid var(--faint); border-radius: 4px; background: #fff; color: var(--ink);
    }
    .loader button {
-      font: inherit; font-size: 14px; padding: 7px 16px; cursor: pointer;
+      font: inherit; font-size: 13px; padding: 3px 12px; cursor: pointer;
       border: 1px solid var(--ink); border-radius: 4px; background: var(--ink); color: var(--paper);
    }
-   .status { margin-top: 10px; font-size: 13px; color: var(--muted); min-height: 1em; }
+   .status { font-size: 12px; color: var(--muted); }
    .status.bad { color: #b3261e; }
    .warnings { margin: 18px 0 0; padding: 12px 16px; background: #fbefe6; border-radius: 4px; font-size: 13px; color: #8a4b20; }
    .warnings summary { cursor: pointer; }
    .warnings ul { margin: 8px 0 0; padding-left: 18px; }
-   .section-title { font-weight: normal; font-size: 28px; margin: 48px 0 0; }
+   .section-title { font-weight: normal; font-size: 22px; margin: 32px 0 0; }
    .section-title:first-child { margin-top: 8px; }
-   .section-meta { color: var(--muted); font-size: 14px; margin: 4px 0 8px; }
+   .section-meta { color: var(--muted); font-size: 13px; margin: 2px 0 0; }
    .barno { cursor: pointer; }
    .barno:hover { color: var(--ink); }
-   body.dragging main { outline: 2px dashed var(--muted); outline-offset: -12px; }
+   .repeat .barno { font-style: italic; opacity: .55; }
+   .pager {
+      position: fixed; right: 112px; bottom: 44px;
+      display: flex; align-items: center; gap: 4px;
+      font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums;
+   }
+   .pager button {
+      font: inherit; font-size: 22px; line-height: 1; padding: 2px 10px; cursor: pointer;
+      border: 0; background: none; color: var(--muted);
+   }
+   .pager button:hover:not(:disabled) { color: var(--ink); }
+   .pager button:disabled { opacity: .3; cursor: default; }
+   main { padding-top: 12px; }
+   body.dragging #pages { outline: 2px dashed var(--muted); outline-offset: -12px; }
 </style>
 </head>
 <body class="colorpc">
 
+<div id="pages">
 <header>
-   <div class="author" id="author"></div>
-   <h1 id="title">tnote</h1>
-   <div class="sub" id="sub"></div>
+   <div class="titleline">
+      <span class="author" id="author"></span>
+      <h1 id="title">tnote</h1>
+      <span class="sub" id="sub"></span>
+   </div>
    <div class="meta">
       <span id="info"></span>
       <span class="toggles">
@@ -162,15 +195,16 @@
          <label><input type="checkbox" id="t-sus" checked> durations</label>
          <label><input type="checkbox" id="t-col" checked> octave colours</label>
       </span>
+      <form class="loader" id="loader">
+         <input type="text" id="url" placeholder="Link to a tnote file" spellcheck="false">
+         <button type="submit">Load</button>
+      </form>
+      <span class="status" id="status"></span>
    </div>
-   <form class="loader" id="loader">
-      <input type="text" id="url" placeholder="Link to a tnote file" spellcheck="false">
-      <button type="submit">Load</button>
-   </form>
-   <div class="status" id="status"></div>
 </header>
 
 <main id="music"></main>
+</div>
 
 <script src="parse.js"></script>
 <script>
@@ -199,8 +233,11 @@
 
    var Q = 960;
 
-   var renderBar = function (bar, section) {
-      var wrap = bar.el = el ('section', 'bar');
+   // A bar can be drawn more than once (see the pager): bar.els holds all its drawings, t.cells the cells of all of them.
+   var renderBar = function (bar, section, repeat) {
+      var wrap = el ('section', 'bar' + (repeat ? ' repeat' : ''));
+      (bar.els = bar.els || []).push (wrap);
+      bar.section = section;
       var barno = el ('div', 'barno', bar.n);
       barno.title = 'Play from here';
       barno.addEventListener ('click', function () {Player.from (bar.start)});
@@ -247,7 +284,7 @@
             var marks = t.text.replace (/^.*?(\*\d+(?:\/\d+)?|\/\d+)?([_^~!]*)$/, '$2').replace (/_/g, '');
             var post = esc (t.durationMark.replace ('*', '×')) + (marks ? '<span class="orn">' + esc (marks) + '</span>' : '') + (t.tieOut ? '<span class="tie">‿</span>' : '');
 
-            t.cells = [];
+            t.cells = t.cells || [];
             [[pre, 'pre', base], [pc, 'pc', base + 1], [post, 'post', base + 2]].forEach (function (c) {
                var cell = place (el ('div', c [1], c [0]), nrow, c [2]);
                cell.dataset.slot = s;
@@ -314,11 +351,13 @@
             piece.warnings.map (function (x) {return '<li>' + esc (x) + '</li>'}).join ('') + '</ul>';
          music.appendChild (w);
       }
+      var all = [];
       sections.forEach (function (S) {
          music.appendChild (el ('h2', 'section-title', esc (S.s.title)));
          music.appendChild (el ('div', 'section-meta', '♩ = ' + S.s.bpm + ' &nbsp;·&nbsp; ' + S.s.bpb + ' beats per bar &nbsp;·&nbsp; ' + S.s.bars + ' bars'));
-         S.bars.sort (function (a, b) {return a.n - b.n}).forEach (function (bar) {music.appendChild (renderBar (bar, S.s))});
+         S.bars.sort (function (a, b) {return a.n - b.n}).forEach (function (bar) {music.appendChild (renderBar (bar, S.s)); all.push (bar)});
       });
+      return all;
    };
 
    // *** PLAYER ***
@@ -381,8 +420,7 @@
                t.cells.forEach (function (c) {c.classList.add ('playing')});
                if (t.barObj !== lastBar) {
                   lastBar = t.barObj;
-                  var r = t.barObj.el.getBoundingClientRect ();
-                  if (r.top < 0 || r.bottom > window.innerHeight) t.barObj.el.scrollIntoView ({block: 'center', behavior: 'smooth'});
+                  Pager.show (t.barObj);
                }
             });
             later (wait + t.duration, function () {t.cells.forEach (function (c) {c.classList.remove ('playing')})});
@@ -464,10 +502,111 @@
             init ();
             t.octaves.forEach (function (o, i) {
                if (o === null) return;
-               var pitch = 12 * (o + 1) + 'ABCDEFGHIJKL'.indexOf (t.letters [i]);
+               var pitch = 12 * (o + 1) + 'DJRKMFPSBLTZ'.indexOf (t.letters [i]);
                sound (pitch, t.duration, maxFor (t.section), ctx.currentTime, out);
             });
          }
+      };
+   }) ();
+
+   // *** PAGER ***
+   // Turns the pages of the score: arrow keys, page up/down, home/end, the wheel or trackpad, swiping, or the arrows
+   // next to the play button.
+   //
+   // Each page starts by repeating the last bar of the page before, and during playback the page turns as soon as that
+   // last bar starts: it is then played from the top of the new page, so that the eyes are already there.
+
+   var Pager = (function () {
+      var main = $('pages'), page = 0;
+      var nav = el ('div', 'pager', '<button title="Previous page (←)">‹</button><span></span><button title="Next page (→)">›</button>');
+      var prev = nav.children [0], label = nav.children [1], next = nav.children [2];
+      document.body.appendChild (nav);
+
+      var width = function () {return main.clientWidth || 1};
+      var count = function () {return Math.max (1, Math.round (main.scrollWidth / width ()))};
+
+      var go = function (n, smooth) {
+         page = Math.max (0, Math.min (count () - 1, n));
+         main.scrollTo ({left: page * width (), behavior: smooth === false ? 'auto' : 'smooth'});
+         label.textContent = (page + 1) + ' / ' + count ();
+         prev.disabled = page === 0;
+         next.disabled = page === count () - 1;
+      };
+
+      var pageOf = function (e) {
+         var r = e.getBoundingClientRect (), m = main.getBoundingClientRect ();
+         return Math.floor ((r.left - m.left + main.scrollLeft + 1) / width ());
+      };
+
+      // Bars in score order; the repeated bars are recomputed whenever the layout changes.
+      var bars = [];
+      var layout = function () {
+         main.querySelectorAll ('.bar.repeat').forEach (function (e) {e.remove ()});
+         var live = function (e) {return e.isConnected};
+         bars.forEach (function (b) {
+            b.els = b.els.filter (live);
+            b.voices.forEach (function (v) {v.tokens.forEach (function (t) {t.cells = t.cells.filter (live)})});
+         });
+         var i = 0;
+         for (var k = 1; k < count (); k++) {
+            while (i < bars.length && pageOf (bars [i].els [0]) < k) i++;
+            if (i === bars.length) break;
+            // Nothing to repeat before the first bar; a page that starts in the middle of a very tall bar, or whose first
+            // bar was pushed there by the previous repeat, gets no repeat either.
+            var before = bars [i - 1];
+            if (! before || before.els.length > 1 || pageOf (bars [i].els [0]) !== k) continue;
+            // Insert before whatever starts the page: the bar, or the title of its section.
+            var first = bars [i].els [0];
+            while (first.previousElementSibling && pageOf (first.previousElementSibling) >= k) first = first.previousElementSibling;
+            first.parentNode.insertBefore (renderBar (before, before.section, true), first);
+         }
+      };
+
+      prev.addEventListener ('click', function () {go (page - 1)});
+      next.addEventListener ('click', function () {go (page + 1)});
+
+      document.addEventListener ('keydown', function (e) {
+         if (e.target.tagName === 'INPUT' || e.metaKey || e.ctrlKey || e.altKey) return;
+         var to = {ArrowRight: page + 1, PageDown: page + 1, ArrowLeft: page - 1, PageUp: page - 1, Home: 0, End: count () - 1} [e.key];
+         if (to === undefined) return;
+         e.preventDefault ();
+         go (to);
+      });
+
+      // One page per gesture: a trackpad sends many wheel events, so after turning, wait until they stop.
+      var acc = 0, quietUntil = 0, stopTimer;
+      main.addEventListener ('wheel', function (e) {
+         if (e.ctrlKey) return;
+         e.preventDefault ();
+         var d = Math.abs (e.deltaX) > Math.abs (e.deltaY) ? e.deltaX : e.deltaY;
+         clearTimeout (stopTimer);
+         stopTimer = setTimeout (function () {acc = 0; quietUntil = 0}, 150);
+         if (Date.now () < quietUntil) return;
+         acc += d;
+         if (Math.abs (acc) < 40) return;
+         go (page + (acc > 0 ? 1 : -1));
+         acc = 0, quietUntil = Date.now () + 800;
+      }, {passive: false});
+
+      var touchX = null;
+      main.addEventListener ('touchstart', function (e) {touchX = e.touches [0].clientX}, {passive: true});
+      main.addEventListener ('touchend', function (e) {
+         if (touchX === null) return;
+         var dx = e.changedTouches [0].clientX - touchX;
+         touchX = null;
+         if (Math.abs (dx) > 50) go (page + (dx < 0 ? 1 : -1));
+      });
+
+      // Relayouts (resizing, hiding fingering) change the pages: stay on the same page, if it still exists.
+      var refresh = function () {layout (); go (page, false)};
+      var resizeTimer;
+      window.addEventListener ('resize', function () {clearTimeout (resizeTimer); resizeTimer = setTimeout (refresh, 100)});
+
+      return {
+         load:    function (b) {bars = b; page = 0; refresh ()},
+         refresh: refresh,
+         // A repeated bar is on two pages: turn to the later one.
+         show:    function (bar) {var n = Math.max.apply (null, bar.els.map (pageOf)); if (n !== page) go (n)}
       };
    }) ();
 
@@ -483,7 +622,7 @@
       var piece;
       try {piece = tnote.parse (text)}
       catch (error) {return setStatus ('Could not parse ' + name + ': ' + error.message, true)}
-      render (piece);
+      Pager.load (render (piece));
       Player.load (piece);
       setStatus (name + ' · ' + piece.notes.length + ' notes' + (piece.warnings.length ? ' · ' + piece.warnings.length + ' warnings' : ''));
    };
@@ -528,6 +667,7 @@
    [['t-fing', 'nofing', true], ['t-sus', 'nosus', true], ['t-col', 'colorpc', false]].forEach (function (t) {
       $(t [0]).addEventListener ('change', function (e) {
          document.body.classList.toggle (t [1], t [2] ? ! e.target.checked : e.target.checked);
+         Pager.refresh ();
       });
    });
 

@@ -13,8 +13,8 @@
 //   section    index into sections
 //   bar        bar number where the note starts
 //   voice      voice name (R1, L2...)
-//   pitch      MIDI number (4A = middle C = 60)
-//   name       pitch in tnote, with its octave: '4A'
+//   pitch      MIDI number (4D = middle C = 60)
+//   name       pitch in tnote, with its octave: '4D'
 //   octave     1-7
 //   time       start, in beats from the start of its section
 //   beats      duration in beats (ties are merged into a single note)
@@ -26,14 +26,14 @@
 //   token      index into tokens of the token where the note starts
 //
 // Each token is a note, chord or silence as written, in file order, for displaying the score:
-//   octaveMark, durationMark   as written ('' when carried over); letters as written, e.g. 'EHA' or 'O'
+//   octaveMark, durationMark   as written ('' when carried over); letters as written, e.g. 'MSD' or 'O'
 //   octaves, fingers           one entry per character of letters (null for + and where there is none)
 //   rest                       true for O
 //   ornamentFingers            as in notes
 //
 // Ornament fingering: on a single note with an ornament, the digits written right after the note's
-// own finger (above its duration and ornament marks) finger the ornament: 89 above H~ gives
-// finger 8 and ornamentFingers [9], that is, H with 8 and the mordent's upper note with 9.
+// own finger (above its duration and ornament marks) finger the ornament: 89 above S~ gives
+// finger 8 and ornamentFingers [9], that is, S with 8 and the mordent's upper note with 9.
 //
 // Notes are sorted by start, then pitch. Rests are not included.
 //
@@ -41,12 +41,12 @@
 
 (function () {
 
-   var LETTERS   = 'ABCDEFGHIJKL';
+   var LETTERS   = 'DJRKMFPSBLTZ';
    var ORNAMENTS = {'^': 'fermata', '~': 'mordent', '!': 'trill'};
 
    var META  = /^([a-z_]+)\s+(.*)$/;
    var VOICE = /^\s*(\d+)\s+([A-Z]\w*)\s+(.*)$/;
-   var TOKEN = /^(_?)([1-7]?)([A-LO+]+)((?:\*\d+(?:\/\d+)?|\/\d+)?)([_^~!]*)$/;
+   var TOKEN = /^(_?)([1-7]?)([DJRKMFPSBLTZO+]+)((?:\*\d+(?:\/\d+)?|\/\d+)?)([_^~!]*)$/;
 
    // Exact fractions, so that durations like 1/8 + 3/8 add up without float drift.
    var gcd  = function (a, b) {return b === 0 ? Math.abs (a) : gcd (b, a % b)};

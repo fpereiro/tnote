@@ -1,5 +1,12 @@
 # tnote development notes
 
+## 2026-12-24
+
+Solfege notes:
+D J R K M F P S B L T Z
+
+This is the last shift! Better than the letters representing numbers. Learn the twelve sounds, each with a distinctive letter, and you can sing the music.
+
 ## 2026-12-18
 
 Rethinking tnote: A, B and C as notes (pitches, let's call them pitches instead of pitch classes, because that complicates things, although now I get the subtlety with the octave) complicate things. You cannot tell the pitch apart from the octave and the time, cleanly.
