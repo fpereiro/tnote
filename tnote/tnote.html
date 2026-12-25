@@ -17,6 +17,7 @@
       --big: 26px;            /* pitch classes: double size */
       --o1: #b3261e; --o2: #c8641a; --o3: #b8901a; --o4: #3d8b47;
       --o5: #2f6fb0; --o6: #4b3f9e; --o7: #8a3f9e;
+      --o0: #7a2a24; --o8: #a8407e;   /* only on the keyboard: the piano's lowest three keys and its top C */
    }
    * { box-sizing: border-box; }
    body {
@@ -29,19 +30,21 @@
       color: var(--ink);
       font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
    }
-   /* two lines: author, title and transcriber; then the piece's numbers, the toggles and the loader */
+   /* author, title and transcriber stay above the pages; the piece's numbers, the toggles and the loader start the first page */
+   .titleline { flex: none; display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 14px; padding: 10px 32px 0; }
+   .titleline .author { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+   .titleline h1 { font-weight: normal; font-size: 22px; line-height: 1.25; margin: 0; }
+   .titleline .sub { color: var(--muted); font-style: italic; font-size: 14px; }
+   .titleline span:empty { display: none; }
    header {
-      padding: 10px 0 8px;
+      padding: 6px 0 8px;
       border-bottom: 1px solid var(--faint);
    }
-   header .titleline { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 14px; }
-   header .author { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
-   header h1 { font-weight: normal; font-size: 22px; line-height: 1.25; margin: 0; }
-   header .sub { color: var(--muted); font-style: italic; font-size: 14px; }
-   header .meta { margin-top: 6px; font-size: 13px; color: var(--muted); display: flex; column-gap: 20px; row-gap: 6px; flex-wrap: wrap; align-items: center; }
+   header .meta { font-size: 13px; color: var(--muted); display: flex; column-gap: 20px; row-gap: 6px; flex-wrap: wrap; align-items: center; }
    header .meta b { color: var(--ink); font-weight: normal; }
-   .toggles label { cursor: pointer; user-select: none; margin-right: 14px; }
-   .toggles input { accent-color: var(--ink); vertical-align: -1px; }
+   .dock .toggles { display: flex; flex-direction: column; gap: 4px; padding-top: 10px; border-top: 1px solid var(--faint); }
+   .toggles label { cursor: pointer; user-select: none; }
+   .toggles input { accent-color: var(--ink); vertical-align: -1px; margin: 0 3px 0 0; }
 
    /* the header and the score are laid out in pages, one screen wide, that turn to the right: each page is a
       column of #pages, and the column gap equals its horizontal padding, so one page is exactly its width */
@@ -49,7 +52,7 @@
       flex: 1 1 auto;
       min-height: 0;
       width: 100%;
-      padding: 0 32px 96px;
+      padding: 0 32px 390px;     /* room for the controls, which on narrow screens float over the bottom left */
       column-count: 1;
       column-gap: 64px;
       column-fill: auto;
@@ -95,6 +98,9 @@
 
    .pc .l, .fing .l { display: inline-block; width: .68em; text-align: center; }
    .pc .rest { color: #c9c1b3; }
+   /* each pitch class is written both as its letter and as its number; the numbers toggle picks one */
+   .pc .n, body.nums .pc .a { display: none; }
+   body.nums .pc .n { display: inline; }
    .oct { font-feature-settings: "lnum"; }
    .tie { color: var(--tie); font-weight: bold; font-size: 1.5em; line-height: 0; margin-left: 1px; }
    .orn { color: var(--tie); margin-left: 1px; }
@@ -119,6 +125,7 @@
 
    .o1 { color: var(--o1); } .o2 { color: var(--o2); } .o3 { color: var(--o3); } .o4 { color: var(--o4); }
    .o5 { color: var(--o5); } .o6 { color: var(--o6); } .o7 { color: var(--o7); }
+   .o0 { color: var(--o0); } .o8 { color: var(--o8); }
    .sus.o1 { background: var(--o1); } .sus.o2 { background: var(--o2); } .sus.o3 { background: var(--o3); }
    .sus.o4 { background: var(--o4); } .sus.o5 { background: var(--o5); } .sus.o6 { background: var(--o6); }
    .sus.o7 { background: var(--o7); }
@@ -128,9 +135,36 @@
    .grid .pre, .grid .pc, .grid .post { cursor: pointer; }
    .pc.playing, .pre.playing, .post.playing { background: rgba(240, 196, 92, .42); }
    .pc.playing { border-radius: 3px 3px 0 0; }
+   /* controls, bottom left: the movement, play, the current bar, the tempo, the voices and the pages */
+   .dock {
+      position: fixed; left: 24px; bottom: 24px; width: 130px;
+      display: flex; flex-direction: column; gap: 10px;
+      font-size: 13px; color: var(--muted);
+   }
+   body.nopiece .dock > :not(.load) { display: none; }
+   .dock .load { display: flex; flex-direction: column; gap: 6px; padding-bottom: 10px; border-bottom: 1px solid var(--faint); }
+   body.nopiece .dock .load { border-bottom: 0; }
+   .dock .top { display: flex; align-items: center; gap: 12px; }
+   .dock select {
+      width: 100%; font: inherit; font-size: 13px; padding: 3px 4px; color: var(--ink);
+      border: 1px solid var(--faint); border-radius: 4px; background: #fff; cursor: pointer;
+   }
+   .dock select.single { display: none; }
+   .dock .barbox { display: flex; flex-direction: column; gap: 2px; }
+   .dock input[type=number] {
+      width: 58px; font: inherit; font-size: 15px; padding: 2px 6px; font-variant-numeric: tabular-nums;
+      border: 1px solid var(--faint); border-radius: 4px; background: #fff; color: var(--ink);
+   }
+   .dock .tempo { display: flex; align-items: center; gap: 6px; }
+   .dock .tempo button { font: inherit; font-size: 16px; line-height: 1; border: 0; background: none; color: var(--muted); cursor: pointer; padding: 0 4px; }
+   .dock .tempo button:hover:not(:disabled) { color: var(--ink); }
+   .dock .tempo button:disabled { opacity: .3; cursor: default; }
+   .dock input[type=range] { width: 100%; margin: 0; accent-color: var(--ink); }
+   .dock .voices { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+   .dock .voices label { cursor: pointer; user-select: none; letter-spacing: .04em; }
+   .dock .voices input { accent-color: var(--ink); vertical-align: -1px; margin: 0 3px 0 0; }
    .play {
-      position: fixed; right: 32px; bottom: 32px;
-      width: 64px; height: 64px; border-radius: 50%;
+      flex: none; width: 56px; height: 56px; border-radius: 50%;
       border: 1px solid var(--faint); background: var(--ink); cursor: pointer;
       box-shadow: 0 6px 24px rgba(31, 28, 24, .18);
       display: flex; align-items: center; justify-content: center;
@@ -144,13 +178,13 @@
    .hl { background: rgba(214, 196, 160, .28); }
    .pc .plus { font-size: .5em; color: var(--muted); vertical-align: middle; }
    /* loader */
-   .loader { display: flex; gap: 6px; flex: 0 1 420px; }
+   .loader { display: flex; gap: 6px; }
    .loader input[type=text] {
       flex: 1; min-width: 0; font: inherit; font-size: 13px; padding: 3px 8px;
       border: 1px solid var(--faint); border-radius: 4px; background: #fff; color: var(--ink);
    }
    .loader button {
-      font: inherit; font-size: 13px; padding: 3px 12px; cursor: pointer;
+      font: inherit; font-size: 13px; padding: 3px 8px; cursor: pointer;
       border: 1px solid var(--ink); border-radius: 4px; background: var(--ink); color: var(--paper);
    }
    .status { font-size: 12px; color: var(--muted); }
@@ -165,8 +199,7 @@
    .barno:hover { color: var(--ink); }
    .repeat .barno { font-style: italic; opacity: .55; }
    .pager {
-      position: fixed; right: 112px; bottom: 44px;
-      display: flex; align-items: center; gap: 4px;
+      display: flex; align-items: center; gap: 4px; margin-left: -10px;
       font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums;
    }
    .pager button {
@@ -177,34 +210,72 @@
    .pager button:disabled { opacity: .3; cursor: default; }
    main { padding-top: 4px; }
    body.dragging #pages { outline: 2px dashed var(--muted); outline-offset: -12px; }
+
+   /* keyboard: the whole piano, one octave per row, highest on top, always in a gutter to the left of the pages; not on phones and tablets */
+   .keys { display: none; }
+   @media (min-width: 800px) and (pointer: fine) {
+      :root { --kbw: 150px; }
+      #pages { padding-left: calc(32px + var(--kbw)); padding-bottom: 32px; column-gap: calc(64px + var(--kbw)); }
+      .titleline { padding-left: calc(32px + var(--kbw)); }
+      .keys { display: flex; flex-direction: column; gap: 6px; position: fixed; top: 14px; left: 24px; }
+   }
+   .keys .row { display: flex; align-items: center; gap: 6px; }
+   .keys .num { width: 12px; font-size: 12px; text-align: right; font-feature-settings: "lnum"; }
+   .keys .oct8 { position: relative; width: 112px; height: 32px; }
+   .keys { user-select: none; touch-action: none; }
+   .keys .w, .keys .b { position: absolute; top: 0; border-radius: 0 0 3px 3px; cursor: pointer; }
+   .keys .w { width: 16px; height: 32px; background: #fff; border: 1px solid #d8d0c2; }
+   .keys .b { width: 10px; height: 20px; background: var(--ink); z-index: 1; }
+   .keys .on { background: var(--c) !important; }
+   @media (max-height: 860px) {
+      .keys { gap: 3px; }
+      .keys .oct8, .keys .w { height: 24px; }
+      .keys .b { height: 15px; }
+   }
 </style>
 </head>
-<body class="colorpc">
+<body class="colorpc nofing nopiece">
+
+<div class="titleline">
+   <span class="author" id="author"></span>
+   <h1 id="title">tnote</h1>
+   <span class="sub" id="sub"></span>
+</div>
 
 <div id="pages">
 <header>
-   <div class="titleline">
-      <span class="author" id="author"></span>
-      <h1 id="title">tnote</h1>
-      <span class="sub" id="sub"></span>
-   </div>
    <div class="meta">
       <span id="info"></span>
-      <span class="toggles">
-         <label><input type="checkbox" id="t-fing" checked> fingering</label>
-         <label><input type="checkbox" id="t-sus" checked> durations</label>
-         <label><input type="checkbox" id="t-col" checked> octave colours</label>
-      </span>
-      <form class="loader" id="loader">
-         <input type="text" id="url" placeholder="Link to a tnote file (Enter)" spellcheck="false">
-         <button type="button" id="pick">Load</button>
-         <input type="file" id="file" accept=".txt,text/plain" hidden>
-      </form>
       <span class="status" id="status"></span>
    </div>
 </header>
 
 <main id="music"></main>
+</div>
+
+<div class="dock" id="dock">
+   <div class="load">
+      <select id="pieces" title="Pieces in the tnote repository on GitHub"><option value="">Pieces…</option></select>
+      <form class="loader" id="loader">
+         <input type="text" id="url" placeholder="Link" title="Link to a tnote file (Enter)" spellcheck="false">
+         <button type="button" id="pick" title="Open a tnote file from this computer (or drop it on the page)">Load</button>
+         <input type="file" id="file" accept=".txt,text/plain" hidden>
+      </form>
+   </div>
+   <select id="section" title="Go to this movement"></select>
+   <div class="top">
+      <button class="play" id="play" title="Play / pause (space)"></button>
+      <label class="barbox"><span>bar <span id="bartotal"></span></span><input type="number" id="barno" min="1" value="1" title="Go to this bar of the movement (Enter)"></label>
+   </div>
+   <div class="tempo">♩ = <input type="number" id="bpm" min="10" max="400" title="Tempo (Enter)"><button type="button" id="bpmreset" title="Back to the movement's tempo">↺</button></div>
+   <input type="range" id="bpmslider" title="Tempo">
+   <div class="voices" id="voices" title="Hear and show on the keyboard only the checked voices"></div>
+   <div class="toggles">
+      <label><input type="checkbox" id="t-sus" checked> durations</label>
+      <label><input type="checkbox" id="t-col" checked> octave colours</label>
+      <label><input type="checkbox" id="t-fing"> fingering</label>
+      <label title="Write the twelve notes as 1 2 3 4 5 6 7 8 9 A B C, from D (C) upwards"><input type="checkbox" id="t-num"> numbers</label>
+   </div>
 </div>
 
 <script src="parse.js"></script>
@@ -233,6 +304,7 @@
    // (octave | pitch class | duration), so tokens that start together have their pitch classes aligned.
 
    var Q = 960;
+   var NUMBERS = '123456789ABC';
 
    // A bar can be drawn more than once (see the pager): bar.els holds all its drawings, t.cells the cells of all of them.
    var renderBar = function (bar, section, repeat) {
@@ -280,7 +352,8 @@
             var pre  = (t.tieIn ? '<span class="tie">‿</span>' : '') + (t.octaveMark ? '<span class="oct o' + o + '">' + t.octaveMark + '</span>' : '');
             var pc   = t.letters.split ('').map (function (L, i) {
                if (L === '+') return '<span class="plus">+</span>';
-               return '<span class="l ' + (t.rest ? 'rest' : 'o' + t.octaves [i]) + '">' + L + '</span>';
+               if (t.rest) return '<span class="l rest">' + L + '</span>';
+               return '<span class="l o' + t.octaves [i] + '"><span class="a">' + L + '</span><span class="n">' + NUMBERS ['DJRKMFPSBLTZ'.indexOf (L)] + '</span></span>';
             }).join ('');
             var marks = t.text.replace (/^.*?(\*\d+(?:\/\d+)?|\/\d+)?([_^~!]*)$/, '$2').replace (/_/g, '');
             var post = esc (t.durationMark.replace ('*', '×')) + (marks ? '<span class="orn">' + esc (marks) + '</span>' : '') + (t.tieOut ? '<span class="tie">‿</span>' : '');
@@ -361,6 +434,69 @@
       return all;
    };
 
+   // *** KEYBOARD ***
+   // The 88 keys of the piano (0L to 8D), one octave per row and the highest on top, each key lighting up in its
+   // octave's colour while its note sounds. It can be played: a key sounds while it is held down, and dragging across
+   // the keys with the button down plays each one.
+
+   var Keyboard = (function () {
+      var LOW = 21, HIGH = 108, keys = {}, count = {};
+      var box = el ('div', 'keys');
+      document.body.appendChild (box);
+
+      for (var o = 8; o >= 0; o--) {
+         var row = el ('div', 'row'), oct = el ('div', 'oct8'), white = 0;
+         row.appendChild (el ('span', 'num o' + o, o));
+         row.appendChild (oct);
+         for (var i = 0; i < 12; i++) {
+            var black = [1, 3, 6, 8, 10].indexOf (i) !== -1, pitch = 12 * (o + 1) + i;
+            var left = black ? white * 16 - 5 : white++ * 16;
+            // The first and last rows only have the keys that the piano has, in their places.
+            if (pitch < LOW || pitch > HIGH) continue;
+            var k = el ('div', black ? 'b' : 'w');
+            k.style.left = left + 'px';
+            k.style.setProperty ('--c', 'var(--o' + o + ')');
+            k.title = o + 'DJRKMFPSBLTZ' [i];
+            k.dataset.pitch = pitch;
+            oct.appendChild (keys [pitch] = k);
+         }
+         box.appendChild (row);
+      }
+
+      var held = null, release = null;
+      var up = function () {
+         if (held === null) return;
+         release ();
+         Keyboard.off (held);
+         held = release = null;
+      };
+      var press = function (k) {
+         if (! k || ! k.dataset.pitch || +k.dataset.pitch === held) return;
+         up ();
+         held = +k.dataset.pitch;
+         release = Player.press (held);
+         Keyboard.on (held);
+      };
+      box.addEventListener ('pointerdown', function (e) {
+         if (e.button !== 0) return;
+         e.preventDefault ();
+         press (e.target);
+      });
+      box.addEventListener ('pointerover', function (e) {if (held !== null) press (e.target)});
+      box.addEventListener ('pointerleave', up);
+      document.addEventListener ('pointerup', up);
+
+      return {
+         reset: function () {count = {}; box.querySelectorAll ('.on').forEach (function (k) {k.classList.remove ('on')})},
+         // Overlapping notes of the same pitch keep the key lit until the last one ends.
+         on:  function (pitch) {count [pitch] = (count [pitch] || 0) + 1; if (keys [pitch]) keys [pitch].classList.add ('on')},
+         off: function (pitch) {
+            count [pitch] = Math.max (0, (count [pitch] || 0) - 1);
+            if (! count [pitch] && keys [pitch]) keys [pitch].classList.remove ('on');
+         }
+      };
+   }) ();
+
    // *** PLAYER ***
    // The piano sound is Keith Horwood's audiosynth waveform, rendered into Web Audio buffers
    // and scheduled on the audio clock. The parser gives notes in seconds, with ties already merged.
@@ -369,7 +505,8 @@
       var SR = 20000, ATTACK = 0.002, VOLUME = 0.5, TAIL = 0.5;
       var ctx, out, cache = {};
       var piece = null, notes = [], tokens = [], total = 0;
-      var playing = false, pos = 0, ni = 0, ti = 0, startAt = 0, bus = null, timer = null, timeouts = [];
+      // pos is in seconds of the score at its written tempo; rate speeds it up or slows it down.
+      var rate = 1, muted = {}, playing = false, pos = 0, ni = 0, ti = 0, startAt = 0, bus = null, timer = null, timeouts = [];
 
       var buffer = function (pitch, secs) {
          secs = Math.round (secs * 100) / 100;
@@ -407,31 +544,39 @@
       var maxFor = function (sectionIndex) {return 4 * 60 / piece.sections [sectionIndex].bpm};
 
       var later = function (secs, fn) {timeouts.push (setTimeout (fn, Math.max (0, secs * 1000)))};
+      var light = function (pitch, wait, secs) {
+         later (wait, function () {Keyboard.on (pitch)});
+         later (wait + secs, function () {Keyboard.off (pitch)});
+      };
       var lastBar = null;
 
       var tick = function () {
          var now = ctx.currentTime, horizon = now + 0.25;
-         while (ni < notes.length && startAt + notes [ni].start < horizon) {
+         while (ni < notes.length && startAt + notes [ni].start / rate < horizon) {
             var n = notes [ni++];
-            sound (n.pitch, n.duration, maxFor (n.section), Math.max (now, startAt + n.start), bus);
+            if (muted [n.voice]) continue;
+            sound (n.pitch, n.duration / rate, maxFor (n.section) / rate, Math.max (now, startAt + n.start / rate), bus);
+            light (n.pitch, startAt + n.start / rate - now, n.duration / rate);
          }
-         while (ti < tokens.length && startAt + tokens [ti].start < horizon) (function (t) {
-            var wait = startAt + t.start - now;
+         while (ti < tokens.length && startAt + tokens [ti].start / rate < horizon) (function (t) {
+            var wait = startAt + t.start / rate - now;
             later (wait, function () {
                t.cells.forEach (function (c) {c.classList.add ('playing')});
                if (t.barObj !== lastBar) {
                   lastBar = t.barObj;
                   Pager.show (t.barObj);
+                  Controls.bar (t.barObj);
                }
             });
-            later (wait + t.duration, function () {t.cells.forEach (function (c) {c.classList.remove ('playing')})});
+            later (wait + t.duration / rate, function () {t.cells.forEach (function (c) {c.classList.remove ('playing')})});
          }) (tokens [ti++]);
-         if (ni >= notes.length && ti >= tokens.length && now > startAt + total + 0.3) {pause (); pos = 0;}
+         if (ni >= notes.length && ti >= tokens.length && now > startAt + total / rate + 0.3) {pause (); pos = 0;}
       };
 
       var clear = function () {
          timeouts.forEach (clearTimeout); timeouts = [];
          document.querySelectorAll ('.playing').forEach (function (c) {c.classList.remove ('playing')});
+         Keyboard.reset ();
          lastBar = null;
       };
 
@@ -440,17 +585,17 @@
          init ();
          playing = true;
          bus = ctx.createGain (); bus.gain.value = 0.45; bus.connect (out);
-         startAt = ctx.currentTime + 0.1 - pos;
+         startAt = ctx.currentTime + 0.1 - pos / rate;
          ni = 0; while (ni < notes.length  && notes [ni].start  < pos - 1e-6) {
             // Starting mid-way: notes still sounding at this point are played for what is left of them.
             var n = notes [ni++], left = n.start + n.duration - pos;
-            if (left > 0.05) sound (n.pitch, left, maxFor (n.section), startAt + pos, bus);
+            if (left > 0.05 && ! muted [n.voice]) {sound (n.pitch, left / rate, maxFor (n.section) / rate, startAt + pos / rate, bus); light (n.pitch, 0.1, left / rate);}
          }
          ti = 0; while (ti < tokens.length && tokens [ti].start < pos - 1e-6) (function (t) {
             var left = t.start + t.duration - pos;
             if (t.rest || left <= 0) return;
             t.cells.forEach (function (c) {c.classList.add ('playing')});
-            later (0.1 + left, function () {t.cells.forEach (function (c) {c.classList.remove ('playing')})});
+            later (0.1 + left / rate, function () {t.cells.forEach (function (c) {c.classList.remove ('playing')})});
          }) (tokens [ti++]);
          tick ();
          timer = setInterval (tick, 25);
@@ -461,7 +606,7 @@
          if (! playing) return;
          playing = false;
          clearInterval (timer);
-         pos = Math.min (total, Math.max (0, ctx.currentTime - startAt));
+         pos = Math.min (total, Math.max (0, (ctx.currentTime - startAt) * rate));
          var b = bus, now = ctx.currentTime;
          b.gain.setValueAtTime (b.gain.value, now);
          b.gain.linearRampToValueAtTime (0, now + 0.08);
@@ -470,14 +615,12 @@
          button.update ();
       };
 
-      var button = el ('button', 'play');
-      button.title = 'Play / pause (space)';
+      var button = $('play');
       button.update = function () {
          button.innerHTML = playing ? '<span class="pause"></span>' : '<span class="tri"></span>';
-         button.style.display = piece ? '' : 'none';
       };
+      button.update ();
       button.addEventListener ('click', function () {playing ? pause () : play ()});
-      document.body.appendChild (button);
       document.addEventListener ('keydown', function (e) {
          if (e.code !== 'Space' || e.target.tagName === 'INPUT' || ! piece) return;
          e.preventDefault ();
@@ -489,6 +632,7 @@
             pause ();
             piece = p, pos = 0;
             notes = p.notes;
+            Keyboard.reset ();
             tokens = p.tokens.slice ().sort (function (a, b) {return a.start - b.start});
             total = p.sections.reduce (function (a, s) {return a + s.duration}, 0);
             button.update ();
@@ -498,13 +642,46 @@
             pos = seconds;
             play ();
          },
+         // Moves where playback will start, without playing.
+         seek: function (seconds) {pause (); pos = seconds},
+         isPlaying: function () {return playing},
+         // A key of the keyboard: sounds until the function it returns is called, then dies away quickly.
+         press: function (pitch) {
+            init ();
+            var g = ctx.createGain ();
+            g.gain.value = 0.6;
+            g.connect (out);
+            sound (pitch, 4, 4, ctx.currentTime, g);
+            return function () {
+               var now = ctx.currentTime;
+               g.gain.setValueAtTime (g.gain.value, now);
+               g.gain.linearRampToValueAtTime (0, now + 0.15);
+               setTimeout (function () {g.disconnect ()}, 300);
+            };
+         },
+         // A new tempo takes effect at once: playback restarts from where it is, at the new speed.
+         rate: function (r) {
+            if (! playing) return rate = r;
+            pause ();
+            rate = r;
+            play ();
+         },
+         // A muted voice is neither heard nor shown on the keyboard; it takes effect at once, like the tempo.
+         mute: function (voice, on) {
+            if (! playing) return muted [voice] = on;
+            pause ();
+            muted [voice] = on;
+            play ();
+         },
          // Clicking a pitch class plays that token (one note or a chord), for its written length.
          token: function (t) {
             init ();
             t.octaves.forEach (function (o, i) {
                if (o === null) return;
                var pitch = 12 * (o + 1) + 'DJRKMFPSBLTZ'.indexOf (t.letters [i]);
-               sound (pitch, t.duration, maxFor (t.section), ctx.currentTime, out);
+               sound (pitch, t.duration / rate, maxFor (t.section) / rate, ctx.currentTime, out);
+               Keyboard.on (pitch);
+               setTimeout (function () {Keyboard.off (pitch)}, t.duration / rate * 1000);
             });
          }
       };
@@ -512,7 +689,7 @@
 
    // *** PAGER ***
    // Turns the pages of the score: arrow keys, page up/down, home/end, the wheel or trackpad, swiping, or the arrows
-   // next to the play button.
+   // under the other controls, at the bottom left.
    //
    // Each page starts by repeating the last bar of the page before, and during playback the page turns as soon as that
    // last bar starts: it is then played from the top of the new page, so that the eyes are already there.
@@ -521,7 +698,7 @@
       var main = $('pages'), page = 0;
       var nav = el ('div', 'pager', '<button title="Previous page (←)">‹</button><span></span><button title="Next page (→)">›</button>');
       var prev = nav.children [0], label = nav.children [1], next = nav.children [2];
-      document.body.appendChild (nav);
+      $('dock').appendChild (nav);
 
       var width = function () {return main.clientWidth || 1};
       var count = function () {return Math.max (1, Math.round (main.scrollWidth / width ()))};
@@ -611,6 +788,116 @@
       };
    }) ();
 
+   // *** CONTROLS ***
+   // Bottom left: the movement and the bar being played, the tempo and the voices.
+   //
+   // Bar numbers start again in every movement, so the bar box shows and takes a bar of the current movement. Entering
+   // a bar jumps there: during playback it keeps playing from that bar; otherwise playback will start from it.
+   // Choosing a movement jumps to its start in the same way.
+   //
+   // The tempo is shown in beats per minute of the current movement. Changing it changes the speed of the whole piece
+   // by the same factor, so each movement keeps its tempo relative to the others; ↺ goes back to the written tempi.
+   //
+   // Under them, a checkbox for each voice of the current movement mutes or unmutes it; a voice stays muted in the
+   // movements that follow.
+
+   var Controls = (function () {
+      var piece = null, bars = [], current = null, section = 0, rate = 1, timer, muted = {};
+      var sectionIn = $('section'), barIn = $('barno'), bpmIn = $('bpm'), slider = $('bpmslider'), reset = $('bpmreset');
+
+      var base = function () {return piece ? piece.sections [section].bpm : 120};
+      var showTempo = function () {
+         var b = base ();
+         slider.min = Math.max (1, Math.round (b / 4));
+         slider.max = Math.round (b * 2);
+         slider.value = bpmIn.value = Math.round (b * rate);
+         reset.disabled = rate === 1;
+      };
+      // Dragging the slider restarts playback only once it rests for a moment.
+      var setRate = function (r, wait) {
+         rate = Math.max (0.1, Math.min (4, r));
+         showTempo ();
+         clearTimeout (timer);
+         timer = setTimeout (function () {Player.rate (rate)}, wait || 0);
+      };
+
+      slider.addEventListener ('input', function () {setRate (slider.value / base (), 150)});
+      bpmIn.addEventListener ('change', function () {
+         var v = parseFloat (bpmIn.value);
+         if (v > 0) setRate (v / base ()); else showTempo ();
+      });
+      reset.addEventListener ('click', function () {setRate (1)});
+
+      var showVoices = function () {
+         var box = $('voices'), seen = {};
+         box.innerHTML = '';
+         piece.tokens.forEach (function (t) {
+            if (t.section !== section || seen [t.voice]) return;
+            seen [t.voice] = true;
+            var label = el ('label'), box2 = el ('input');
+            box2.type = 'checkbox';
+            box2.checked = ! muted [t.voice];
+            box2.addEventListener ('change', function () {
+               muted [t.voice] = ! box2.checked;
+               Player.mute (t.voice, muted [t.voice]);
+            });
+            label.appendChild (box2);
+            label.appendChild (document.createTextNode (t.voice));
+            box.appendChild (label);
+         });
+      };
+
+      var show = function (bar) {
+         current = bar;
+         barIn.value = bar.n;
+         barIn.max = bar.section.bars;
+         $('bartotal').textContent = '(' + bar.section.bars + ')';
+         var s = piece.sections.indexOf (bar.section);
+         if (s !== section) {section = s; showTempo (); showVoices ();}
+         sectionIn.value = section;
+      };
+
+      // During playback, playing goes on from the target; otherwise playback will start there.
+      var jump = function (bar) {
+         if (Player.isPlaying ()) return Player.from (bar.start);
+         Player.seek (bar.start);
+         Pager.show (bar);
+         show (bar);
+      };
+
+      sectionIn.addEventListener ('change', function () {
+         var s = piece.sections [sectionIn.value];
+         var first = bars.filter (function (b) {return b.section === s}) [0];
+         if (first) jump (first); else sectionIn.value = section;
+         sectionIn.blur ();
+      });
+
+      barIn.addEventListener ('change', function () {
+         if (! current) return;
+         var n = parseInt (barIn.value), target = null;
+         // A bar with no notes written is not drawn: take the closest one before it.
+         bars.forEach (function (b) {if (b.section === current.section && b.n <= n && (! target || b.n > target.n)) target = b});
+         if (! target) return barIn.value = current.n;
+         jump (target);
+      });
+      barIn.addEventListener ('keydown', function (e) {if (e.key === 'Enter') barIn.blur ()});
+      bpmIn.addEventListener ('keydown', function (e) {if (e.key === 'Enter') bpmIn.blur ()});
+
+      return {
+         load: function (p, b) {
+            piece = p, bars = b, section = 0, current = null;
+            for (var v in muted) if (muted [v]) Player.mute (v, false);
+            muted = {};
+            setRate (1);
+            showVoices ();
+            sectionIn.innerHTML = p.sections.map (function (x, i) {return '<option value="' + i + '">' + esc (x.title) + '</option>'}).join ('');
+            sectionIn.className = p.sections.length > 1 ? '' : 'single';
+            if (bars.length) show (bars [0]);
+         },
+         bar: show
+      };
+   }) ();
+
    // *** LOADING ***
 
    // A GitHub page link is turned into its raw file.
@@ -623,8 +910,11 @@
       var piece;
       try {piece = tnote.parse (text)}
       catch (error) {return setStatus ('Could not parse ' + name + ': ' + error.message, true)}
-      Pager.load (render (piece));
+      document.body.classList.remove ('nopiece');
+      var bars = render (piece);
+      Pager.load (bars);
       Player.load (piece);
+      Controls.load (piece, bars);
       setStatus (name + ' · ' + piece.notes.length + ' notes' + (piece.warnings.length ? ' · ' + piece.warnings.length + ' warnings' : ''));
    };
 
@@ -632,6 +922,8 @@
       url = url.trim ();
       if (! url) return;
       $('url').value = url;
+      $('pieces').value = url;
+      if ($('pieces').value !== url) $('pieces').value = '';
       var q = new URLSearchParams (location.search);
       if (q.get ('file') !== url) {
          q.set ('file', url);
@@ -649,6 +941,25 @@
       });
    };
 
+   // The pieces in the music folder of the repository, listed by GitHub.
+   var REPO = 'fpereiro/tnote';
+   fetch ('https://api.github.com/repos/' + REPO + '/contents/music').then (function (r) {
+      if (! r.ok) throw new Error ('HTTP ' + r.status);
+      return r.json ();
+   }).then (function (files) {
+      files.filter (function (f) {return f.type === 'file' && /\.txt$/.test (f.name)}).forEach (function (f) {
+         var o = el ('option', '', esc (f.name.replace (/\.txt$/, '').replace (/-/g, ' ')));
+         o.value = f.download_url;
+         $('pieces').appendChild (o);
+      });
+      $('pieces').value = $('url').value;
+      if ($('pieces').value !== $('url').value) $('pieces').value = '';
+   }).catch (function () {$('pieces').hidden = true});
+   $('pieces').addEventListener ('change', function () {
+      if ($('pieces').value) load ($('pieces').value);
+      $('pieces').blur ();
+   });
+
    $('loader').addEventListener ('submit', function (e) {
       e.preventDefault ();
       load ($('url').value);
@@ -660,7 +971,7 @@
       var file = e.target.files [0];
       if (! file) return;
       file.text ().then (function (text) {show (text, file.name)});
-      e.target.value = '';
+      e.target.value = '', $('pieces').value = '';
    });
 
    // Dropping a file on the page also works.
@@ -674,7 +985,7 @@
       file.text ().then (function (text) {show (text, file.name)});
    });
 
-   [['t-fing', 'nofing', true], ['t-sus', 'nosus', true], ['t-col', 'colorpc', false]].forEach (function (t) {
+   [['t-fing', 'nofing', true], ['t-sus', 'nosus', true], ['t-col', 'colorpc', false], ['t-num', 'nums', false]].forEach (function (t) {
       $(t [0]).addEventListener ('change', function (e) {
          document.body.classList.toggle (t [1], t [2] ? ! e.target.checked : e.target.checked);
          Pager.refresh ();

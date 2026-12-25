@@ -115,6 +115,8 @@
          fingering = null;
          var used = {};
 
+         // The octave does not carry over between bars: the first note of each voice line must have its own.
+         var firstNote = true;
          var tokenRegex = /\S+/g, t;
          while ((t = tokenRegex.exec (m [3]))) {
             var token = t [0], column = offset + t.index;
@@ -156,6 +158,10 @@
                warn (lineNumber, 'silence inside a chord in "' + token + '"');
                letters = letters.replace (/O/g, '');
             }
+            if (firstNote && ! octaveMark && octaves [voice]) {
+               warn (lineNumber, 'note "' + token + '" in bar ' + bar + ' ' + voice + ' is the first of its bar and has no octave');
+            }
+            firstNote = false;
             if (! octaves [voice]) {
                warn (lineNumber, 'note "' + token + '" in bar ' + bar + ' ' + voice + ' has no octave, and none to carry over');
                octaves [voice] = 4;

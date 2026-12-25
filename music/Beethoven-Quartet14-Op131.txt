@@ -1,0 +1,7271 @@
+author         Ludwig van Beethoven
+title          String Quartet No. 14 in C-sharp minor - Op. 131
+version        20261225
+transcription  Converted by script from Craig Stuart Sapp's Humdrum edition of the Beethoven string quartets (github.com/craigsapp/beethoven-string-quartets). Repeats are not expanded; grace notes take time from the note they precede; turns and mordents are omitted. Voices: Vn1 = first violin, Vn2 = second violin, Va = viola, Vc = cello; a suffix (Vn1b...) is a second line on the same staff, the lower one
+source         https://github.com/craigsapp/beethoven-string-quartets/tree/main/kern
+
+section_title  I. Adagio ma non troppo e molto espressivo
+bpm            69
+bpb            4
+
+ 1 Vn1   O*3 4B*1
+
+ 2 Vn1  5D*2 J
+
+ 3 Vn1  4L*3 B*1
+
+ 4 Vn1  4P L B P
+
+ 5 Vn1  4M   P B*2_
+ 5 Vn2   O*3        4J*1
+
+ 6 Vn1  _4B*1 Z*2   L*1_
+ 6 Vn2   4F*2     P
+
+ 7 Vn1  _4L   F P L
+ 7 Vn2   4R*3     J*1
+
+ 8 Vn1  4S  F*2   5F*1
+ 8 Vn2  3Z 4R   J 3Z
+
+ 9 Vn1  5P*2    M*1  K_
+ 9 Vn2  3L   Z 4J    D
+ 9 Va    O*3        3B*1
+
+10 Vn1  _5K    P   M  M_
+10 Vn2   4K   3B*2   4B*1
+10 Va    4D*2      J
+
+11 Vn1  _5M   K*2      M*1_
+11 Vn2   5D*2     J*1 4Z
+11 Va    3L*3          B*1
+
+12 Vn1  _5M*3        R*1_
+12 Vn2   4T   5J 4Z 3L
+12 Va    3P    L  B  P
+
+13 Vn1  _5R   J  D    4Z_
+13 Vn2   3B   L 4K     F
+13 Va    3M   P  B*2_
+13 Vc     O*3         3J*1
+
+14 Vn1  _4Z    R J  T_
+14 Vn2   4R   3Z T 4J
+14 Va   _3B*1 4B T  P_
+14 Vc    3F*2    P
+
+15 Vn1  _4T    Z*2   5J*1
+15 Vn2   4R   3Z*2    T*1
+15 Va   _4P   3S   P  M
+15 Vc    3R*3         J*1
+
+16 Vn1  5R 4Z 5J  R
+16 Vn2  3Z  B  L  Z
+16 Va   3R  F  M  R
+16 Vc   2Z 3R  J 2Z
+
+17 Vn1  5M*3          R*1_
+17 Vn2  4J*3         3Z*1
+17 Va   3J   R  M     P_
+17 Vc   2L   Z 3J*2_
+
+18 Vn1  _5R   J R    M
+18 Vn2   3T*2   Z*1 4J
+18 Va   _3P   S P    M
+18 Vc   _3J*1 M R    J
+
+19 Vn1  5P*3       P*1
+19 Vn2  4R    T Z 5D
+19 Va   3R    M P 4P_
+19 Vc   2Z   3J R  K_
+
+20 Vn1   5L B  P M_
+20 Vn2   5D J 4L T
+20 Va   _4P M  K J_
+20 Vc   _3K M  P S
+
+21 Vn1  _5M*2   K*1  B
+21 Vn2   4B   S B   5K
+21 Va   _4J*2   D
+21 Vc    3B   L B    P_
+
+22 Vn1   6D*2      J
+22 Va     O*1 3B*2    F*1
+22 Vc   _3P    F   O 2J
+
+23 Vn1  5Z*1  L    O  P
+23 Vn2   O   5J*2    4T*1
+23 Va   3J   4J   3L  T
+23 Vc   2F*2       P
+
+24 Vn1  5T*2      Z
+24 Vn2  4P    P   R K
+24 Va    O   3P*2   K*1
+24 Vc   2M*1  K   O Z
+
+25 Vn1  5L*1  B O*2
+25 Vn2   O   4Z L   B
+25 Va   3Z   4B P   M
+25 Vc   3R*2    M*1 Z
+
+26 Vn1   O*3       5Z*1
+26 Vn2  4P    B P   M
+26 Va    O   4Z L   B
+26 Vc   4K*2    M_
+
+27 Vn1   6K*2    M*3/2      4Z/2
+27 Vn2   4L    B D     3Z
+27 Va    4P   3Z L      B_
+27 Vc   _4M*3          2M*1
+
+28 Vn1   5D*2     J*1 4Z
+28 Vn2   4M*3          F*1
+28 Va   _3B   M*2      J*1_
+28 Vc    2B*2     L*1  S
+
+29 Vn1   4T 5J   4Z  L
+29 Vn2   4P  M    K 3Z_
+29 Va   _3J  P*2    4P*1
+29 Vc    2P  T    Z 3K
+
+30 Vn1   4B  Z   L  B
+30 Vn2  _3Z 4R   J  M
+30 Va    4M 3M*2    M*1
+30 Vc    3M 2B   L 3J
+
+31 Vn1  4P  L   B  P
+31 Vn2  3L 4J   D 3B_
+31 Va   3P  K*2   4K*1
+31 Vc   3K 2P   B 3D
+
+32 Vn1   4M 5M    P    T
+32 Vn2  _3B 4Z   5K    J
+32 Va    4J  B    P*2
+32 Vc    3J  O*2      4M*1
+
+33 Vn1  5Z   K   M B
+33 Vn2  4Z   O*2   Z*1
+33 Va   4P*1 Z   B P
+33 Vc   4K   B   M K
+
+34 Vn1  5T J   K S
+34 Vn2  4T S*2   T*1
+34 Va   4M O*3
+34 Vc   4J M   K J
+
+35 Vn1  5B*3       S*1
+35 Vn2  4K    M Z  T_
+35 Va    O        4K*1
+35 Vc   3Z   4J K 3K_
+
+36 Vn1   5S   6J*2   5Z*1_
+36 Vn2  _4T   3T   B 4B
+36 Va    4S*2      B
+36 Vc   _3K*2      M
+
+37 Vn1  _5Z    T   6J 5Z
+37 Vn2   4J    S*2     P*1_
+37 Va    4M*3          K*1
+37 Vc    3P*4_
+
+38 Vn1   5T  6J 5Z T
+38 Vn2  _4P   T  Z MJ
+38 Va    4J   M  K J
+38 Vc   _3P_
+
+39 Vn1   5Z   6K J 5Z
+39 Vn2   4P    Z T  Z
+39 Va    4K    P M  K
+39 Vc   _3P*3      2P*1
+
+40 Vn1  5T*2     Z*1 6J
+40 Vn2  5M    J 4Z    T
+40 Va   3P*4_
+40 Vc   3J    M  K    J
+
+41 Vn1   5Z*2   6J*1  K_
+41 Vn2   5P   K  J   4Z
+41 Va   _3P*1 Z  T    Z
+41 Vc    3K   P  M    K
+
+42 Vn1  _6K   5K*3_
+42 Vn2   4S    T     B S
+42 Va    3T   4J    3Z T
+42 Vc    3K*4
+
+43 Vn1  _5K*4_
+43 Vn2   4Z    5K J 4Z
+43 Va    3B     Z T  B
+43 Vc    2B
+
+44 Vn1  _5K*3       K*1
+44 Vn2   4S    T  B P
+44 Va    3T   4J 3Z T
+44 Vc    3K
+
+45 Vn1  5R F K R
+45 Vn2  4F R K F
+45 Va   3T B P F
+45 Vc   2T
+
+46 Vn1  5K    P  F  K
+46 Vn2  3T   4K  F  T
+46 Va   3P    T  B 4P
+46 Vc   3K*2    2K
+
+47 Vn1   O   5T B    S
+47 Vn2  5R*2    K
+47 Va   4F*2    K*1 3K
+
+48 Vn2  4KD*1  O*2   B*1
+48 Va   3S*2       B
+48 Vc    O*1  2K   J D
+
+49 Vn1   O   5B   P F
+49 Vn2  5D*2      J
+49 Va   3F*1  O*2   J*1
+49 Vc    O   4F   K J_
+
+50 Vn1    O   5T    B  P
+50 Vn2   4T*1 5J   4Z  T
+50 Va    3F*2       P
+50 Vc   _4J    O*2    2J*1
+
+51 Vn1  5B   B     4T        5T_
+51 Vn2  4B   J*3/2      3Z/2  T*1_
+51 Va   3F*1 J*2              P/2  S_
+51 Vc   2F*2        P*1       K
+
+52 Vn1  _5T    T     D       6D_
+52 Vn2  _3T   4K*3/2     J/2  D*1_
+52 Va   _3S*1  K*2            B/2  L_
+52 Vc    2S*2        B*1      F
+
+53 Vn1  _6D   D     5J       6J_
+53 Vn2  _4D   F*3/2      K/2  J*1_
+53 Va   _3L*1 F*2             L/2  T_
+53 Vc    2L*2        T*1      P
+
+54 Vn1  _6J   J     5M     O/2 P
+54 Vn2  _4J   P*3/2    M/2 K*1
+54 Va   _3T*1 P*2          T/2 Z
+54 Vc    2T*2        Z
+
+55 Vn1  5T*1    Z   B*3/2          B/2_
+55 Vn2  4K      O   Z/2   5D  D    K
+55 Va   3Z   4J J K K*1      3K/2 4D
+55 Vc   2B*3                  P*1
+
+56 Vn1  _5B B P M  K    M  P*1_
+56 Vn2   4B J K M  P    M 3Z    4P_
+56 Va    4J M K J 3Z   4J  K*1_
+56 Vc    2M   B    P*2
+
+57 Vn1  _5P/2 P M     K J   K  M*1_
+57 Vn2  _4P   B L*1_    L/2 L  B    P
+57 Va   _4K/2 K J    3Z L   Z 4J*1_
+57 Vc    2K*1   P       M*2
+
+58 Vn1  _5M/2 M  K   J_  J   P M    K_
+58 Vn2   4M   P  B*1     P/2 B L*1
+58 Va   _4J/2 J 3Z   L  4K   K J   3Z
+58 Vc    2J*1    M       K     P
+
+59 Vn1  _5K   B P   M_ M   L  B    P_
+59 Vn2   4B/2 L Z*1    L/2 Z 5J*1_
+59 Va    4M   M K   J  P   P  M    K_
+59 Vc    2M     B      P      L
+
+60 Vn1  _5P    Z  L B_ B 6J 5Z L_
+60 Vn2  _5J/2 4Z 5J R_ R  J  R M_
+60 Va   _4K    B  P M_ M  M  R J
+60 Vc    2B       Z    L    3J
+
+61 Vn1  _5L 6R  J 5Z_ Z 6M  R  J_
+61 Vn2  _5M  R 4L  B  S 5J 4Z  T_
+61 Va    3S  P  F 4R  M 3M  P  B_
+61 Vc    2Z    3R     J     M_
+
+62 Vn1  _6J   P  O R_  R J   R 5Z
+62 Vn2  _4T   Z 5J R  4M L*1    B/2
+62 Va   _3B   P  B L   Z L   P  B
+62 Vc   _3M/2 R  M P   B L   R  M_
+
+63 Vn2   5J  P O  R_ R   J  R 4Z_
+63 Va    3T 4R J 3Z_ Z   L  M 4R_
+63 Vc   _3M  R M  P  M*1   4B
+
+64 Vn1    O*1   6M    B*2
+64 Vn2  _4Z   L  O*2         5R*1
+64 Va   _4R   J 5J*1_ J/2 4J  F*3/4 P/4
+64 Vc    4L*2         L
+
+65 Vn1  6L         P_
+65 Vn2  5F*3/2 P/2 R*1  P
+65 Va   4R*2       P*1 5R
+65 Vc   4L*4_
+
+66 Vn1  _6P*1 M K P
+66 Vn2   5K   M P K
+66 Va    5D   J D D
+66 Vc   _4L*3     L*1
+
+67 Vn1  6M    R   J  R
+67 Vn2  5M    Z   L  Z
+67 Va   4Z   5M*2    R*1
+67 Vc   4B*2      L_
+
+68 Vn1   6M*3       M*1
+68 Vn2   5L   B   P B
+68 Va    5J   O*3
+68 Vc   _4L*1 O*3
+
+69 Vn1  6R   J 5Z 6J
+69 Vn2  5L*3       L*1
+
+70 Vn1  6R*3     R*1
+70 Vn2  5B   P F P
+
+71 Vn1  6J   5Z_ Z/2 L Z*1
+71 Vn2  5B*3           B*1_
+
+72 Vn1   6J*2       5P*1 B
+72 Vn2  _5B/2 P M*2      R*1_
+
+73 Vn1   5L*2          R*1       M
+73 Vn2  _5R/2   J 4Z*2          5J*1
+73 Va     O*5/2            4L/2  S*1
+73 Vc     O                     4L*1
+
+74 Vn1  5P    M   R M
+74 Vn2  5R*4_
+74 Va   4P    O*2   R*1
+74 Vc   4L    S   P S
+
+75 Vn1   5P   O*3
+75 Vn2  _5R*1 O*3
+75 Va    4R   J   3Z 4J
+75 Vc    4L*3         L*1
+
+76 Va  4R*3     R*1
+76 Vc  4S   P M P
+
+77 Va  4J   3Z T Z
+77 Vc  4S*3      S*1
+
+78 Va  4J*3          J*1_
+78 Vc  4P   M_ M/2 R M*1
+
+79 Va  _4J/2 3Z L*1_  L/2 4L  S*1_
+79 Vc   4P*2         3Z*1    4J
+
+80 Vn2    O*2        5L*1 Z
+80 Va   _4S/2  S P*2      F*1
+80 Vc    4R*4_
+
+81 Vn2   6J*2       5P*1  B
+81 Va    4M*2        R
+81 Vc   _4R/2 R J*2      3Z*1_
+
+82 Vn1    O*2       5M*1   P
+82 Vn2   5L*2        O
+82 Va    4J_         J/2 J D*1
+82 Vc   _3Z/2 Z L*2        B*1_
+
+83 Vn1   5B*2          J*1    K_
+83 Vn2    O           4M*1    P_
+83 Va    4D     3B*2          B*1
+83 Vc   _3B/2 P  M*1_  M/2 J 2Z*1
+
+84 Vn1  _5K P   M K
+84 Vn2  _4P D   J P
+84 Va    3L B*2   B*1_
+84 Vc    3D K   J D
+
+85 Vn1   5M  B  P M
+85 Vn2   4M 3B 4D J
+85 Va   _3B  M  P B
+85 Vc    3J  M  K J
+
+86 Vn1  5B*4_
+86 Vn2  5D    K J D
+86 Va   4P    K M P
+86 Vc   3K    P M K
+
+87 Vn1  _5B*3      B*1
+87 Vn2   5J   M  K M
+87 Va    4B   M 5D J
+87 Vc    3M   B  P M
+
+88 Vn1  6D   K J D
+88 Vn2  5P   K M P
+88 Va   5K   D J K
+88 Vc   2B*4
+
+89 Vn1  6J    M  K   J_
+89 Vn2  5M   4B 5D   J_
+89 Va   4B    M  P   B_
+89 Vc   3J*2     K*1 M
+
+90 Vn1  _6J   5B L    F
+90 Vn2  _5J    R J   4RR
+90 Va   _4B   3Z L    Z
+90 Vc    3F*2    P*1  B
+
+91 Vn1  5P     K  M*3/2         K/2_
+91 Vn2  5J*2_     J/2   4M  P*1
+91 Va   4J    3T 4J         D
+91 Vc   3L     S  B        2B
+
+92 Vn1  _5K     P M K J  K   M*1_
+92 Vn2    O*5/2         4L/2 B    P
+
+93 Vn1  _5M/2 M K    J D   J  K*1_
+93 Vn2   4M   P B*1_   B/2 B  P    M
+93 Va     O*3                3B*1
+
+94 Vn1  _5K/2 L B  P F   P B*1_
+94 Vn2   4K   M P 5K K*1   F/2  4J
+94 Va    4D*2        J
+
+95 Vn1  _5B/2 Z L B L Z 6J*1_
+95 Vn2   4F*2       P
+95 Va    3L*3            B*1
+
+96 Vn1  _6J/2 J 5Z L Z 6R  J    5Z_
+96 Vn2   4R*3             5R*1_
+96 Va    3P      L   B     P
+
+97 Vn1  _5Z Z L  B P    F P  B
+97 Vn2  _5R   R_   R/2  R J 4Z
+97 Va    3F   P    B*2_
+
+98 Vn1   5J*1    O*3
+98 Vn2   4L   Z 5J*1_   J/2 J 4Z    L
+98 Va   _3B/2 B  P    M R   M  P*1_
+
+99 Vn1    O                     5J*1
+99 Vn2   4B   L Z*1_   Z/2  L    B*1_
+99 Va   _3P/2 P F    J P   4P*1       F/2
+
+100 Vn1   5F*2           P
+100 Vn2  _4B/2  Z L  B_  B L  B P_
+100 Va    4Z   5R J 4Z_  Z J 3Z L_
+100 Vc     O*2          2P
+
+101 Vn1   5K*3            K*1
+101 Vn2  _4P   P B L_ L L B   P_
+101 Va   _3L   L B P_ P P B   L_
+101 Vc    3D*4
+
+102 Vn1   5J   M    K   J
+102 Vn2  _4P M K J_ J J K M
+102 Va   _3L B P M_ M M P B
+102 Vc    3J
+
+103 Vn1  5D     J       K*2_
+103 Vn2  4KP  K M     P P*2_
+103 Va   3P*1   P*3/2        K/2 M P
+103 Vc   2L_
+
+104 Vn1  _5K*1   P      M     K_
+104 Vn2  _4P*1   M/2 K_ K J   D*1_
+104 Va    3P   D J   K  J S*1      B/2
+104 Vc   _2L*2          B
+
+105 Vn1  _5K         L         B       P_
+105 Vn2  _4D/2   5D 4L*1_      L/2   F P*1
+105 Va    3L*3/2          L/2 4J*3/2       R/2
+105 Vc    2P                   L
+
+106 Vn1  _5P        Z          L        B_
+106 Vn2    O/2   4Z F*3/2          P/2 5D*1_
+106 Va    3Z*3/2          J/2 4J*1      K/2  B_
+106 Vc    2B                   P
+
+107 Vn1  _5B       6J         5Z          L
+107 Vn2  _5D/2   J 4J*3/2            J/2 5J*1
+107 Va   _4B*3/2          B/2 3J*3/2          4P/2
+107 Vc    2M                   P
+
+108 Vn1  6J*3                         R*1
+108 Vn2   O/2   4L 5M*1_       M/2 R  R   4B
+108 Va   4M*3/2          3L/2 4L*1   3P
+108 Vc   2S                    P_
+
+109 Vn1    O/2   5B 4B*3/2           5B/2 P*1
+109 Vn2   5K*3/2           4K/2 3B*1      T/2 4T_
+109 Va    4D*3                            J*1
+109 Vc   _2P                     M
+
+110 Vn1   5T*3                           6D*1_
+110 Vn2  _4T     5P 4P*1_       P/2   5P 4B    3B
+110 Va    3P*3/2          4J/2 3P*3/2          4K/2
+110 Vc    2M                    K_
+
+111 Vn1  _6D/2   5D P*3/2_             P/2 F  J_
+111 Vn2   4D*2                   J
+111 Va    3B*3/2           4B/2 3B*3/2       4B/2
+111 Vc   _2K                     J*1       J
+
+112 Vn1  _5J     6J 5J*3/2             6R/2 J*1
+112 Vn2   3B                     L_
+112 Va    3J*3/2           4J/2 3J*3/2          4P/2
+112 Vc    2F*2                   P
+
+113 Vn1   6F*2                   P
+113 Vn2  _3L/2   4L 3L*3/2              5Z/2 4LL*1_
+113 Va    3R*3/2           4L/2 3PL*3/2             4P/2
+113 Vc    2R                     J*1          D_
+
+114 Vn1   6R*4
+114 Vn2  _4LL   L B P
+114 Va    3PL*1 P B L
+114 Vc   _2D*4
+
+115 Vn1  6J*3     R*1_
+115 Vn2  4F   P B LL_
+115 Va   3B   P F P_
+115 Vc   2J*3     D*1_
+
+116 Vn1  _6R*4
+116 Vn2  _4LL  L B P
+116 Va   _3P   P B L
+116 Vc   _2D*4
+
+117 Vn1  6J*3     5L*1_
+117 Vn2  4F   P B  DK_
+117 Va   3B   P F  P_
+117 Vc   2J*3      J*1_
+
+118 Vn1  _5L   L   B   P
+118 Vn2  _4DK  DK  JF  DK
+118 Va   _3P   P   B   L
+118 Vc     O*2    2B*1 L
+118 Vcb   2J*4
+
+119 Vn1  5F   P  B*2_
+119 Vn2  4JF  DK FJ*2_
+119 Va   3B   P  F     JB_
+119 Vc   2B   L  B*2_
+119 Vcb  2J*2    J
+
+120 Vn1  _5B*3_  B*1
+120 Vn2  _4FJ*3_ FJ*1
+120 Va   _3JB*3_ JB*1
+120 Vc   _2B*3   L*1
+120 Vcb   2J*3   J*1
+
+121 Vn1  5B  B   B    4J
+121 Vn2  4FJ FJ  FJ    J_
+121 Va   3JB JB  JB    J
+121 Vc   2JB J  3J*2_
+
+122 Vn1   5J*3^ O*1
+122 Vn2  _4J*3^ O*1
+122 Va    4J*3^ O*1
+122 Vc   _3J*3^ O*1
+
+section_title  II. Allegro molto vivace
+bpm            204
+bpb            3
+
+ 1 Vn1   O*3/2 4R
+ 1 Vn2   O*3/2 4R
+ 1 Va    O*3/2 3R
+ 1 Vc    O*3/2 2R
+
+ 2 Vn1  5R  R*1 J/2
+ 2 Vn2  4R  R
+ 2 Va   4R 3P
+ 2 Vc   3R  R
+
+ 3 Vn1  5J*1 4T/2 Z*1 5J/2
+ 3 Vn2  4R        R
+ 3 Va   3S        S
+ 3 Vc   3R        R
+
+ 4 Vn1  5R*1 J/2 M R 4Z
+ 4 Vn2  4R       R
+ 4 Va   3S       S
+ 4 Vc   3R       R
+
+ 5 Vn1  4Z*1 L/2 5R*1 M/2
+ 5 Vn2  4R        R
+ 5 Va   3S        P
+ 5 Vc   3R        R
+
+ 6 Vn1  5P*1 M/2 R*1 J/2
+ 6 Vn2  4R       R
+ 6 Va   3P       P
+ 6 Vc   3R       R
+
+ 7 Vn1  5J*1 4T/2 Z*1 5J/2
+ 7 Vn2  4R        R
+ 7 Va   3S        S
+ 7 Vc   3R        R
+
+ 8 Vn1  5R*1 J/2  M R 4Z
+ 8 Vn2  4R       3Z
+ 8 Va   3S        S
+ 8 Vc   3R        R
+
+ 9 Vn1  4L*1    O/2  P     S P
+ 9 Vn2  3L/2 4M R    O*3/2
+ 9 Va   3P*1    O/2 4R*3/2
+ 9 Vc   3R*1    O*2
+
+10 Vn1   O*3/2     5L/2   Z L
+10 Vn2  5P/2   S P 4P     P P
+10 Va   5R_         R*1     J/2
+10 Vc   4R/2   M R  O*3/2
+
+11 Vn1   O*3/2        5S/2   L  S
+11 Vn2  4S     S  S    O*3/2
+11 Va   5J*1     4T/2  Z*1     5J/2
+11 Vc   4R/2   M  R    O*3/2
+
+12 Vn1   O*1     5S/2 S     S*1
+12 Vn2  4SZ/2 SZ  SZ  O*3/2
+12 Va   5R*1      J/2 M     R   4Z
+12 Vc   4R/2  R   R   O*3/2
+
+13 Vn1   O*3/2       5R*1   M/2
+13 Vn2  4P/2   S P    O*3/2
+13 Va   4Z*1     L/2  L*1   S/2
+13 Vc   4R/2   R R    P*1   M/2
+
+14 Vn1  5P*1   M/2  R*1     J/2
+14 Vn2   O         5P/2   P P
+14 Va   4P   P P    O*3/2
+14 Vc   4R   R R    O*3/2
+
+15 Vn1  5J*1     4T/2  Z*1     5J/2
+15 Vn2   O*3/2        5S/2   L  S
+15 Va   4S/2   S  S    O*3/2
+15 Vc   4R/2   R  R    O*3/2
+
+16 Vn1  5R*1      J/2  M     R 4Z
+16 Vn2   O*3/2        5S/2   S  S
+16 Va   4SZ/2  SZ SZ   O*3/2
+16 Vc   4R/2   R  R    O*3/2
+
+17 Vn1  4Z*1     B/2  L*1      5P/2
+17 Vn2   O*3/2       5P/2   4L  L
+17 Va   4P/2   P P    P      P  P
+17 Vc   4R/2   R R    R*3/2
+
+18 Vn1  5P*3/2_     P*1   4L/2
+18 Vn2  4L      L L L   L  P
+18 Va   4P      P P M   K  K
+18 Vc   4J          D
+
+19 Vn1  4L*1    P/2 S*1   5M/2
+19 Vn2  4P   P  K   M   M  M
+19 Va   4K   K 3L   S   S  S
+19 Vc   3Z*1    O/2 T*1    O/2
+
+20 Vn1  5M*1    R/2  R*1   J/2
+20 Vn2  4S    S P    P   F M
+20 Va   3S   4J R   3L   B S
+20 Vc   3L*1    O/2 2L*1   O/2
+
+21 Vn1  4S*1     M/2 P*1   5R/2
+21 Vn2  4M     J J   R   R  R
+21 Va   3S     S S   P   P  P
+21 Vc   3Z*3/2       Z
+
+22 Vn1  5R*3/2_     R*1   4P/2
+22 Vn2  4R      R R R   R  R
+22 Va   3P      P P P   P  P
+22 Vc   3T          L
+
+23 Vn1  4P*1   K/2  M*1   Z/2
+23 Vn2  4Z   Z Z   3Z   Z Z
+23 Va   3Z   Z Z    S   S S
+23 Vc   3T*1   O/2  S*1   O/2
+
+24 Vn1  4Z*1   L/2 L*1    J/2
+24 Vn2  4J   R R   R   3S S
+24 Va   3S   P P   P    M M
+24 Vc   2L*1   O/2 L*1    O/2
+
+25 Vn1   O*1 4R/2  S*1   P/2
+25 Vn2  4P*1  O*2
+25 Va   3R*1  O*2
+25 Vc   3R*1  O/2 2L*3/2
+
+26 Vn1  4Z*1 L/2 5M*1 R/2
+26 Vc   2P        R
+
+27 Vn1  5P*1   M/2  L*1 S/2
+27 Vn2   O*3/2     5M
+27 Va    O*3/2     4S_
+27 Vc   2J         3J
+
+28 Vn1   5P*1 S/2  M*1  J/2
+28 Vn2   5J       4L_
+28 Va   _4S        J*1 3L/2
+28 Vc    3M        S
+
+29 Vn1   5M*1   R/2 4L*1 T/2
+29 Vn2  _4L          R_
+29 Va    3L*3/2      P
+29 Vc    3P         2P
+
+30 Vn1   5J*1 4Z/2 M*1 L/2
+30 Vn2  _4R        J
+30 Va    3M*3
+30 Vc    2S        L
+
+31 Vn1  5L*3_
+31 Vn2   O*1  4R/2 S*1 P/2
+31 Va   3R*1   O*2
+31 Vc   2P*1   O/2 R*1 O/2
+
+32 Vn1  _5L*3/2      P
+32 Vn2   4Z*1   L/2 5M*1 R/2
+32 Va    4P*1   O/2 3R*1 O/2
+32 Vc     O*3/2     2R*1 O/2
+
+33 Vn1  5Z*3_
+33 Vn2   O*1  3Z/2 4P*1 M/2
+33 Vc   3B*1   O/2 2B*1 O/2
+
+34 Vn1  _5Z*3/2       M
+34 Vn2   5J*1   4Z/2 5M*1  R/2
+34 Va    4B*1   3B/2 4J*1 3Z/2
+34 Vc     O*3/2      2B*1  O/2
+
+35 Vn1  6J*3_
+35 Vn2   O*1  4J/2  P*1 M/2
+35 Va    O*1  3J/2  P*1 M/2
+35 Vc   3L*1   O/2 2L*1 O/2
+
+36 Vn1  _6J*3/2     5M
+36 Vn2   4Z*1   L/2 5R*1 J/2
+36 Va    3Z*1   L/2 4R*1 J/2
+36 Vc     O*3/2     2L*1 O/2
+
+37 Vn1  6R*3_
+37 Vn2   O*1  4R/2  L*1 B/2
+37 Va    O*1  3R/2  L*1 B/2
+37 Vc   3Z*1   O/2 2Z*1 O/2
+
+38 Vn1  _6R*3/2      5B
+38 Vn2   5J*1   4Z/2 5M*1 R/2
+38 Va    4J*1   3Z/2 4M*1 R/2
+38 Vc     O*3/2      2Z*1 O/2
+
+39 Vn1  6M         F
+39 Vn2  5P*1   M/2 J*1   4Z/2
+39 Va   4P*1   M/2 B*3/2
+39 Vc   4J*3/2     J
+
+40 Vn1  6P         5T
+40 Vn2  4Z*3/2     5J
+40 Va   4P*1   P/2  S*1 P/2
+40 Vc   4R          M
+
+41 Vn1  5Z        6D
+41 Vn2  4Z*1 5P/2  B*1 P/2
+41 Va   4P*3
+41 Vc   4K         R
+
+42 Vn1  6J     5Z
+42 Vn2  5F*3/2  J_
+42 Va   4B*3/2  B
+42 Vc   4J     3F
+
+43 Vn1   5L    B
+43 Vn2  _5J*3_
+43 Va    4P    F
+43 Vc    3P    J_
+
+44 Vn1   5Z  L
+44 Vn2  _5J
+44 Va    4B  P
+44 Vc   _3J 2J_
+
+45 Vn1   5B*3_
+45 Vn2   5J*3/2     F
+45 Va    4F*3_
+45 Vc   _2J*1   J/2 R*1 J/2
+
+46 Vn1  _5B_
+46 Vn2   5F*3_
+46 Va   _4F_
+46 Vc     O*1  3J/2 R*1 J/2
+
+47 Vn1  _5B_
+47 Vn2  _5F_
+47 Va   _4F_
+47 Vc     O*1 4J/2 R*1 J/2
+
+48 Vn1  _5B_
+48 Vn2  _5F_
+48 Va   _4F*1   5J/2 R*1  J/2_
+48 Vc     O*5/2          4J/2
+
+49 Vn1  _5B*3/2     4M
+49 Vn2  _5F*3/2     4M_
+49 Va   _5J*3/2      O
+49 Vc    4R*1   J/2 3M*3/2
+
+50 Vn1   5M_    M*1   K/2
+50 Vn2  _4M     Z/2 L Z
+50 Va     O    4B/2 P B
+50 Vc    4M*3_
+
+51 Vn1   5K*1     D/2  J*1     K/2
+51 Vn2    O*3/2       4L/2   Z L
+51 Va    4L     B L    O*3/2
+51 Vc   _4M_
+
+52 Vn1   5M*1 K/2 P M J
+52 Vn2   4L*3
+52 Vc   _4M
+
+53 Vn1  5J*1     4Z/2 5M*1     P/2
+53 Vn2  4B*3/2         B/2   L B
+53 Vc   4M/2   K  M    O*3/2
+
+54 Vn1  5B*1   P/2 M*1 K/2
+54 Va   3B/2 P B   L*1 Z/2
+54 Vc   2M         P*1 B/2
+
+55 Vn1  5K*1   D/2  J*1 K/2
+55 Va   3M*3/2     4M
+55 Vc   2L*3/2     3L*1 Z/2
+
+56 Vn1  5M*1   K/2 P   M J
+56 Va   4L         L
+56 Vc   4J*3/2     J*1   K/2
+
+57 Vn1  5J*1      4T/2  Z*1    5B/2
+57 Vn2  4B      L  B    B    L  B
+57 Va   4B*1       O/2 3Z   4J 3Z
+57 Vc   4M*3/2_         M*1     R/2
+
+58 Vn1  5B*3/2_       B*1 L/2
+58 Vn2  4B*1    5M/2  R*1 J/2
+58 Va   3Z*1    4M/2  R*1 J/2
+58 Vc   4R*1     J/2 3Z*1 L/2
+
+59 Vn1  5Z*3/2_     Z*1 6J/2
+59 Vn2  5J*1    Z/2 L*1  B/2
+59 Va   4J*1    Z/2 L*1  B/2
+59 Vc   3L*1    B/2 P*1  M/2
+
+60 Vn1  6R*3/2_     R*1  M/2
+60 Vn2  5B*1    P/2 M*1  R/2
+60 Va   4B*1    P/2 M*1  R/2
+60 Vc   3M*1    R/2 J*1 2Z/2
+
+61 Vn1  6J*1 5M/2  P*1  J/2
+61 Vn2  5J*1 4J/2 3Z*1 4J/2
+61 Va   4J*1 3M/2  M*1  M/2
+61 Vc   2L*1  L/2  B*1  L/2
+
+62 Vn1  5M*1 4Z/2   5P*1  R/2
+62 Vn2  3Z*1 4L/2    B*1  Z/2
+62 Va   3M*1  O*2
+62 Vc   2B*1  O*3/2      3B/2
+
+63 Vn1  5J*1  P/2 S*1 R/2
+63 Vn2  4M*1  O*2
+63 Va    O*1 3R/2 J*1 R/2
+63 Vc   3L*1 2Z/2 T*1 Z/2
+
+64 Vn1  5P*1  J/2   S*1  M/2
+64 Vn2   O*1 4Z/2   T*1 5J/2
+64 Va   3J*1  O*2
+64 Vc   2T*1  O*3/2     3P/2
+
+65 Vn1  5R*1  L/2 Z*1 P/2
+65 Vn2  4P*1  O*2
+65 Va    O*1 3P/2 M*1 P/2
+65 Vc   3Z*1 2R/2 J*1 R/2
+
+66 Vn1  5L*1  M/2   Z*1  S/2
+66 Vn2   O*1 5R/2   J*1  M/2
+66 Va   3M*1  O*3/2     4J/2
+66 Vc   2J*1  O*3/2     3L/2
+
+67 Vn1  5S*1 P/2 L*1 P/2
+67 Vn2  4L*1 L/2 L*1 O/2
+67 Va   4P*1 S/2 P*1 O/2
+67 Vc   4R*1 M/2 R*1 O/2
+
+68 Vn1  5P*1  M/2 L*1 M/2
+68 Vn2   O*1 4L/2 L*1 O/2
+68 Va    O*1 4P/2 M*1 O/2
+68 Vc    O*1 4R/2 J*1 O/2
+
+69 Vn1  5M*1  R/2  L*1 R/2
+69 Vn2   O*1 4L/2  L*1 O/2
+69 Va    O*1 4M/2  R*1 O/2
+69 Vc    O*1 4J/2 3Z*1 O/2
+
+70 Vn1  5R*1  J/2 L*1  J/2
+70 Vn2   O*1 4L/2 L*1  L/2
+70 Va    O*1 4R/2 J*1 3L/2
+70 Vc    O*1 3Z/2 L*1  O/2
+
+71 Vn1  5L*1  J/2   L*1 J/2
+71 Vn2  4S*1  O*3/2     S/2
+71 Va   3S*1  O*3/2     S/2
+71 Vc    O*1 3L/2   S*1 O/2
+
+72 Vn1  5L*1  J/2   L*1 R/2
+72 Vn2  4P*1  O*3/2     P/2
+72 Va   3P*1  O*3/2     P/2
+72 Vc    O*1 3S/2   P*1 O/2
+
+73 Vn1  5L*1  R/2 L*1  M/2
+73 Vn2  4M*1  R/2 J*1 3LM/2
+73 Va   3M*1  L/2 S*1 4J/2
+73 Vc    O*1 3P/2 M*1  S/2
+
+74 Vn1  5L*1   M/2 L*1  P/2
+74 Vn2  3LM*1 4J/2 R*1  L/2
+74 Va   3MS*1  S/2 P*1 4P/2
+74 Vc   3J*1   M/2 R*1  R/2
+
+75 Vn1  5L*1 3L/2 4L*1 F/2
+75 Vn2  4L*1  O*2
+75 Va   3L*1  O*2
+75 Vc   3J*3
+
+76 Vn1  4S*1  P/2  O*3/2
+76 Vn2   O*1 4L/2 5L*1   P/2
+76 Va   4R*3
+76 Vc   3R*1  O*2
+
+77 Vn1   O*1   5B/2 L*1   Z/2
+77 Vn2  5P*1    M/2 O*3/2
+77 Va   3B*1    Z/2 L*1   B/2
+77 Vc   4R*3/2      J*1   M/2
+
+78 Vn1  6J*1  R/2 J*1 5Z/2
+78 Vn2   O*1 4P/2 L*1  B/2
+78 Va   3L*1  R/2 M*1  R/2
+78 Vc   4M*1  O*2
+
+79 Vn1  5L*1 3L/2 4L*1 F/2
+79 Vn2  4L*1  O*2
+79 Va   3J*3
+
+80 Vn1  4S*1  P/2  O*3/2
+80 Vn2   O*1 4L/2 5L*1   P/2
+80 Va   3R_
+80 Vc   4R*3
+
+81 Vn1    O*1 4L/2 5L*1    P/2
+81 Vn2   5S*1  P/2 4P*3/2_
+81 Va   _3R_
+81 Vc    4D_
+
+82 Vn1   5L*1   4T/2 5T*1   S/2
+82 Vn2  _4P*1    O/2  T*3/2
+82 Va   _3R*3/2       R_
+82 Vc   _4D*3/2       S_
+
+83 Vn1   5T*1 4Z/2 5Z*1    B/2
+83 Vn2   4T*1  S/2  B*3/2_
+83 Va   _3R         R_
+83 Vc   _4S         F
+
+84 Vn1   5Z*1 B/2 Z*1    L/2
+84 Vn2  _4B*1 O/2 L*3/2_
+84 Va   _3R*1 O/2 R*3/2_
+84 Vc    4F*1 O/2 P*3/2_
+
+85 Vn1   5L*3_
+85 Vn2  _4L/2  S L  P     M P
+85 Va   _3R        4R
+85 Vc   _4P/2  M P  O*3/2
+
+86 Vn1  _5L_
+86 Vn2    O*3/2     4P/2   M P
+86 Va    5R_         R*1     J/2
+86 Vc    4R/2   J R  O*3/2
+
+87 Vn1  _5L_
+87 Vn2    O*3/2        4S/2   S  S
+87 Va    5J*1     4T/2  Z*1     5J/2
+87 Vc    4R/2   J  R    O*3/2
+
+88 Vn1  _5L_
+88 Vn2   3S   S S   4S     P  S
+88 Va    5R*1   J/2  M     R 4Z
+88 Vc    4R/2 J R    O*3/2
+
+89 Vn1  _5L*3/2      R
+89 Vn2   4P     M P  R*3/2
+89 Va    4L*3/2     3P/2   M P
+89 Vc    4R/2   J R  O*3/2
+
+90 Vn1  6R_         R*1      J/2
+90 Vn2  5R_         R*1      J/2
+90 Va    O*3/2     4PL/2  PL PL
+90 Vc   3P/2   M P  O*3/2
+
+91 Vn1  6J*1     5T/2  Z*1      6J/2
+91 Vn2  5J*1     4T/2  Z*1      5J/2
+91 Va    O*3/2        3SZ/2  SZ  SZ
+91 Vc   3S/2   P  S    O*3/2
+
+92 Vn1  6R*1   J/2  M     R  5Z
+92 Vn2  5R*1   J/2  M     R  4Z
+92 Va   4Z   T Z   3SZ    SZ  SZ
+92 Vc   3S/2 P S    O*3/2
+
+93 Vn1  5L*3/2      O
+93 Vn2  4L*1   5J/2 R*1 M/2
+93 Va   3P*1    S/2 P*1 J/2
+93 Vc   4R*1    J/2 R*1 M/2
+
+94 Vn1   O       6R*1    J/2
+94 Vn2  5P*1 M/2  R*1    J/2
+94 Va   3R*1 M/2  F*1    P/2
+94 Vc   4P*1 M/2  R*3/2_
+
+95 Vn1   6J*1   5T/2 Z*1    6J/2
+95 Vn2   4RZ*3_
+95 Va    3P*3_
+95 Vc   _4R*1    P/2 S*3/2_
+
+96 Vn1   6R*1    J/2 M   R 5Z
+96 Vn2  _4RZ*3/2     S*1    RZ/2_
+96 Va   _3P
+96 Vc   _4S*1    L/2 Z*1    S/2
+
+97 Vn1   5Z*1       4B/2 L*1   5P/2
+97 Vn2  _4RZ*3/2         L/2 L  P
+97 Va    3R/2    4R  R   R   R 3L
+97 Vc    4S*1        F/2 P*1    R/2
+
+98 Vn1  5P*3/2_      P*1   4L/2
+98 Vn2  4P       L L L   L  P
+98 Va   3L      4P P P   K  K
+98 Vc   4J*3/2       D
+
+99 Vn1  4L*1   P/2 S*1    5M/2
+99 Vn2  4P   L L   S    M  M
+99 Va   4K   K K   M   3S  S
+99 Vc   3Z*1   O/2 T*1     O/2
+
+100 Vn1  5M*1    R/2  R*1    J/2
+100 Vn2  4M   3L L    L   S 4S
+100 Va   3S    P P    P   M  M
+100 Vc   3L*1    O/2 2L*1    O/2
+
+101 Vn1  5R*1     O/2 4S*3/2
+101 Vn2  4S*1    5J/2  R*1     Z/2
+101 Va   3R   4Z  Z    Z     Z S
+101 Vc   2Z*1     O*2
+
+102 Vn1  4P          F
+102 Vn2  5Z*3/2_     Z*1   R/2
+102 Va   4S      S S S   S S
+
+103 Vn1  4M           DK
+103 Vn2  5R*1   4Z/2 5D*1    L/2
+103 Va   4S   S  S    S   3D D
+
+104 Vn1  3ZR*1   O/2 4DR*1   O/2
+104 Vn2  5L*1    S/2  S*1    P/2
+104 Va   3R    R R    R    R R
+
+105 Vn1  3ZR*1    O*2
+105 Vn2  5S*1     O*2
+105 Va   3S    S  S   S   S  M
+105 Vc    O*1    3L/2 Z*1   4S/2
+
+106 Vn2   O*1      4L/2 Z*1   5S/2
+106 Va   4M      M  M   M   M  M
+106 Vc   4S*3/2_        S*1   3Z/2
+
+107 Vn2  5P*1   O*2
+107 Va   4M   K K   K   P  K
+107 Vc   3Z*1   B/2 L*1   4P/2
+
+108 Vn2   O*1   3S/2 L*1   4P/2
+108 Va   3Z   Z  Z   Z   Z  Z
+108 Vc   4P*1    M/2 M*1    K/2
+
+109 Vn1   O*1   5P/2 S*1   6M/2
+109 Vn2  3Z   Z  Z   Z   Z  Z
+109 Va   4S*1    P/2 P*1    M/2
+109 Vc   4M*1    R/2 R*1    J/2
+
+110 Vn1   O*1   5M/2 P*1 6R/2
+110 Vn2  3Z   Z 4T   T*1  Z/2
+110 Va   4P*1    M/2 M*1  R/2
+110 Vc   4R*1    J/2 J*1 3Z/2
+
+111 Vn1   O*1 5R/2 M*1 6J/2
+111 Vn2  4T*1  Z/2 Z*1 5J/2
+111 Va   4M*1  R/2 R*1  J/2
+111 Vc   4J*1 3Z/2 Z*1  T/2
+
+112 Vn1  6J*1  R/2 R*1  K/2
+112 Vn2  5J*1 4P/2 P*1  Z/2
+112 Va   4J*1  R/2 R*1 3Z/2
+112 Vc   3T*1  Z/2 Z*1  L/2
+
+113 Vn1  6K*3/2      M_
+113 Vn2  5Z*3_
+113 Va   3Z*3/2     4Z_
+113 Vc   3L*1   S/2 4S*3/2_
+
+114 Vn1  _6M   F
+114 Vn2  _5Z
+114 Va   _4Z*3
+114 Vc   _4S*3
+
+115 Vn1  6P*3_
+115 Vn2  5T*3/2  J
+115 Va   5J*3/2 4S
+115 Vc   4P*3/2  M
+
+116 Vn1  _6P_
+116 Vn2   5P  4T
+116 Va    4P   M
+116 Vc    4R   J
+
+117 Vn1  _6P_
+117 Vn2   4Z  T_
+117 Va    4P  M
+117 Vc    4R  J
+
+118 Vn1  _6P_
+118 Vn2   4TJ Z
+118 Va    4S  P
+118 Vc    4M  R
+
+119 Vn1  _6P*3/2 M
+119 Vn2   4T     T
+119 Va    4P     O
+119 Vc    4J     P
+
+120 Vn1  6R J
+120 Vn2  4Z Z_
+120 Vc   4S F
+
+121 Vn1   6R  J
+121 Vn2  _4Z  T
+121 Va     O 4P_
+121 Vc    4P 2P
+
+122 Vn1   6M R
+122 Vn2   4Z Z
+122 Va   _4P B
+122 Vc    2Z F
+
+123 Vn1  6J*3_
+123 Vn2  5P*3_
+123 Va   4T*3_
+123 Vc   2P*1  P/2 S*1 P/2
+
+124 Vn1  _6J_
+124 Vn2  _5P_
+124 Va   _4T_
+124 Vc     O*1 3P/2 S*1 P/2
+
+125 Vn1  _6J_
+125 Vn2  _5P*1   P/2 S*1  P/2
+125 Va   _4T*1   T/2 Z*1  T/2
+125 Vc     O*5/2         4P/2
+
+126 Vn1  _6J_
+126 Vn2    O*1 5P/2 S*1 P/2_
+126 Va     O*1 4T/2 Z*1 T/2_
+126 Vc    4S*1  P/2 O*1 P/2
+
+127 Vn1  _6J*3/2^      3Z
+127 Vn2  _5P*3/2^       O
+127 Va   _4T*3/2^       O
+127 Vc    4S*1    P/2^ 3Z*3/2_
+
+128 Vn1   4Z*3_
+128 Vn2    O    4P
+128 Va     O    4K
+128 Vc   _3Z*3_
+
+129 Vn1  _4Z_
+129 Vn2   4S     3S
+129 Va    4M*3_
+129 Vc   _3Z*3/2  M
+
+130 Vn1  _4Z*3/2  J
+130 Vn2   4S*3_
+130 Va   _4M_
+130 Vc    4M     3L
+
+131 Vn1   5J_       J*1 R/2
+131 Vn2  _4S*1 5Z/2 L*1 S/2
+131 Va   _4M*1  Z/2 L*1 S/2
+131 Vc    4L*1  S/2 P*1 M/2
+
+132 Vn1  5M*3/2_     M*1  P/2
+132 Vn2  5S*1    P/2 M*1  R/2
+132 Va   4S*1    P/2 M*1  R/2
+132 Vc   4M*1    R/2 J*1 3Z/2
+
+133 Vn1  5S*3/2_      S*1  L/2
+133 Vn2  5J*1    4Z/2 L*1 5J/2
+133 Va   4J*1    3Z/2 L*1 4J/2
+133 Vc   3L*1     S/2 P*1  M/2
+
+134 Vn1  5P*1    L/2 Z*1 P/2
+134 Vn2  5R*3/2      O
+134 Va   4R*1   3P/2 M*1 P/2
+134 Vc   3R*1   2R/2 J*1 R/2
+
+135 Vn1  5L*1      M/2 Z*1  S/2
+135 Vn2   O*1     5R/2 J*1  M/2
+135 Va   3M   O*2          4M/2
+135 Vc   2J   O*2          4J/2
+
+136 Vn1  5P*1        Z/2 6D*1 5S/2
+136 Vn2  4L   O*5/2
+136 Va   4P*1       3S/2  P*1  S/2
+136 Vc   4R*1       2M/2  K*1  M/2
+
+137 Vn1  5Z*1      P/2 6D*1 5L/2
+137 Vn2   O*1     5M/2  K*1  P/2
+137 Va   3P   O*2           4P/2
+137 Vc   2K   O*2           4K/2
+
+138 Vn1  5S*1       6R/2 M*1 5Z/2
+138 Vn2  4Z   O*5/2
+138 Va   4S*1       3Z/2 L*1  Z/2
+138 Vc   4M*1       2S/2 P*1  S/2
+
+139 Vn1  6R*1 5L/2 6M*1 D/2
+139 Vn2   O*1 5R/2  R*1 R/2
+139 Va   3L*1 4L/2  L*1 L/2
+139 Vc   2P*1 4S/2  P*1 P/2
+
+140 Vn1  6D*1 5Z/2 6R*1 5Z/2
+140 Vn2  5R*1  R/2  R*1  O/2
+140 Va   4Z*1 5D/2 4Z*1  O/2
+140 Vc   4S*1  L/2  S*1  O/2
+
+141 Vn1  5Z*1  L/2 6R*1 5L/2
+141 Vn2   O*1 5R/2  R*1  O/2
+141 Va    O*1 4Z/2  L*1  O/2
+141 Vc    O*1 4S/2  P*1  O/2
+
+142 Vn1  5L*1  S/2 6R*1 5S/2
+142 Vn2   O*1 5R/2  R*1  O/2
+142 Va    O*1 4L/2  S*1  O/2
+142 Vc    O*1 4P/2  M*1  O/2
+
+143 Vn1  5S*1  P/2 6R*1 5P/2
+143 Vn2   O*1 5R/2  R*1  R/2
+143 Va    O*1 4S/2  P*1  R/2
+143 Vc    O*1 4M/2  R*1  O/2
+
+144 Vn1  6R*1 5P/2   6R*1 5P/2
+144 Vn2  5D*1  O*3/2       D/2
+144 Va   4D*1 3R/2    L*1 4D/2
+144 Vc    O*1 3R/2    D*1  O/2
+
+145 Vn1  6R*1 5S/2   6R*1 5S/2
+145 Vn2  4Z*1  O*3/2       Z/2
+145 Va   3Z*1  R/2    S*1  Z/2
+145 Vc    O*1 3D/2   2Z*1  O/2
+
+146 Vn1  6R*1 5L/2 6R*1 5L/2
+146 Vn2  4L*1  S/2  P*1  P/2
+146 Va   3L*1  S/2  P*1  RD/2
+146 Vc    O*1 2Z/2  L*1  L/2
+
+147 Vn1  6R*1  5Z/2  6R*1  5Z/2
+147 Vn2  4S*1   S/2   S*1   Z/2
+147 Va   3RZ*1  RD/2  RZ*1 4R/2
+147 Vc   2S*1   L/2   S*1  3S/2
+
+148 Vn1  6R*1 4R/2 5R*1   4T/2
+148 Vn2  5R*1  O/2 4R*3/2
+148 Va   4R*1  O*2
+148 Vc   3P*3
+
+149 Vn1  5D*1   4Z/2  O*3/2
+149 Vn2  4R*1   5R/2 6R*1   5Z/2
+149 Va   3SS*3_
+149 Vc   3S*1    O*2
+
+150 Vn1    O*1  5J/2 R*1   M/2
+150 Vn2   5Z*1   L/2 O*3/2
+150 Va   _3SS*1 4S/2 P*1   M/2
+150 Vc    4J*1   M/2 R*1   J/2
+
+151 Vn1  5P*1  S/2 P*1 M/2
+151 Vn2   O*1 4Z/2 R*1 J/2
+151 Va   4L*1 3S/2 L*1 S/2
+151 Vc   4R*1  O*2
+
+152 Vn1  5R*1 4R/2 5R*1 4T/2
+152 Vn2  4R*1  O*2
+152 Va   3P*3
+
+153 Vn1  5D*1 4Z/2  O*3/2
+153 Vn2   O*1 5R/2 6R*1   5Z/2
+153 Va   3S
+153 Vc   4S*3
+
+154 Vn1   O*1 5R/2 6R*1    5Z/2
+154 Vn2  6D*1 5Z/2 4S*3/2_
+154 Va   3S_
+154 Vc   4F_
+
+155 Vn1   6R*1 5K/2 6K*1    D/2
+155 Vn2  _4S*1  O/2  S*3/2_
+155 Va   _3S*1  O/2  S*3/2_
+155 Vc   _4F*1  O/2  D*3/2_
+
+156 Vn1   6K*1 5M/2 6M*1    D/2
+156 Vn2  _4S*1  O/2  S*3/2_
+156 Va   _3S*1  O/2  S*3/2_
+156 Vc   _4D*1  O/2  D*3/2
+
+157 Vn1   6M*1 J/2  M*1    R/2
+157 Vn2  _4S*1 O/2  S*3/2
+157 Va   _3S*1 O/2  S*3/2_
+157 Vc    3T*1 O/2 4J*3/2
+
+158 Vn1   6R*3_
+158 Vn2   5S*3_
+158 Va   _3S    4Z_
+158 Vc    3Z     S
+
+159 Vn1  _6R
+159 Vn2  _5S_
+159 Va   _4Z*3
+159 Vc    4S_  S*1 P/2
+
+160 Vn1   6D_
+160 Vn2  _5S_
+160 Va    5D_
+160 Vc    4P*1 K/2 M*1 P/2
+
+161 Vn1  _6D
+161 Vn2  _5S_
+161 Va   _5D
+161 Vc    4S*1 P/2 L S M
+
+162 Vn1   5Z*1    O/2  R*3/2
+162 Vn2  _5S*1    O/2 4L     S L
+162 Va    4SZ*1   O/2  P     M P
+162 Vc    4R    J R    O*3/2
+
+163 Vn1  6R_         R*1     J/2
+163 Vn2   O*3/2     4L/2   S L
+163 Va    O*3/2     4P/2   M P
+163 Vc   4R/2   J R  O*3/2
+
+164 Vn1  6J*1     5T/2  Z*1     6J/2
+164 Vn2   O*3/2        3Z/2   L  Z
+164 Va    O*3/2        3S/2   S  S
+164 Vc   4R/2   J  R    O*3/2
+
+165 Vn1  6R*1     J/2  M     R 5Z
+165 Vn2   O*3/2       4Z/2   Z  Z
+165 Va    O*3/2       4S/2   S  S
+165 Vc   4R/2   J R    O*3/2
+
+166 Vn1  5Z     4B L 5M     J R
+166 Vn2   O*3/2      4P/2   P P
+166 Va   3P      P P  O*3/2
+166 Vc   3R/2    R R  O*3/2
+
+167 Vn1  5P     M R  J     4Z T
+167 Vn2   O*3/2     4P/2    P P
+167 Va   3P/2   P P  O*3/2
+167 Vc   3R/2   J R  O*3/2
+
+168 Vn1  5J     4T Z  Z     5D J
+168 Vn2   O*3/2      3Z/2    Z Z
+168 Va    O          3S/2    S S
+168 Vc   2S/2    S S  O*3/2
+
+169 Vn1  5J     R K  K     M F
+169 Vn2   O*3/2     4Z/2   Z Z
+169 Va   3Z     Z Z 4S     S S
+169 Vc   3S/2   S S  O*3/2
+
+170 Vn1  5P*3_
+170 Vn2  4T*1  O*2
+170 Va   4J*1  O*2
+170 Vc   3P*1  P/2 Z*1 T/2
+
+171 Vn1  _5P_
+171 Vc    4R*1 J/2 P*1 M/2
+
+172 Vn1  _5P_
+172 Vn2    O*1 4P/2   5J*1 4Z/2
+172 Va     O*1 3P/2   4J*1 3Z/2
+172 Vc    4R*1  O*3/2       R/2
+
+173 Vn1  _5P
+173 Vn2   5M*1  R/2  S*1 P/2
+173 Va    4M*1  R/2  S*1 P/2
+173 Vc    4J*1 3Z/2 4M*1 R/2
+
+174 Vn1  5L_
+174 Vn2  5M*1  O*3/2      4L/2
+174 Va   4M*1  J/2    P*1  M/2
+174 Vc   4J*1 3L/2   4R*1  J/2
+
+175 Vn1  _5L_
+175 Vn2   5R*1 J/2 P*1 M/2
+175 Va    4R*1 J/2 P*1 M/2
+175 Vc    4P*1 M/2 L*1 S/2
+
+176 Vn1  _5L*1 4R/2 S*1 P/2
+176 Vn2   5R*1 4R/2 S*1 P/2
+176 Va    4R*1 3R/2 S*1 P/2
+176 Vc    4P*1 2R/2 S*1 P/2
+
+177 Vn1  4Z*1 L/2 5M*1 R/2
+177 Vn2  4Z*1 L/2  M*1 R/2
+177 Va   3Z*1 L/2 4M*1 R/2
+177 Vc   2Z*1 L/2 3M*1 R/2
+
+178 Vn1  5P*1 M/2 L*1 S/2
+178 Vn2  4P*1 M/2 L*1 S/2
+178 Va   4P*1 M/2 L*1 S/2
+178 Vc   3P*1 M/2 L*1 S/2
+
+179 Vn1  5P*1 S/2 M*1 J/2
+179 Vn2  4P*1 S/2 M*1 J/2
+179 Va   4P*1 S/2 M*1 J/2
+179 Vc   3P*1 S/2 M*1 J/2
+
+180 Vn1  5M*1 R/2 4L*1 T/2
+180 Vn2  4M*1 R/2 3L*1 T/2
+180 Va   4M*1 R/2 3L*1 T/2
+180 Vc   3M*1 R/2 2L*1 T/2
+
+181 Vn1  5J*1 4Z/2  M*1 L/2
+181 Vn2  4J*1 3Z/2 4M*1 L/2
+181 Va   4J*1 3Z/2  M*1 L/2
+181 Vc   3J*1 2Z/2  M*1 L/2
+
+182 Vn1  4S*1 P/2 R*1 K/2
+182 Vn2  4S*1 P/2 R*1 K/2
+182 Va   3S*1 P/2 R*1 K/2
+182 Vc   2S*1 P/2 R*1 K/2
+
+183 Vn1  4P*1 M/2 3S*1 T/2
+183 Vn2  4P*1 M/2 3S*1 T/2
+183 Va   3P*1 M/2  S*1 M/2
+183 Vc   2P*1 M/2 3T*1 S/2
+
+184 Vn1  4J*1 M/2  S*1 T/2
+184 Vn2  4J*1 M/2 3S*1 T/2
+184 Va   3J*1 M/2  S*1 T/2
+184 Vc   3M*1 J/2 2T*1 S/2
+
+185 Vn1  5J*1 M/2  S*1 6J/2
+185 Vn2  4J*1 M/2  S*1  L/2
+185 Va   4M*1 S/2 5M*1 4S/2
+185 Vc   2M*1 R/2  J*1 4M/2
+
+186 Vn1  6R O 5P  Z O R
+186 Vn2  5P O  M  R O D
+186 Va   4P O  T  P O P
+186 Vc   4R O  J 3Z O L
+
+187 Vn1  5S O 4Z 5M O 3S_
+187 Vn2  4Z O  L  S O  SM_
+187 Va   4R O  K 3Z O 4M_
+187 Vc   3S O  P  M O 2T
+
+188 Vn1  _3S*1    4L/2  S*3/2_
+188 Vn2  _4SM*3/2       J_
+188 Va   _4M*3/2       3M_
+188 Vc    2L*3/2        L_
+
+189 Vn1  _4S_ S*1 6J/2
+189 Vn2  _4J_ J*1  L/2
+189 Va   _3M_ M*1 4S/2
+189 Vc   _2L_ L*1 4M/2
+
+190 Vn1  6R O 5P  Z O  R
+190 Vn2  5P O 4T 5R O 4P
+190 Va   4P O  M  R O  D
+190 Vc   4R O  J 3Z O  L
+
+191 Vn1  5S O 4Z 5M O 3S_
+191 Vn2  4Z O  K  S O  SM_
+191 Va   3Z O  L  S O  R
+191 Vc   3S O  P  M O 2T
+
+192 Vn1  _3S*1    4L/2  S*1 5L/2
+192 Vn2  _4SM*3/2       M_
+192 Va    3J*3/2       4J_
+192 Vc    2L*3/2        L_
+
+193 Vn1   5S*3_
+193 Vn2  _4M*3_
+193 Va   _4J*3_
+193 Vc   _2L*3_
+
+194 Vn1  _5S*3/2  P*1 O/2
+194 Vn2  _4M*3/2  P*1 O/2
+194 Va   _4J*3/2  R*1 O/2
+194 Vc   _2L*3/2 3R*1 O/2
+
+195 Vn1   O*3/2 4S_
+195 Vn2   O*3/2 4J_
+195 Va    O*3/2 3M_
+195 Vc    O*3/2 2L_
+
+196 Vn1  _4S  P*1 O/2
+196 Vn2  _4J  R*1 O/2
+196 Va   _3M  P*1 O/2
+196 Vc   _2L 3R*1 O/2
+
+198 Vn1  4P*1 O*2
+198 Vn2  4R*1 O*2
+198 Va   3P*1 O*2
+198 Vc   3R*1 O*2
+
+199 Vn1  4P*1 O*2
+199 Vn2  4R*1 O*2
+199 Va   3P*1 O*2
+199 Vc   3R*1 O*2
+
+section_title  III. Allegro moderato
+bpm            120
+bpb            4
+
+ 1 Vn1   O*1 4P 5J O
+ 1 Vn2   O*1 4P  P O
+ 1 Va    O*1 4R  J O
+ 1 Vc    O*1 3Z  T O
+
+ 2 Vn1   O/2   4P/4 B T/2 Z 5J*1        O
+ 2 Vn2   O*5/2                   4J/4 R M/2 P
+
+ 3 Vn2  4S*1      O*3
+ 3 Va    O/2   3S M   R J*1      O
+ 3 Vc    O*5/2              3M/2 J P
+
+ 4 Vn1   O   4P 5R         O
+ 4 Vn2   O*1 3Z 4P/2 R/4 M P/2 3T
+ 4 Va    O   4R 3P         O
+ 4 Vc   3R*1  Z 2Z         O
+
+ 5 Vn1   O/2 4Z/4 5J R/2   M P  O*3/2
+ 5 Vn2  3Z*1         O*3/2     4P/4   T Z/2 P
+
+ 6 Vn2  4R*1         O*3
+ 6 Va    O*2                4R/2 3B/4   L Z/2 R
+ 6 Vc    O/2 3Z/4 4J R/2 3P  Z    O*3/2
+
+section_title  III. Adagio
+bpm            40
+bpb            4
+
+ 1 Vn1   O*1 4Z L 5P*3/4 M/4
+ 1 Vn2   O*1 4B J  P
+ 1 Va   3J*3      4J*1
+ 1 Vc    O*1 2F P  L
+
+ 2 Vn1  5M/2 K_  K/8  J 4Z 5J K     J K M P    M P B L Z L B P B P M K M K J
+ 2 Vn2  3ZP     4PL/2         O*5/2
+ 2 Va   3PL      PL_                      PL*2
+ 2 Vc   2Z       Z/2          O*5/2
+
+ 3 Vn1  4Z   5J 4Z T L B P M K J 3Z 4K P L Z 5K P    L 6J 5Z  Z/2 Z  M_
+ 3 Vn2   O                                                   4K/2 M  M_
+ 3 Va   3PL_                                    PL/2          P   Z  Z
+ 3 Vc    O                                                   2L/2 B 3B
+
+ 4 Vn1  _5M J      K      M M   4Z*3/2_
+ 4 Vn2  _4M P*3/2_          P/2  B      P   PL
+ 4 Va    4J M_     M*3/2_        M/2    K*1
+ 4 Vc    3L T*3/2           T/2  Z*3/2
+
+ 5 Vn1  _4Z/2  O*7/2
+ 5 Vn2   4B   3Z     B   4R   3Z O 4MM  O
+ 5 Va    4R/2  O*1       3B/2  R L  BZ  O
+ 5 Vc    3M/2 2M     F*2            M/2 O
+
+section_title  IV. Andante ma non troppo e molto cantabile (Theme, Variation I)
+bpm            72
+bpb            2
+
+ 1 Vn1   O/2 4L*1      Z/4 L
+ 1 Vn2   O/2 4J*3/2
+ 1 Va    O/2 3M*3/2_
+ 1 Vc    O/2 2L      L L
+
+ 2 Vn1   4B/2   O*3/2
+ 2 Vn2   4R/2   B*1     L/4 B
+ 2 Va   _3M*2_
+ 2 Vc     O    2Z     Z Z
+
+ 3 Vn1    O/2 5R*1     M/4 R
+ 3 Vn2   5R/2 3Z*3/2
+ 3 Va   _3M_
+ 3 Vc     O   2B     B B
+
+ 4 Vn1   5J/2  O*3/2
+ 4 Vn2   3L/2 5J*1     R/4 J
+ 4 Va   _3M_
+ 4 Vc     O   2L     L L
+
+ 5 Vn1    O/2 5L*1    S/4 F
+ 5 Vn2   5L*1      O
+ 5 Va   _3M*1      L_
+ 5 Vc     O   2J   J  J
+
+ 6 Vn1   5F/2  P      O*1
+ 6 Vn2    O/2 5P*1        M/4 J
+ 6 Va   _3L/2  P*3/2_
+ 6 Vc     O   2R      T   T
+
+ 7 Vn1    O/2 5M/4 R  J/2 O
+ 7 Vn2   5K/2 3Z     4J   Z/4 L
+ 7 Va   _3P/2  B      L   K
+ 7 Vc    2Z    M      L   P
+
+ 8 Vn1   O   4P/4   M K/2 O
+ 8 Vn2  4B/2  O*1         R/4 3Z
+ 8 Va   3M    O*3/2
+ 8 Vc   2M    O*3/2
+
+ 9 Vn2  3L/2   L*1    Z/4 L
+ 9 Va   3MJ*2
+ 9 Vc    O/2  2LM  LM LM
+
+10 Vn1   O   4B*1      L/4 B
+10 Vn2  3B/2  O*3/2
+10 Va   3MR
+10 Vc    O   2ZM    ZM ZM
+
+11 Vn1  5R/2  O*3/2
+11 Vn2   O/2 4R*1      M/4 R
+11 Va   3MZ
+11 Vc    O   2BM    BM BM
+
+12 Vn1   O/2 5J*1       R/4 J
+12 Vn2  4J/2  J*3/2_
+12 Va   3ML_
+12 Vc    O   2LM     LM LM
+
+13 Vn1   5L/2   O*3/2
+13 Vn2  _4J/2   L*1        S/4 F
+13 Va   _3ML/2  M     L*1_
+13 Vc     O    2JL    JL   JL
+
+14 Vn1    O/2 5P*1        M/4 J
+14 Vn2   4F/2  P      O*1
+14 Va   _3L/2  P*3/2_
+14 Vc     O   2R      T   T
+
+15 Vn1   5K/2 3Z     4J   Z/4 L
+15 Vn2    O/2 5M/4 R  J/2 O
+15 Va   _3P/2  B      M   K
+15 Vc    2Z    M      L   P
+
+16 Vn1  4B/2  O*1         R/4 3Z
+16 Vn2   O   4P/4   M K/2 O
+16 Va   3M    O*3/2
+16 Vc   2M    O*3/2
+
+17 Vn1  3B/2 4Z*1      5J/4 4Z
+17 Vn2   O   3B*1       L/4  B
+17 Va    O/2 3M*3/2_
+17 Vc    O/2 2M      M  M
+
+18 Vn1   4Z*1     5J/2  R
+18 Vn2   3B*1      L/2  Z
+18 Va   _3M*2_
+18 Vc     O    3R  J   2B
+
+19 Vn1   5J   M*1       P/4 M
+19 Vn2   4J   J*1       R/4 J
+19 Va   _3M/2 LL*3/2_
+19 Vc    2L   L       L L
+
+20 Vn1   5M*1      P/2 S
+20 Vn2   4J*1      R/2 M
+20 Va   _3LL*2_
+20 Vc     O     3S P   J
+
+21 Vn1   5P*1       B
+21 Vn2   4R*3/2         3Z/2
+21 Va   _3LL/2  4P  M*1
+21 Vc    3R      R 2Z   3M
+
+22 Vn1  5B/2  L*1       P/4 R
+22 Vn2  4M   3L*3/2_
+22 Va   3J/2  M*1       P/2
+22 Vc    O   3J      2J R
+
+23 Vn1   5J/2  R/4 4Z L/2 Z/4  B
+23 Vn2  _3L/2 4P/4  R J/2 M_
+23 Va    3M    P      M   MR/4 Z
+23 Vc    2M    R      M   M
+
+24 Vn1   4L/2  P/4 M K*1
+24 Vn2  _4M    O*1       R/4  3Z
+24 Va    3MJ/2 O*1       M/2_
+24 Vc    2L    O*1       Z/4   B
+
+25 Vn1    O/2 4M   5M*1_
+25 Vn2   3B/2 4Z*1       5J/4 4Z
+25 Va   _3M    B*1        L/4  B
+25 Vc    2M/2  M    M     M
+
+26 Vn1  _5M*2_
+26 Vn2   4Z*1     5J/2  R
+26 Va    3B*1      L/2  Z
+26 Vc     O    3R  J   2B
+
+27 Vn1  _5M/2  M*1      P/4 M
+27 Vn2   5J   4L*3/2_
+27 Va    3L   4J*1      R/4 J
+27 Vc    2L   3L      L L
+
+28 Vn1   5M*1    P/2 S
+28 Vn2  _4L*2
+28 Va    4J*1    R/2 M
+28 Vc     O   3S P   J
+
+29 Vn1  5P*1      B
+29 Vn2  4L/2 P    M*1_
+29 Va   4R   R*1       3Z/2
+29 Vc   3R   R   2Z    3M
+
+30 Vn1   5B/2  L*1     P/4 R
+30 Vn2  _4M        3L_
+30 Va    3J    M*1     P/2
+30 Vc     O   3J   2J  R
+
+31 Vn1   5J/2 R/4 4Z L/2 Z/4  B
+31 Vn2  _3L/2 Z/4 4R J/2 M_
+31 Va    3M   P      M   MR/4 MZ
+31 Vc    2M   R      M   M
+
+32 Vn1   4L/2  M*3/2_
+32 Vn2  _4M    O*3/2
+32 Va    3MJ/2 O*1    J/2_
+32 Vc    2L    O*1    L/2_
+
+33 Vn1  _4M*2_
+33 Vn2   3L*1  Z*7/8 L/8
+33 Va   _3J*1  R*7/8 J/8
+33 Vc   _2L*1  B*7/8 L/8
+
+34 Vn1  _4M/4 5P M     K R 4Z B    F
+34 Vn2   3B/2    O*1          Z/2_
+34 Va    3R/2    O*1          R/2_
+34 Vc    2Z/2    O*3/2
+
+35 Vn1   4M*2_
+35 Vn2  _3Z*1  4J*7/8 3Z/8
+35 Va   _3R*1   M*7/8  R/8
+35 Vc    2B*1   P*7/8  B/8
+
+36 Vn1  _4M/4 5M Z     T L M J 4T
+36 Vn2   3Z/4  L O*3/2
+36 Va    3R/4  J O*3/2
+36 Vc    2B/4  L O*3/2
+
+37 Vn1  4L*1 5L
+37 Vn2  4M*1  B*7/8 F/8
+37 Vc   4J*1  M*7/8 J/8
+
+38 Vn1  5P          6P_
+38 Vn2  4P/2 5P      M*7/8  J/8
+38 Va   5R*1         J*7/8 4T/8
+38 Vc   4R/2  O*3/2
+
+39 Vn1  _6P/2 B          L*3/4   5L/4
+39 Vn2   5K/2 M*3/8 R/8  J/2   K
+39 Va    4Z*1            L*3/4    Z/4
+39 Vc     O*1           4P
+
+40 Vn1  5L   B    K    M   M*3/8   P/8  P*3/8      B/8
+40 Vn2  5K/4 M   4L    B   B*3/4              5M/4
+40 Va   4Z/2      P/4 3Z   Z/2         4M/4    R
+40 Vc   4P/4 M/2       M/4 M     R      R     3Z
+
+41 Vn1   5L*1         B/2_ B*3/8  L/8
+41 Vn2   5M*2
+41 Vn2b  5J*1         R/2_ R*3/8  J/8
+41 Va    4J/2  L      Z_   Z*3/8  L/8
+41 Vc    3L/2 4M*3/2_
+
+42 Vn1   5Z/2    O*3/2
+42 Vn2   4ZM/2   O*3/2
+42 Va    4B/2    O*3/2
+42 Vc   _4M/4  P M     K R 3Z B F
+
+43 Vn1  5Z*1      6J*7/8       5Z/8
+43 Vn2  5RM*2
+43 Va   4B*1       P*7/8        B/8
+43 Vc   3M/2  O*1        4M/2_
+
+44 Vn1   5L/2      O*3/2
+44 Vn2   5JM/2     O*3/2
+44 Va    4L/2      O*3/2
+44 Vc   _4M/4  L/2       B/4 S M J 3T
+
+45 Vn1  5M/2   S_   S*3/4     P/8 F
+45 Vc   3L   S M  R J     L M J
+
+46 Vn1  5F/4  P  O*3/2
+46 Vn2  4P/2    5M_       M*3/4       K/8 J
+46 Va    O/4 4R  J     3Z T     4P J 3T
+46 Vc   3R/2     O*3/2
+
+47 Vn2  5J/4  K  J    R 4Z   5J  J   4Z/8 L
+47 Va   3Z   4P  O/2    3B/4  L  L   4P
+47 Vc    O/2    2B/4 3M  O/2    2P/4 3K
+
+48 Vn1  5B/4  L  L    B/8 P  P/4  M/8 K  K/4  P/8 M
+48 Vn2  4Z/4 5J  J   4Z/8 L  L/4  B/8 P  P/4  K/8 M
+48 Va   3M   4M  O/2        3M/4 4M     3L    P/8 B
+48 Vc    O/2    2M/4 3M      O/2        2M/4 3M
+
+49 Vn1  6M*2_
+49 Vn2  3Z*3/8 T/8 T*3/8 Z/8  Z*3/8 4J/8 J*3/8  R/8
+49 Va   3R*3/8 J/8 J*3/8 R/8  R*3/8  T/8 T*3/8  Z/8
+49 Vc    O*1                 4M/2        M*3/8 3B/8
+
+50 Vn1  _6M/2       5Z*3/8  L/8 L/4   B/8 P   P/4   K/8 M
+50 Vn2   4R/2        O*1                      L*3/8     Z/8
+50 Va    3Z/2        B*3/8  L/8 Z/2           Z
+50 Vc    3B*3/8 L/8  Z*3/8 4J/8 R*3/8     M/8 P*3/8     B/8
+
+51 Vn1  5M*3/8 K/8 K*3/8 M/8 M*3/8 P/8 P*3/8 S/8
+51 Vn2  4J*3/8 D/8 D*3/8 J/8 J*3/8 R/8 R*3/8 M/8
+51 Va   3L         L*3/8 S/8 S*3/8 P/8 P*3/8 J/8
+51 Vc   4L*2_
+
+52 Vn1   5S*3/8     L/8 Z*3/8     6J/8 R*3/8      M/8 P*3/8         S/8
+52 Vn2   4M/2           S/4   P/8  M   M/4    R/8 J   J     5J  R   M
+52 Va    3J/2           O*1                           M/4       R/8 J
+52 Vc   _4L/4   S/8 P   M/4   R/8  J   J/4   3Z/8 L   JL/4     2Z/8 L
+
+53 Vn1  6P*3/2                              P/4  M/8 R
+53 Vn2  5P/2           P/4  M/8 R R*1_
+53 Va   3J     4J R  M P/2_       P*3/8 B/8 B/2_
+53 Vc   2L     3L Z 4J R/2_       R*3/8 M/8 M/2_
+
+54 Vn1   6R*3/2                          P/4 M/8  R
+54 Vn2  _5R/2       P/4 M/8 R  R/2       R/4 J/8 4Z
+54 Va   _4B*3/8 L/8 L/2       3L*3/8 Z/8 Z/2
+54 Vc   _4M*3/8 P/8 P/2       2P*3/8 B/8 B/2
+
+55 Vn1  6R/4  J/8 M M/4 5P/8 6R  R/4 5M/8 6J J/4 5M/8 6M
+55 Vn2  4Z/4 5J     J   4P       Z    M      L    B
+55 Va   3Z/4  M     P   4R      3M   4J      J   3Z
+55 Vc   2B/4  L     T    Z       B    L      M   3M
+
+56 Vn1  6M/4  R/8 J  J/4   5Z/8 L  L/16 Z L/8  B   L Z/2_
+56 Vn2  4B    L     5M      R/8 J  J/4        4Z/8 L B/2
+56 Va   3Z   4J      O/2          5M/4         R/8 J R/4  J/8 R
+56 Vc   2M    L      O*3/2
+
+57 Vn1  _5Z*3/8 T/8 T*3/8 Z/8 Z*3/8 6J/8 J*3/8  R/8
+57 Vn2   5R*3/8 J/8 J*3/8 R/8 R*1_
+57 Va    4B*1_                B*3/8  T/8 T*3/8  Z/8
+57 Vc    4M*1_                M*7/8            3J/8
+
+58 Vn1   6R/2             O*1                           K*3/8     M/8
+58 Vn2  _5R/4   6R/8  J   J/4   5Z/8  L   L/4   B/8 P   P/4   M/8 R
+58 Va    3Z*3/8      4J/8 R*3/8       M/8 P*3/8     B/8 L*3/8     Z/8
+58 Vc    3B*3/8       L/8 Z*3/8      4J/8 R*3/8     M/8 P*3/8     B/8
+
+59 Vn1  6M*3/8    K/8 K*3/8   M/8 M*3/8 P/8 P*3/8 S/8
+59 Vn2  5J*3/8    D/8 D*3/8   J/8 J*3/8 R/8 R*3/8 M/8
+59 Va    O/4   3L     LL*3/2_
+59 Vc   4L/2          S_          S*3/8 P/8 P*3/8 J/8
+
+60 Vn1   6S    4L 5L   Z 6J/4 R/8  M  M/4 P/8  S S/4 B/8 L
+60 Vn2   5M/4      J/8 R  M/4 P/8  S  S/4 P/8  M M/4 R/8 J
+60 Va   _3LL/4     S/8 P  P/4 M/8  R 4R/4 J/8 3Z Z/4 L/8 S
+60 Vc    4J/4     3M/8 R  R/4 J/8 2Z  Z/4 L/8  S S/4 P/8 M
+
+61 Vn1  6L*3/8     5L/8  L*3/8     Z/8  Z*1_
+61 Vn2  5P/4   M/8  R    R/4   M/8 R    R/2        O
+61 Va   3P*3/8      L/8 4R/2_           R/4  M/8 R P/4 M/8 R
+61 Vc   2R*3/8     3P/8  P*3/8     B/8 2B*1
+
+62 Vn1  _5Z*3/8      6J/8  J/2_         J*3/8     R/8  R/2_
+62 Vn2    O/4   5R/8  J    M/4   R/8 J  R/2            O
+62 Va    4J/2              O*3/4              L/8 B    Z/4  L/8 B
+62 Vc    3B*3/8       L/8 2L/2         3L*3/8     Z/8 2Z/2
+
+63 Vn1  _6R/8  K  K    M M   5P 6J    R  R   5M Z   6J  J 5M 6K M
+63 Vn2    O/4    4L/8 5M M    J  J   4Z 5R   4Z Z    L  L  Z  L Z
+63 Va    4L/4     P/8  M T/4     T/8  P  B/4    B/8  M  M 3Z  Z B
+63 Vc    3Z/8 4D  D    J J    P  M    R 3Z   4M R    J 3M  B  P M
+
+64 Vn1  6M/4     R/8  J J/4   5Z/8 L L/4 P/8 K R/4 4Z/8 5M
+64 Vn2  5J   4L  B    L O*3/2
+64 Va   4M    J  R   3L O*3/2
+64 Vc   2L   3J 2Z    L O*3/2
+
+section_title  IV. Più mosso (Variation II)
+bpm            88
+bpb            4
+
+ 1 Vn1  4L*1    O*3
+ 1 Vn2  4JM/2 O JM  O JM O JM O
+ 1 Va   3L/2  O L   O L  O L  O
+
+ 2 Vn1   O/2 5M L  B L  M 6J  5L
+ 2 Vn2  4JM   O JM O JM O  JM  O
+ 2 Va   3L    O L  O L  O  L   O
+
+ 3 Vn1  6R*1   O*3
+ 3 Vn2  3ZM  O ZM  O ZM O ZM O
+ 3 Va   3B   O B   O B  O B  O
+
+ 4 Vn2  3ZM   O ZM O ZM O  ZM  O
+ 4 Va   3B    O B  O B  O  B   O
+ 4 Vc    O/2 2M Z  T Z  M 3R  2Z
+
+ 5 Vn2  3LM  O LM  O LM O LM O
+ 5 Va   3J   O J   O J  O J  O
+ 5 Vc   3M*1   O*3
+
+ 6 Vn1   O/2 5L 6L   B L  S  M  F
+ 6 Vn2  3LM   O  LM  O LM O  LL O
+ 6 Va   3J    O  J   O J  O  J  O
+ 6 Vc    O*1    4L/2 O L  O 2J  O
+
+ 7 Vn1  6P   5P 6P   F P M  J M
+ 7 Vn2  4RP   O  J   O J O  J O
+ 7 Va   3R    O  T   O T O  T O
+ 7 Vc    O*1    4P/2 O P O 2P O
+
+ 8 Vn1  6K 5Z 6M  R J  5Z 6J  5L
+ 8 Vn2  3Z  O 4MZ O MJ  O 5K   O
+ 8 Va   3L  O  B  O L   O  PL  O
+ 8 Vc   2P  O  M  O L   O  P   O
+
+ 9 Vn1  5L  B  L  P P  M  P  B
+ 9 Vn2  5M  O 4L  O Z  O 5R  O
+ 9 Va   3MZ O  PZ O BZ O  MZ O
+ 9 Vc   2M  O 4M  O M  O  M  O
+
+10 Vn1  5L   O      JM    O JM  O   JM O
+10 Vn2  5J*1        O*3/2      4M/2 L  B
+10 Va   3L   O     4JM    O JM  O   JM O
+10 Vc   4M   O*7/2
+
+11 Vn1  5JM   O JM  O JM  O  JM  O
+11 Vn2  4L*1    O*3
+11 Va   4JM   O JM  O JM 3L 4M   J
+11 Vc    O/2 2M L   B L   M 3J  2L
+
+12 Vn1  4BM    O 5RM  O RM  O    RM O
+12 Vn2   O*5/2             4M/2  Z  T
+12 Va   3MZ    O 4BZ  O BZ  O   3B  O
+12 Vc   3R*1      O*3
+
+13 Vn1  5RM   O RM O RM O 4BM  O
+13 Vn2  4Z    O MR O MR O  M   O
+13 Va   3B    O B  O B  M  Z   B
+13 Vc    O/2 2M Z  T Z  M 3R  2Z
+
+14 Vn1  4LM O 6J O J  O  J  O
+14 Vn2  4M  O 5M O M 4L 5J 4L
+14 Va   4J  O 5J O J  O 4L  O
+14 Vc   3M  L 4L B L  S  M  F
+
+15 Vn1  6R  O 5T O   T O   T O
+15 Vn2  5R  O  J O   J O   J O
+15 Va   4L  O  T O*1   P/2 T P
+15 Vc   4P 3P 4P F   P M   J M
+
+16 Vn1  5Z  O  Z O 6J  O  J  O
+16 Vn2  4Z  B  Z B 5M  R  M  J
+16 Va   4P  O  B O  L  O  L  O
+16 Vc   4K 3Z 4M R  J 3Z 4J 3L
+
+17 Vn1  6J  O  M  O M  O  M   O
+17 Vn2  5J 4Z 5J 4L L  B  Z  5M
+17 Va   4L  O  L  O MZ O 3BM  O
+17 Vc   3L  B  L  P P  M 2Z   B
+
+18 Vn1  6M  O M  O   M   O M  O
+18 Vn2  5B  Z B  M_  M  4Z B  M
+18 Va   3BZ O BZ O   BZ  O BZ O
+18 Vc   2P  M B  Z  3R   M B  Z
+
+19 Vn1  6M  4M  B     Z    5M   B  Z     6M_
+19 Vn2  3Z   B 4J/3 R   3Z  O*1   5J/3 R     4Z
+19 Va   3BM  O  M     O     BZ  O  BZ     O
+19 Vc   4J   R 3Z     B     M   R 2Z      B
+
+20 Vn1  _6M    S M  J 5L   S M  J
+20 Vn2   5M/2 4M S  L 5J   M S  L
+20 Va    3JL   O JL O  JL  O JL O
+20 Vc    2S    J M  S  L  3J M  S
+
+21 Vn1  4S  5J  M     S   6J   M  S     S
+21 Vn2  6J   M 4P/3 S   M  O*1   5P/3 S   M
+21 Va   3ML  O  SL    O    ML  O  ML    O
+21 Vc   3L   S  M     J   2L   S  M     J
+
+22 Vn1  6P   4L 5R J R P B M
+22 Vn2  5P/2 3L 4R J R P B M
+22 Va   3RR   L 4R J R P B M
+22 Vc   2R    L 3R J R P B M
+
+23 Vn1  5L T Z B 6D J R 5Z
+23 Vn2  4L T Z B 5D J R 4Z
+23 Va   3L T Z B 4D J R 3Z
+23 Vc   2L T Z B 3D J R 2Z
+
+24 Vn1  6K M P R J 5Z 6M 5M
+24 Vn2  5K M P R J 4Z 5M 4M
+24 Va   4K M P R J 3Z 4M 3M
+24 Vc   3K M P R J 2Z 3M 2M
+
+25 Vn1  5L 4L      O*3
+25 Vn2  4L  O     5M   4M  O*2
+25 Va   3L  O*3/2         4M/2 3M  O*1
+25 Vc   2L  O*5/2                 3M/2 2M
+
+26 Vn1   O/2 6R 5Z     B     M   R 4Z     B
+26 Vn2  3B/2  O 4MZ    O     BZ  O  M     O
+26 Va    O      4J/3 R   3Z  O*1   4J/3 R   3Z
+26 Vc   2P    M  B     Z    3R   M  B     Z
+
+27 Vn1  4P    M  B     Z    5M   B  Z     6M_
+27 Vn2   O*1    5J/3 R   4Z  O*1   5J/3 R     4Z
+27 Va   3MZ/2 O 4M     O    3BZ  O  MZ     O
+27 Vc   4J    R 3Z     B     M   R 2Z      B
+
+28 Vn1  _6M    S M     J   5L    S M     J
+28 Vn2   4LM/2 O SL    O    ML   O SL    O
+28 Va    3MJ*1   P/3 S   M  O*1    P/3 S   M
+28 Vc    2S    J M     S    L   3J M     S
+
+29 Vn1  4S    5J  M     S   6J   M  S     S
+29 Vn2  4SL    O 5P/3 S   M  O*1    P/3 S   M
+29 Va   4JM/2  O 3LM    O   4JM  O 3LM    O
+29 Vc   3L     S  M     J   2L   S  M     J
+
+30 Vn1  6P    4L 5R J R P B M
+30 Vn2  4LP/2 3L 4R J R P B M
+30 Va   3RR    L 4R J R P B M
+30 Vc   2R     L 3R J R P B M
+
+31 Vn1  5L T Z B 6D J R 5Z
+31 Vn2  4L T Z B 5D J R 4Z
+31 Va   3L T Z B 4D J R 3Z
+31 Vc   2L T Z B 3D J R 2Z
+
+32 Vn1  6K M P R J 5Z 6M 5M
+32 Vn2  5K M P R J 4Z 5M 4M
+32 Va   4K M P R J 3Z 4M 3M
+32 Vc   3K M P R J 2Z 3M 2M
+
+33 Vn1  5L 4L      O*3
+33 Vn2  4L  O     5M   4M  O*2
+33 Va   3L  O*3/2         4J/2 3J  O*1
+33 Vc   2L  O*5/2                 3L/2 2L
+
+section_title  IV. Andante moderato e lusinghiero (Variation III)
+bpm            80
+bpb            4
+
+ 1 Vc   O*1 3L*3/4 Z/4 4J*3/4 3Z/4 L*1
+
+ 2 Va   O*1 3Z*3/4 4J/4 R*3/4 J/4 3Z*1
+ 2 Vc  3B    P*2                   O*1
+
+ 3 Va  3L  B*2                 O*1
+ 3 Vc   O 4R*3/4 M/4 P*3/4 M/4 M*3/4 R/4
+
+ 4 Va   O         4M*3/4 P/4 S*3/4 P/4 P*3/4 M/4
+ 4 Vc  4R*3/4 J/4  O*2                 L*3/4 S/4
+
+ 5 Va  4M*3/4 R/4 O*2                 Z*3/4 L/4
+ 5 Vc  4S*3/4 P/4 M*3/4 L/4 L*3/4 S/4 M*1
+
+ 6 Va  4L*3/4 S/4 P*3/4 Z/4 Z*3/4 T/4  P*1
+ 6 Vc   O*3                           4L*3/4 P/4
+
+ 7 Va   O         4Z*3/4 B/4 P*3/4   M/4 M*3/4    R/4
+ 7 Vc  4M*3/4 K/4  R*1_      R/2   J     J     3Z
+
+ 8 Va  4R/2 J*1   K/2 J/8 K M/4  R/2 3Z 4M
+ 8 Vc  3Z   L   P Z   M         4P*1     B/2
+
+ 9 Vn1   O*1 4L*3/4 Z/4 5J*3/4 4Z/4 L*1
+ 9 Va   4P*4
+ 9 Vc   4L*1  O*3
+
+10 Vn1  4B    P*2                   O*1
+10 Vn2   O*1 4Z*3/4 5J/4 R*3/4 J/4 4Z*1
+10 Vc   4R*4
+
+11 Vn1   O 5R*3/4 M/4 P*3/4 M/4 M*3/4 R/4
+11 Vn2  4L  B*2                 O*1
+11 Va   4M
+
+12 Vn1  5R*3/4 J/4  O*2                 L*3/4 S/4
+12 Vn2   O         5M*3/4 P/4 S*3/4 P/4 P*3/4 M/4
+12 Vc   3L
+
+13 Vn1  5S*3/4 P/4 M*3/4 L/4 L*3/4 S/4 M*1
+13 Vn2  5M*3/4 R/4 O*2                 Z*3/4 L/4
+13 Va   4L*2                 J
+
+14 Vn1   O*3                            5L*3/4 P/4
+14 Vn2  5L*3/4 S/4 P*3/4 Z/4  Z*3/4 T/4  P*1
+14 Vc   4R*2                 3P
+
+15 Vn1  5M*3/4 K/4  R*1_       R/2   J     J     4Z_
+15 Vn2   O         5Z*3/4 B/4  P*3/4   M/4 M*3/4     R/4
+15 Va   4Z                     B/2   L     P      B
+15 Vc    O                    4M
+
+16 Vn1  _4Z   L   P Z   M*1              O
+16 Vn2   5R/2 J*1   K/2 J/6 K M*2/3      O*1
+16 Va    3B   L*1   L/2 B            L   P   Z
+16 Vc    3M_            M/2         2J*1     K/2
+
+17 Va  3M*1         O*3
+17 Vc  2J/6 K M*2/3 P*1 M/6 P B*2/3 L*1_
+
+18 Va   3P*1   B   P/6 B L*2/3   Z*1_
+18 Vc  _2L/2 B P M K           R O*1
+
+19 Va  _3Z/2 L B P F            M O*1
+19 Vc   2L     Z   L/6 Z 3J*2/3   R*1_
+
+20 Va   3Z     4J   3Z/6 4J R*2/3   M*1_
+20 Vc  _3R/2 J 2Z L  B            S O*1
+
+21 Va  _4M/2 R J 3Z T           L  O*1
+21 Vc   2P     B    P/6 B L*2/3   4R*1_
+
+22 Va   3B      L   B/6 L Z*2/3    5M*1_
+22 Vc  _4R/2 J 3Z L B           4R  J    3Z
+
+23 Va  _5M/2 R J 4Z L           5M R   J
+23 Vc   4J*1   R    J/6 R M*2/3    F*1
+
+24 Va  5R*1           M     R/6 M P*2/3    4B*1
+24 Vc  4M/8 F P/4 L*1   B/2 L           3R  M   M
+
+25 Vn1  4M             P       M/6 P B*2/3    L*1_
+25 Va   4P/8 B B/4 Z*1     L/2 Z           3M P*1
+25 Vc   3M*1           O*3
+
+26 Vn1  _4L/2        B   P M  K            R   O*1
+26 Vn2   5L              Z    L/6 Z 6J*2/3     R*1_
+26 Va    3M/8 P 4P/4 M/2 K J 3P            P*1      Z/2
+26 Vc    2P*1            B    P/6 B  L*2/3     Z*1_
+
+27 Vn1   4L      Z   B/6   Z      5J*2/3      R*1_
+27 Vn2  _6R/2 J 5Z L B                    S   O*1
+27 Va    4J*1    R   J/8 R   3B/4        4M*1      R/2
+27 Vc   _2Z/2 L  B P F                    M   O*1
+
+28 Vn1  _5R/2 J 4Z L  B             S    O*1
+28 Vn2   4R      M    R/6  M 3Z*2/3     4S*1_
+28 Va    3Z   L  B P  F             M*1       M/2
+28 Vc    2Z     3J   2Z/6 3J  R*2/3      M*1_
+
+29 Vn1   4P     B    P/6 B  L*2/3   6R*1_
+29 Vn2  _4S/2 P M  R R            J  O*1
+29 Va    3R*1   M    R/6 M 4J*2/3    P*1_
+29 Vc   _3M/2 R J 2Z Z            L  O*1
+
+30 Vn1  _6R/2 J 5Z L  B            6R  J    5Z
+30 Vn2   4Z     5J   4Z/6 5J R*2/3     S*1_
+30 Va   _4P/2 M  R J 3Z            4P  M     R
+30 Vc    2B      L    B/6  L Z*2/3    4M*1_
+
+31 Vn1   6J*1   R    J/6 R  M*2/3    P*1
+31 Vn2  _5S/2 P M  R J             S P   M
+31 Va    4L*1   Z    L/6 Z 5J*2/3    R*1
+31 Vc   _4M/2 R J 3Z L            4M R   J
+
+32 Vn1  6M/8 P  P/4  L*1    B/2 L                  P   M   M
+32 Vn2  5P*1             B      P/8 B   R/4        L/2 Z*1
+32 Va   5J/8 R 4L/4 5J*1   4Z/2 L                 5R*1     R/2
+32 Vc   4R*1             M      R/6   M     P*2/3      B*1
+
+section_title  IV. Adagio (Variation IV)
+bpm            40
+bpb            3
+
+ 1 Vn1  6M/2              5L/4  M   J    R M    P  B   L Z  6J
+ 1 Vn2  5L/16 Z  Z/8 6R/2       J/4 J/2_   J/4 5J 4Z/2   L
+ 1 Va   5R/2               M*1_            M/4  M  R/2   J
+ 1 Vc   3P/16 B 4B/8  Z/2       L/4 L/2    L       O     L_
+
+ 2 Vn1   6R/2 O R R O*1
+ 2 Vn2   4M   O Z Z MRZ  O
+ 2 Va    4Z   O M M O*1
+ 2 Vc   _4L   B P B O   2M
+
+ 3 Vn1  5Z*3/4      B/4  M P  B L Z 6J R  M
+ 3 Vn2   O     4M/4 B    Z L  B P M  R J 3Z
+ 3 Va   4B*3/4      Z/4 5R J 4Z L B  P M  M
+
+ 4 Vn1  6J/2     O   J    J    O*1
+ 4 Vn2  3L/2     O   LM   LM  4MJL  O
+ 4 Va   4M     J R M P  B L/2  O*1
+ 4 Vc    O*5/2                     2L/2
+
+ 5 Vn1  6M*3/4       J/4 5L  Z 6J  R M P B L
+ 5 Vn2   O     4L/4 5J    M  R  J 4Z L B P M
+ 5 Va    O/2   4J/4  L   5J 4Z  L  B P M R J
+ 5 Vc    O     4L/4  M    J  R  M  P B L L L
+
+ 6 Vn1  6L*1    O/2 5L  O   T
+ 6 Vn2  4M/2 O 5M    M 4JM 5M
+ 6 Va   5J/2 O  J    J  O   J
+ 6 Vc   4S/2 O  S    S  O   P
+
+ 7 Vn1  5T  O  Z B  O  L
+ 7 Vn2  5M  O  K R  O  J
+ 7 Va   5J  O 4P Z  O  JM
+ 7 Vc   4P 3P  Z M 4M 3L
+
+ 8 Vn1  5L  O  D 4Z  O 5M
+ 8 Vn2  5D  O 4L  B 3L  Z
+ 8 Va   4P  O 3P  B  M  M
+ 8 Vc   4K 3K 2K  M  P  B
+
+ 9 Vn1   O     5J/4 M   L B P M R J 4Z  L
+ 9 Vn2  4J*3/4      M/4 L B P M R J 3Z  L
+ 9 Va   3M      L/4 M   J R M P B L  Z 4J
+ 9 Vc   2L*3/4      M/4 J R M P B L  Z 3J
+
+10 Vn1  4B/2 O B  B  O   BMZ
+10 Vn2  3B/2 O ZM ZM O*1
+10 Va   4R/2 O R  R  MZ  O
+10 Vc   3R/2 O R  R  O*1
+
+11 Vn1  5Z*3/4        B/4  M   P  B L Z 6J R  M
+11 Vn2  4M/4   B  Z/2     5R/4 J 4Z L B  P M  R
+11 Va    O       4M/4 B    Z   L  B P M  R J 3Z
+11 Vc    O/2     3M/4 B    Z   L  B P M  R J 2Z
+
+12 Vn1  6J/2    O   J    J   O     4LMM
+12 Vn2  4M/2    O   M    M   O     5JL
+12 Va   3L/2    O   L    L   LMJ    O
+12 Vc   2L   3J M R J 2Z L B L   P  M   R
+
+13 Vn1   O*3/2                5L*3/4        S/4 M   F
+13 Vn2  5M*3/4     J/4 4B   L  O*3/2
+13 Va    O*7/4                       3J/4 M L   O/2
+13 Vc   2R     J M L    O*2
+
+14 Vn1  5P/2      O*1            P*3/4         M/4 J   M
+14 Vn2  5J*3/4        4T/4 F   P O*3/2
+14 Va    O*7/4                         3T/4 4J P   O/2
+14 Vc   2Z/4   T 3J    P   O*2
+
+15 Vn1  5K      O*1            4Z/4 B      Z  L  O*3/4
+15 Vn2  4P/4   5R   4Z 5R  J/2      O*3/2
+15 Va    O*5/4                 3F/4 B     4J 3P  O*3/4
+15 Vc   2L/4    B    Z 3M 2L    O*1             3P/4   J K
+
+16 Vn1   O*9/4                         5M/4   4Z 5J
+16 Vn2   O*9/4                         4J/4   3B  T
+16 Va    O         4J/4   3B L 4R 3Z B  O*3/4
+16 Vc   3Z     B M  O*9/4
+
+17 Vn1  5P*3/2_            P/2   M    R
+17 Vn2  4R*3/2_            R/2   J   3Z
+17 Va    O*5/2                       3P/4 B
+17 Vc   2M/4    P B L Z 3J R   M P B  L   Z
+
+18 Vn1  5R*3/2_            R/2    J    4Z
+18 Vn2  3Z*3/2_            Z/2    L     B/4 S
+18 Va   3L      Z 4J R M P B   L  Z 5J  R   M
+18 Vc   4J      R  M P B L Z/2   3M     O
+
+19 Vn1  5S*3/2_            S/2   P   M
+19 Vn2  4M*3/2_            M/2   R   J
+19 Va   3P      B T Z 4J R M   P B T Z 5J
+19 Vc   2P*3
+
+20 Vn1  5M*3/2_            M/2      R     J
+20 Vn2  4J*3/2_            J/2     3Z     T/4  L
+20 Va   3P*3/2_            P*3/4      S/4 S   4M
+20 Vc   3P/4    B T Z 4J R M     F  P S   S    S
+
+21 Vn1  5J/4    L S O/2     P/4  O      S P  O/2    M/4
+21 Vn2  4L     5J J O/2    4L/4  O     5M R  O/2   4T/4
+21 Va   4M*3/4      J/4 3L 4R    R*3/4      3Z/4 B 4J
+21 Vc   4S*3/4      M/4  J  P   3R*3/4      2Z/4 B 3J
+
+22 Vn1   O     6R J O/2    5Z/4  O     6J 5Z  O/2     L/4
+22 Vn2  5S*3/4      M/4  J  P    P*3/4        R/4 4Z 5M_
+22 Va    O*3/2                  5R*3/4       4Z/4  B 5J
+22 Vc   4M*3/4      J/4 3T 4R    O*3/2
+
+23 Vn1    O 6J D D 5Z Z L L L  L B B
+23 Vn2  _5M  M K R  R R J J D 4Z Z Z
+23 Va    5J 4L P B  Z F P L K  M P M
+
+24 Vn1  5L/2     O*1            R/4   4Z B  O*3/4
+24 Vn2  5J/2     O/4 4Z     P B O*3/2
+24 Va   4L     P K    O*3/4     R/4   3Z B 4R     3T Z
+24 Vc    O*9/4                             4P/4    J R
+
+25 Vn1  3B/4    L Z 4J R M P    B   L Z 5J R
+25 Vn2   O*7/4                 3B/4 L Z 4J R
+25 Va   4R*3/2_            R/2      J   3Z
+25 Vc   4P*3/2_            P/2      M    R
+
+26 Vn1  5M      P B L Z 6J R   K K M  M   M
+26 Vn2  4M      P B L Z 5J R   K K M  M   M
+26 Va   3Z*3/2_            Z/2   L    B/4 S
+26 Vc   4R*3/2_            R/2   J   3Z
+
+27 Vn1  6M*3/2_            M/2   R   J
+27 Vn2  5S*3/2_            S/2   P   M
+27 Va   3P      B T Z 4J R M   P B T Z 5J
+27 Vc   2P*3
+
+28 Vn1  6J*3/2_            J/2     5Z     T/4  L
+28 Vn2  5M*3/2_            M/2      R     J
+28 Va   3P*3/2_            P*3/4      S/4 S   4M
+28 Vc   3P/4    B T Z 4J R M     P  P S   S    S
+
+29 Vn1  5S*3/4      M/4  J  P    O      S P  O/2     M/4
+29 Vn2  4S/4   5R J O/2    4P/4  O     5M R  O/2    4T/4
+29 Va   4M*3/4      J/4 3L 4R    R*3/4      3Z/4  B 4J
+29 Vc   3M*3/4      J/4 2L 3R   4P*3/4       R/4 3Z 4M
+
+30 Vn1  5M*3/4      J/4 4T  Z   6R*3/4     5Z/4 B 6J
+30 Vn2  4M*3/4      J/4 3T 4R   5R*3/4     4Z/4 B 5J
+30 Va    O     3Z T O/2     P/4  O     L B  O/2    M/4
+30 Vc    O     2S P O/2     P/4  O     F M  O/2    M/4
+
+31 Vn1  6J 5L P  B Z F P L  K M P M
+31 Vn2  5J 4L P  B Z F P L  K M P M
+31 Va    O 4J D 3Z Z Z L L  L B B B
+31 Vc    O 3M K  R R J J D 2Z Z Z Z
+
+32 Vn1  6M*3/4      J/4 5L    Z 6J  R  M   P  B L
+32 Vn2  5M*3/4      J/4 4L    Z 5J  R  M   P  B L
+32 Va    O     3R J O   4JM/2    JM   3LMJ    J
+32 Vc    O     2Z L O   3L/2     L     O     2L
+
+section_title  IV. Allegretto (Variation V)
+bpm            112
+bpb            2
+
+ 1 Vn1   6L/2   5M*3/2
+ 1 Vn1b   O*3/2        4L/2
+ 1 Vn2   5L/2    O*3/2
+
+ 2 Vn1   5M*2
+ 2 Vn1b  4L      L*3/2
+ 2 Vn2    O/2   4M*3/2
+ 2 Vn2b   O*3/2        3Z/2
+
+ 3 Vn1   5M
+ 3 Vn1b  4B*2
+ 3 Vn2   4M*2
+ 3 Vn2b  3Z*2
+ 3 Vc     O/2   3M*3/2
+ 3 Vcb    O*3/2        2Z/2
+
+ 4 Vn1   5M/2    M*3/2
+ 4 Vn1b  4B/2    O*1    L/2
+ 4 Vn2   4M
+ 4 Vn2b  3Z/2    L*3/2
+ 4 Va     O/2   4J*3/2
+ 4 Vab    O*3/2        3M/2
+ 4 Vc    3M*2
+ 4 Vcb   2Z     3J*3/2
+
+ 5 Vn1   4LM/2 5L*1      P/2_
+ 5 Vn2   4M/2   O*1     5J/2
+ 5 Vn2b  3L/2   O*3/2
+ 5 Va    3MJ/2 4M     P  T
+ 5 Vc    3JM/2 4J     R  O
+
+ 6 Vn1  _5P  R*1   4Z/2_
+ 6 Vn2   5R  O*1   4M/2_
+ 6 Va    4Z 3L   Z  B
+ 6 Vc     O 3P   B  O
+
+ 7 Vn1  _4Z 5J*1   4L/2_
+ 7 Vn2  _4M  M   K  K
+ 7 Va    3L  L   L  P
+ 7 Vc     O 2L   P  Z
+
+ 8 Vn1  _4L    B*1        Z/2
+ 8 Vn2   4M*1        O/2  M_
+ 8 Va    3M    Z*1       4R/2
+ 8 Vab    O   3M*3/2
+ 8 Vc    2M*1        O
+
+ 9 Vn1   4L      O*3/2
+ 9 Vn2  _4M*2_
+ 9 Vn2b  3L*2
+ 9 Va    4J*2
+ 9 Vab   3M*2
+ 9 Vc     O/2   3M*3/2
+ 9 Vcb    O            2L/2
+
+10 Vn2   _4M/2 M*3/2
+10 Vn2b   3Z/2 O*1   Z/2
+10 Va     3Z_
+10 Vab    3M
+10 Vc     3M*2
+10 Vcb    2L   B*3/2
+
+11 Vn2   3ZM          B/2_
+11 Va   _3Z/2 4Z*3/2
+11 Vab   3M/2  O*1   4M/2
+11 Vc    3M
+11 Vcb   2B           Z/2
+
+12 Vn1    O/2 5M*3/2
+12 Vn2  _3B    LM*3/2_
+12 Va     O/2 4J*3/2
+12 Vab   4M    O*1     3M/2
+12 Vc    3M
+12 Vcb   2Z   3J*3/2
+
+13 Vn1   4LM/2  J     R  O
+13 Vn2  _3LM/2  O*1     5J/2
+13 Va    4J/2   O*1      T/2
+13 Vab   3M     O*3/2
+13 Vc    3JM/2 4L*1      P/2_
+
+14 Vn1    O 6J   R  O
+14 Vn2   5R  P*1    R/2_
+14 Va    4Z  P*1    B/2
+14 Vc   _4P  R*1   3Z/2_
+
+15 Vn1    O 6J*1     K/2
+15 Vn2  _5R  J   4L  L_
+15 Va    4M 3L    P  P_
+15 Vc   _3Z 4J*1    3Z/2_
+
+16 Vn1   6K  M*1   O/2
+16 Vn2  _4L  B*1   O/2
+16 Va   _3P  M*1   Z/2
+16 Vc   _3Z 2Z*3/2
+
+17 Vn1    O*3/2        5Z/2_
+17 Vn2    O     4R*3/2
+17 Vn2b   O*3/2        3B/2
+17 Va    3Z*2
+17 Vab    O            3M/2
+17 Vc    2MZ*2
+
+18 Vn1   _5Z   6J R M
+18 Vn2    4R*2
+18 Vn2b   3B*2
+18 Va     3Z
+18 Vab    3M*2
+18 Vc     2MZ
+
+19 Vn1   6J     5M*3/2
+19 Vn1b   O*3/2            4L/2
+19 Vn2   4J*1          O/2  M
+19 Va    3L/2    O*3/2
+19 Vab   3M/2    O*3/2
+19 Vc    2ML/2   O*3/2
+
+20 Vn1   5M*2
+20 Vn1b  4L*2
+20 Vn2   4M*2
+20 Vn2b  4M/2 3L*3/2
+20 Va     O/2 3S*3/2
+20 Vab    O          3J/2
+20 Vc     O          3M/2_
+
+21 Vn1    5M
+21 Vn1b   4L
+21 Vn2    4M
+21 Vn2b   3L*2
+21 Va     3S*2
+21 Vab    3J*2
+21 Vc    _3M   P S L
+
+22 Vn1  4L*1       O/2 5Z
+22 Vn2  3LP/2  4P 5R   4Z
+22 Va   3R/2   4R 3Z*1
+22 Vc   4P*3/2          B/2
+
+23 Vn1  5M      O*1    6M/2_
+23 Vn2  5J      L    R  M
+23 Va    O/2   3P   4P  B
+23 Vc   4L*3/2          Z/2
+
+24 Vn1  _6M P   M 5Z
+24 Vn2   4L L*1    B/2
+24 Va    4L R   M  M
+24 Vc    5J R   J  M
+
+25 Vn1  6J 5R     J M
+25 Vn2  4L  B     L Z
+25 Va   3L  Z     L MZ
+25 Vc   5J 3M*3/2
+
+section_title  IV. Adagio ma non troppo e semplice (Variation VI)
+bpm            120
+bpb            9
+
+ 1 Vn1   O*1 4L L L Z L L Z L
+ 1 Vn2   O*1 4J J J R J J R J
+ 1 Va    O*1 3M M M M M M M M
+ 1 Vc    O*1 2L L L B L L B L
+
+ 2 Vn1   O 5R R R M R R M R
+ 2 Vn2   O 3Z Z Z T Z Z T Z
+ 2 Va    O 3M M M M M M M M
+ 2 Vc    O 2B B B S B B S B
+
+ 3 Vn1   O 4Z  Z  Z  5J  4Z  Z  5J  4Z
+ 3 Vn2   O 3BB BB BB  SS  BB BB  SS  BB
+ 3 Va    O 3M  M  M   MT  M  M   MT  M
+ 3 Vc    O 3R  R  R   J   R  R   J   R
+
+ 4 Vn1   O 5M  M  M  P  M  M  P  M
+ 4 Vn2   O 3LL LL LL LL LL LL LL LL
+ 4 Va    O 3M  M  M  K  M  M  K  M
+ 4 Vc    O 3J  J  J  D  J  J  D  J
+
+ 5 Vn1   O 5M  M  M  L  L  L  L  L
+ 5 Vn2   O 4SL SL SL SL SL SL SL SL
+ 5 Va    O 3SL SL SL SL SL SL SL SL
+ 5 Vc    O 2SL SL SL SL SL SL SL SL
+
+ 6 Vn1  5L*3_        L        L*1 B  P
+ 6 Vn2  4L    5K  K  K  K  K  K   K  K
+ 6 Va    O    3PL PL PL PL PL PL  PL PL
+ 6 Vc   2PL    PL PL PL PL PL PL  PL PL
+
+ 7 Vn1  5P  M   R  R/6 J*5/6 4Z*1 5J   M   R J
+ 7 Vn2  5R  J  4Z  M          B    L  5J  4Z L
+ 7 Va   3MZ MZ  MZ MJ         MJ   MJ  MJ  P P
+ 7 Vc   2B  B   B  L          L    L   L  3R K
+
+ 8 Vn1  5J 4Z  L  B  L  P M P  B
+ 8 Vn2  4L  B  P 3Z  Z 4K R R  RM
+ 8 Va   3P  B 4K  M 3P  L B L  MZ
+ 8 Vc   3M  M  M  M  M  M M R 2Z
+
+ 9 Vn1  4L  5L  L         L   Z   L  L  Z  L
+ 9 Vn2  4JM  MM MM        MM  MM  MM MM MM MM
+ 9 Va   3M  5J  J         J   R   J  J  R  J
+ 9 Vc   2L   O  P/4 M P M L*1 O*5
+
+10 Vn1  5L   6R   R         R   M   R  R  M  R
+10 Vn2  4MM   MM  MM        MM  MM  MM MM MM MM
+10 Va   5J   4B   B         B   S   B  B  S  B
+10 Vc    O*2     2P/4 M P M Z*1 O*5
+
+11 Vn1  6J   5Z   Z          Z   6J   5Z  Z  6J  5Z
+11 Vn2  4MM   MM  MM         MM   MM   MM MM  MM  MM
+11 Va   4BZ   BZ  BZ         BZ   BZ   BZ BZ  BZ  BZ
+11 Vc    O*2     2P/4 M P M 3R*1  O*5
+
+12 Vn1  5Z   6M   M          M    P   M  M  P  M
+12 Vn2  4MM   MM  MM         MM   LL  LL LL LL LL
+12 Va   4BZ   LJ  LJ         LJ  5D   J  J  D  J
+12 Vc    O*2     2P/4 M P M 3J*1  O*5
+
+13 Vn1  6M    L  L  L  L  L  L  L  L
+13 Vn2  4SL   SL SL SL SL SL SL SL SL
+13 Va   5J    J  J  J  J  J  J  J  J
+13 Vc   2SL*1 SL SL SL SL SL SL SL SL
+
+14 Vn1  6L*3_       L        L*1 B  P
+14 Vn2  4PL   PL PL PL PL PL PL  PL PL
+14 Va   5K    K  K  K  K  K  K   M  K
+14 Vc   2PL   PL PL PL PL PL PL  PL PL
+
+15 Vn1  6P   M   R  R/6 J*5/6 5Z*1 6J   M   R  J
+15 Vn2  4MZ  MM  MM MM         MM   MM  MM 5R  J
+15 Va   5R   J  4Z  Z/6 L*5/6  B*1  L  5J  4PZ L
+15 Vc   2B  3B   B  L          L    L   L  4R  K
+
+16 Vn1  6J 5Z L  B  L  P  M K R
+16 Vn2  5J 4Z L  B  M  K 3Z Z Z
+16 Va   4L  B J 3Z 4J 3L  B L M
+16 Vc   4K  M M  M 3M  M  M P B
+
+17 Vn2   O*4                4R*1 R R T T
+17 Va    O*4                3R*1 R R T T
+17 Vc    O*2 2P/4 M P M Z*1  O*5
+
+18 Vn1   O   5T  T         T    Z  Z         Z   L  B
+18 Vn2  4T   5R  R         R   4MZ MZ        MZ  MJ MR
+18 Va   3T   4R  R         R   3B  B         B   L  Z
+18 Vc    O*2    2P/4 M P M O*2     P/4 M P M O*2    P/4 M P M
+
+19 Vn1  5Z   L   S         O*6
+19 Vn2  4MZ  MJ  MM        O   S   S S 5J J
+19 Va   3B   L   ML        O   S   S S 4J J
+19 Vc    O*2    2R/4 J R J S*1 O*5
+
+20 Vn1   O*1 5S   S         S   6J J J R M
+20 Vn2  5J   4JS  JS        JS  5M M M R J
+20 Va   4J   3JS  JS        JS  4T T T Z T
+20 Vc    O*2     2R/4 J R J S*1 4S S S P P
+
+21 Vn1  6M J  R R P  P P F B
+21 Vn2  5J M  R R R 4L L Z Z
+21 Va   4T T  P P P  P P B F
+21 Vc   4P P 3Z Z Z 4J J J J
+
+22 Vn1  6B P L L  L   L  L  P  K
+22 Vn2  4Z L L L  PL  PL PL PL PL
+22 Va   4F P P P 3PL  PL PL PL PL
+22 Vc   4R R R R 3R  2Z  Z  Z  Z
+
+23 Vn1  6P  R  5Z  6R  J M  K  R 5B
+23 Vn2  4PL PL  PL  L 5J D 4D 3Z 4R
+23 Va   3PL PL  PL  L  L L  P  B  Z
+23 Vc   3R  R   R   M  M M  M  M 2P/4 M P M
+
+24 Vn1  5Z   L L  B  L  P M  K  R
+24 Vn2  4R   J J 3Z 4J 3L B 4L  Z
+24 Va   3B   L J  J  J  K M  P  B
+24 Vc   2M*1 L L  L  L  Z Z  Z 3M
+
+25 Vn1   O*5                     5P/4 M P M Z*1 T T
+25 Vn2   O*4                4R*1  R         R   T T
+25 Va    O*4                3R*1  R         R   T T
+25 Vc    O*2 2P/4 M P M Z*1  O*4                  P/4 M P M
+
+26 Vn1  5T   6R  R         R   J J         J   5Z 6M
+26 Vn2  4T   5R  Z         B   L L         J    R 4Z
+26 Va   3T   4R  Z         Z   L L         L    B  B
+26 Vc    O*2    2P/4 M P M O*2   P/4 M P M O*2     P/4 M P M
+
+27 Vn1  6R   J  M         O*2   5R/4 J R J S*1 6J J
+27 Vn2  4Z   L  L         O   S  S         S   5J J
+27 Va   4B   M 3LM        O   S  S         S   4J J
+27 Vc    O*2   2P/4 M P M S*1 S  S         S    S S/4 P S P
+
+28 Vn1  6J    M  M         M   R  R         R    J M
+28 Vn2  5J    J  J         J   R 4Z         Z   5J J
+28 Va   4J   3T  T         T   Z  P         P    T T
+28 Vc    O*2    2S/4 P S P O*2    S/4 P S P O*2    S/4 P S P
+
+29 Vn1  6M   R  P            P   P  P          P   F B
+29 Vn2  5J   R  R            R   R 4L          L   Z Z
+29 Va   3T   Z  Z            Z   Z 4J         3J   B F
+29 Vc    O*2   3J/4 2Z 3J 2Z O*2    R/4 J R J  O*2   R/4 R R R
+
+30 Vn1  6B   P   L         L   L   L            L   P  K
+30 Vn2  4Z   PL  PL        PL  PL  PL           PL  PL PL
+30 Va   3F   PL  PL        PL  PL  PL           PL  PL PL
+30 Vc    O*2    2M/4 R M R O*2    3J/4 2Z 3J 2Z O*2    Z/4 Z Z Z
+
+31 Vn1  6P   R  5Z         6R   J   M         K    R 5B
+31 Vn2  4PL  PL  PL         ML  ML 5J         D   4Z  R
+31 Va   3PL  PL  PL         ML  ML  M         P    B  Z
+31 Vc    O*2    2M/4 R M R  O*2     P/4 M P M O*2     P/4 M P M
+
+32 Vn1  5Z   L  S         P    M  R            J   4Z 5M
+32 Vn2  4R   J  M         P   3S  L            Z   4R  J
+32 Va   3B   L  J         R    M  P            B    B  L
+32 Vc    O*2   2Z/4 L Z L O*2    3R/4 2L 3R 2L O*2     Z/4 L Z L
+
+33 Vn1  5M   4L  S         P   M  R             J   3Z 4M
+33 Vn2  3L    Z 4J         R   M  P            3L    B  L
+33 Va   3J    R  M         P   S  P             M    R  J
+33 Vc    O*2    2Z/4 L Z L O*2   3R/4 2L 3R 2L  O*2     Z/4 L Z L
+
+34 Vn1  4L*3      L/3 B P M   K P L Z 5K P M K L B P 6J 5Z L
+34 Vn2  3L   O*2 4K*1     O*5
+34 Va   3K   O*2  L*1     O*5
+34 Vc   2P*1 O*2 3P*1     O*5
+
+35 Vn1  5L*3  L/3 Z L B/2 L Z 6J R*1  O*2
+35 Vn2  4R*3_ R*1     O*3             B/2 L  Z 5J
+35 Va   3Z*3_ Z*1     O*3            4M/2 P  B  L
+35 Vc   3M*3_ M*1     O*3            4R/2 J 3Z  L
+
+36 Vn2  4MR*1 O*2  MR*1     O*5
+36 Va   3Z*3       Z/3  M B Z   4J R M P B L Z 5J R K M P M R
+36 Vc   3B*1  O*2 2M*1      O*5
+
+37 Vn1   O*7                         5J/2 R  M P
+37 Vn2   O*3 4S*1     S/2 P M  R J*1  L/2 Z 5J R
+37 Va   5R*3  R/3 M R J/2 R M  P B*1 4S/2 P  M R
+37 Vc    O*3 3M*1     M/2 R J 2Z L*1  O*2
+
+38 Vn1  4LS*1 O*2 5MS*1       O*5
+38 Vn2  5M*1  O*2 4L*1        O*5
+38 Va   4J*1  O*2 3J*1        O*5
+38 Vc   4M*3       M/3  3L Z 4J   R M P B L Z 5J R M R J 4Z L S
+
+39 Vn1  6J*1 O*2  J*1        O*5
+39 Vn2  5J*3      D/3  4P T 5D   P T 6J 5Z T S P F P D R M D P
+39 Va   3T*1 O*2  PJ*1       O*5
+39 Vc   4P*1 O*2 2T*1        O*5
+
+40 Vn1  5Z*3      Z/3  L B P   M K M P R  J   R J M R J  M R 4Z
+40 Vn2  5K*1 O*2 4MR*1     O*2            M*1     O      P
+40 Va   4P*1 O*2 3Z*1      O*2           4J*1     O     3Z
+40 Vc   3L*1 O*2  B*1      O*2            L*1     O      R
+
+41 Vn1  4Z*3      Z        Z
+41 Vn2   O*7                 5M*1 B
+41 Va    O*4        4M*1 B Z  O*2
+41 Vc    O   3M B Z  O*5
+
+42 Vn1  4Z*1 5J*2    J*3         J
+42 Vn2  5Z    O*6                  M*1 L
+42 Va    O*4             4M*1 L 5J O*2
+42 Vc    O*1 3M   L 4J    O*5
+
+43 Vn1  5J*1  D*2      D*3         D*2      D/2 4Z
+43 Vn2  6J    D   O*5                  5M*1 L
+43 Va    O*4               4M*1 L 5D    O*2
+43 Vc    O*1 3M   L   4D    O*5
+
+44 Vn1  5D*1  D*2    D*3         D*2      D/2 4Z
+44 Vn2  6D    O*6                    5F*1 L
+44 Va    O*4             4F*1 L 5D    O*2
+44 Vc    O*1 3F   L 4D    O*5
+
+section_title  IV. Allegretto (Coda)
+bpm            112
+bpb            2
+
+ 1 Vn1  5D/2  D*1   R/4 D
+ 1 Vn2  6D/2 4M   M O
+ 1 Va   4M/2  D   D O
+ 1 Vc   3S/2  S   S O
+
+ 2 Vn1  4Z/2  Z*1   5D/4 4Z
+ 2 Vn2   O   4F   F  O
+ 2 Va    O   4R   R  O
+ 2 Vc    O   3S   S  O
+
+ 3 Vn1  5F/2  F*1   S/4 F
+ 3 Vn2   O   4R   R O
+ 3 Va    O   3Z   Z O
+ 3 Vc    O   3S   S O
+
+ 4 Vn1  5M/2  M*1   F/4 M
+ 4 Vn2   O   4M   M O
+ 4 Va    O   4D   D O
+ 4 Vc    O   3S   S O
+
+ 5 Vn1  5M/2  M*1   F/4 M
+ 5 Vn2   O   4S   S O
+ 5 Va    O   4M   M O
+ 5 Vc    O   4D   D O
+
+ 6 Vn1  5M/2  M*1   F/4 M
+ 6 Vn2   O   4B   B O
+ 6 Va    O   4R   R O
+ 6 Vc    O   3Z   Z O
+
+ 7 Vn1  5M/2  M*1   F/4 M
+ 7 Vn2   O   4L   L O
+ 7 Va    O   4D   D O
+ 7 Vc    O   3L   L O
+
+ 8 Vn1  5M/2  M*1   F/4 M
+ 8 Vn2   O   4Z   Z O
+ 8 Va    O   3Z   Z O
+ 8 Vc    O   3B   B O
+
+ 9 Vn1  5M/2 M*1 F/4 M
+
+10 Vn1  5M/2 F/4 M M/2 P/4 M
+
+11 Vn1  5M/6 P M P M P M*1
+
+12 Vn1  5M*3/4 K/4 R 4M/2 5M/4
+
+13 Vn1  5K/6         M     J*5/12              4Z/8 5J 6J*3/4                         5Z/8 6J
+13 Vn2  4JL                        JL*1                                   Z/4          L
+13 Va   3ML                        ML*1                                   MZ/4         L
+13 Vc   2L/16 3J M/8   O/4        2L/16 3J M/8  O/4    2L/16  3J M/8 O/4 2L/16 3J M/8  O/4
+
+14 Vn1  4M*3/4                         K/8 M 5R*3/4                         D/8 R
+14 Vn2  4B/2               B*1                                  L/4         B
+14 Va   3B/2               B*1                                  L/4         B
+14 Vc   2Z/16  3R M/8 O/4 2Z/16 3R M/8 O/4   2Z/16  3R M/8 O/4 2Z/16 3R M/8 O/4
+
+15 Vn1  4M*3/8            K/16 M  Z*3/8            T/16 Z 5Z*3/4                         T/8 Z
+15 Vn2  5R/2                      R*1                                        M/4         R
+15 Va   4R/2                     3MR*1                                      4M/4         R
+15 Vc   2B/16  Z 3M/8 O/4        2B/16  Z 3M/8 O/4        2B/16  Z 3M/8 O/4 2B/16 Z 3M/8 O/4
+
+16 Vn1  4M*3/4                         K/8 M 5M*3/8            K/16 M  L*3/8            B/16 L
+16 Vn2  5J/2              4MJ*1                                       5R/4          J
+16 Va   3MJ/2              MJ*1                                       4R/4          J
+16 Vc   2L/16  3J M/8 O/4 2L/16 3J M/8 O/4   2L/16  3J M/8 O/4        2L/16  3J M/8 O/4
+
+17 Vn1  4M*3/4                       K/8 M 5M*3/8           R/16 M L*3/8            B/16 L
+17 Vn2  5L/2              L*1                                      S/4          F
+17 Va   4L/2             3LL*1                                     LS/4        4F
+17 Vc   2J/16  M L/8 O/4  J/16 M L/8 O/4    J/16  M L/8 O/4        J/16  M L/8  O/4
+
+18 Vn1  4R*3/8           D/16 R 5R*3/8            J/16 R  J*3/8            4Z/16 5J  P*3/8            M/16 P
+18 Vn2  5F/2                     P                        P                          M/4          J
+18 Va   4F/2                     P                        P                          M/4          J
+18 Vc   2R/16  P L/8 O/4         R/16  L 3R/8 O/4        2P/16  T 3J/8 O/4          2T/16  3J P/8 O/4
+
+19 Vn1  5P*3/8            F/16 P  Z*3/8            L/16 Z 6J*3/8             5Z/16 6J  M/12   R     D  M   R 5Z
+19 Vn2  5K/2                      M/4          R           J            4M             P              5R
+19 Va   4K/2                      M/4          R           J            3M             P              4R
+19 Vc   2L/16  Z 3P/8 O/4        2B/16  Z 3M/8 O/4        2L/16  3J M/8  O/4          2R/16 P   Z/8    O/4
+
+20 Vn1  5Z*2
+20 Vn2  4Z/2     O*7/6                    5M/6 B
+20 Va   3B/6 M B Z     O/2     4M/6   B Z  O/3
+20 Vc   2M/2     O/6   M   B Z  O*5/6
+
+21 Vn1  5Z/4          6J    J*3/2
+21 Vn2  5Z      O*3/2                                  M/6 L
+21 Va    O/6   3M        L 4J      O/2        M/6 L 5J O/3
+21 Vc    O*2/3                    2M/6 L 3D/2        O
+
+22 Vn1  6J/4          D    D*3/2
+22 Vn2  5L      O*3/2                                 M/6 L
+22 Va    O/6   3M       L 4D/2           O/6 M L 5J/2
+22 Vc    O*2/3                   2M/6 L 3D/2      O
+
+23 Vn1  6D/2         D*1                    D/8 5Z     6D/12 R M
+23 Vn2  5L/2         O*7/6                         F/6       L
+23 Va    O/6   3F L 4D/2           O/6 F L 5D/2
+23 Vc    O*2/3             2F/6 L 3D/2      O
+
+24 Vn1  6F/2  5F*1   S/4 F
+24 Vn2  5DL/2  D   D O
+24 Va   4L     L   L O
+24 Vc   4F     F   F O
+
+25 Vn1  5M/2  M*1   F/4 M
+25 Vn2   O   5D   D O
+25 Va    O   4T   T O
+25 Vc    O   4S   S O
+
+26 Vn1  5T/2  T*1   6D/4 5T
+26 Vn2   O   5D   D  O
+26 Va    O   4S   S  O
+26 Vc    O   4M   M  O
+
+27 Vn1  5L/2  L*1   T/4 L
+27 Vn2   O   5D   D O
+27 Va    O   4L   L O
+27 Vc    O   4F   F O
+
+28 Vn1  5L/2  L*1   T/4 L
+28 Vn2   O   5D   D O
+28 Va    O   4L   L O
+28 Vc    O   4F   F O
+
+29 Vn1  5L/2  L*1   T/4 L
+29 Vn2   O   5J   J O
+29 Va    O   4S   S O
+29 Vc    O   4M   M O
+
+30 Vn1  5L/2  L*1   T/4 L
+30 Vn2   O   5R   R O
+30 Va    O   4F   F O
+30 Vc    O   4R   R O
+
+31 Vn1  5L/2  L*1   T/4 L
+31 Vn2   O   5M   M O
+31 Va    O   4M   M O
+31 Vc    O   4J   J O
+
+32 Vn1  5L/2  L*1   L/2_
+32 Vn2   O   5F   F P
+32 Va    O   4F   F P
+32 Vc    O   4R   R K
+
+33 Vn1  _5L   L*1   L/2_
+33 Vn2   5P*1     O
+33 Va    4P*1     O
+33 Vc    4K*1     O
+
+34 Vn1  _5L    L/6 B Z 6R 5Z S M R 4Z
+34 Vn2   5R*2_
+34 Va    4Z*2_
+34 Vc    4M*2_
+
+35 Vn1   4B/12 M R 3Z B L  Z    4J R M     P S  B/16 L Z 5J R M P S  B    L Z 6J R M P B
+35 Vn2  _5R/2             4MR/4      O*3/4                          3ZM/4        O
+35 Va   _4Z/2              O                   3MR/4        O        M           O
+35 Vc   _4M/2              O*1                                      2R/4         O
+
+36 Vn1   6B/2 L*1    P/4 R
+36 Vn2   4M*1     P_
+36 Vn2b  3L*2
+36 Va    3M*1     P_
+36 Vc    2J*1     R_
+
+37 Vn1   6J/2   R/4 5Z L/2 Z/4  B
+37 Vn2   3TP/2 4P      M   M
+37 Va   _3P/2   Z/4 4R J/2 R/4 3Z
+37 Vc   _2R/2   R      M   M
+
+38 Vn1  5B/2 L*1   P/4 M
+38 Vn2  3L*2
+38 Va   3J*1     R
+38 Vc   4M*1     P
+
+39 Vn1  5J/2   R/4 4Z L/2    Z/4  B
+39 Vn2  3T/4 T Z   4P O   M 3Z   4R
+39 Va   3R/2   R      M      M
+39 Vc   4P/2   P/4  R J/2    R/4 3Z
+
+40 Vn1   O/2   5P/4  R J/2  R/4 4Z
+40 Vn2   O/2   4R/4 3Z L/2  Z/4  B
+40 Va    O*3/2             3B/4 4M
+40 Vc    O/2   3R      M    M
+
+42 Vn1   O/2 5R/4 4Z  L/2   Z/4  B
+42 Vn2   O/2 3B/4  Z 4J/2  3Z/4 4R
+42 Va    O/2 3M/4  B  ML/2  B/4  Z
+42 Vc    O   2M       M     M
+
+43 Va   O*1 3M_
+
+44 Vn1   4B*2
+44 Vn2   3Z*2
+44 Va   _3M/2 R*1 M/2
+44 Vc    2M*2
+
+45 Vn1  4L/2 O     5M   O
+45 Vn2  4J/2 M/4 J  O/2 Z/4 M
+45 Va   3J   O      B   O
+45 Vc   2L/2 O      M   O
+
+46 Vn1  5J*1         R/2  F
+46 Vn2   O/2 5M/4 4L O/2 5R/4 4S
+46 Va   3S   4S      F    R
+46 Vc   2L   4L*1         L/2
+
+47 Vn1   O   5L  L O^
+47 Vn2   O/2 4M 5M O^
+47 Va    O   4J 5J O^
+47 Vc    O   4L  L O^
+
+section_title  V. Presto
+bpm            408
+bpb            4
+
+ 1 Vc  2Z*1 B M B
+
+ 3 Vn1  4Z*1 B   M B
+ 3 Vn2  3B*1 Z   Z B
+ 3 Va   3M*1 B   B M
+ 3 Vc   4M   O*3
+
+ 4 Vn1  4Z*2     5M
+ 4 Vn2  3B   Z    Z 4Z
+ 4 Va   3M   B    B 4B
+ 4 Vc   4M*1 O*3
+
+ 5 Vn1  5K*1 M   P B
+ 5 Vn2  4L   B   P M
+ 5 Va   4P   M   K J
+ 5 Vc   3Z*1 O*3
+
+ 6 Vn1  5L   O*3
+ 6 Vn2  4K   K    M P
+ 6 Va   3Z   Z   4J K
+ 6 Vc   3Z*1 O*3
+
+ 7 Vn1  5B*1 P   M K
+ 7 Vn2  4B   B   L Z
+ 7 Va   4M   M   P B
+ 7 Vc   4M*1 O*3
+
+ 8 Vn1  5J*2     P
+ 8 Vn2  5J   M   K J
+ 8 Va   4L   L   L L
+ 8 Vc   3L*1 O*3
+
+ 9 Vn1  5B*1  B B B
+ 9 Vn2  5D    K K K
+ 9 Va   4K   5D D D
+ 9 Vc   3B*1 4B B B
+
+10 Vn1  5B  O*3
+10 Vn2  5K 4B   B B
+10 Va   5D 3B   B B
+10 Vc   4B  O*3
+
+11 Vn1  5Z*1  B   M B
+11 Vn2  4B    Z   Z B
+11 Va   3B   4B   B M
+11 Vc   4M*1  O*3
+
+12 Vn1  5Z*2      6M
+12 Vn2  4B   5B   4Z B
+12 Va   4M    Z    B M
+12 Vc   4M*1  O*3
+
+13 Vn1  6K*1 M   P B
+13 Vn2  4L   B   P M
+13 Va   4P   M   K J
+13 Vc   3Z*1 O*3
+
+14 Vn1  6L    O*3
+14 Vn2  4K   5K    M P
+14 Va   3Z   4Z    Z Z
+14 Vc   3Z*1  Z   4J K
+
+15 Vn1  6B*1  P M  K
+15 Vn2  5B    B L  Z
+15 Va   4Z   5M M 4Z
+15 Vc   4M    M P  B
+
+16 Vn1  6J*2   P
+16 Vn2  5M   P P P
+16 Va   5J   J J J
+16 Vc   4L   L L L
+
+17 Vn1  6B*1 B B B
+17 Vn2  5K   K K K
+17 Va   5D   D D D
+17 Vc   4B   B B B
+
+18 Vn1  6B  O*3
+18 Vn2  5K 4B   B B
+18 Va   5D 3B   B B
+18 Vc   4B  O*3
+
+19 Vn1  5K*1  D   4B 5D
+19 Vn2  4D    K    K  D
+19 Va   3B   4D    D 3B
+19 Vc   4B*1  O*3
+
+20 Vn1  5K*2      B
+20 Vn2  4D    K   K  D
+20 Va   3B   4D   D 3B
+20 Vc   3B*1  O*3
+
+21 Vn1  5M*1  J   4B 5J
+21 Vn2  4J    M    M  J
+21 Va   3B   4J    J 3B
+21 Vc   4J*1  O*3
+
+22 Vn1  5M*2      L
+22 Vn2  4J    M   M  J
+22 Va   3L   4J   J 3L
+22 Vc   3J*1  O*3
+
+23 Vn1  5P*1  K   4Z 5K
+23 Vn2  4P    P    P  K
+23 Va   3Z   4K    K 3Z
+23 Vc   3P*1  O*3
+
+24 Vn1  5P*2      Z_
+24 Vn2  4P    P   P   KP
+24 Va   3Z   4K   K  3Z
+24 Vc   3K*1  O*3
+
+25 Vn1  _5Z*1 P Z*2_
+
+26 Vn1  _5Z*1  O*3
+26 Vn2    O   4P   Z*2_
+
+27 Vn2  _4Z*1  O*3
+27 Va     O   3P   Z*2_
+
+28 Va  _3Z*1  O*3
+28 Vc    O*1 2P   Z*2_
+
+29 Vn1    O*1 5S   Z*2_
+29 Vc   _2Z*1  O*3
+
+30 Vn1  _5Z*1  O*3
+30 Vn2    O*1 4S   Z*2_
+
+31 Vn2  _4Z*1  O*3
+31 Va     O*1 3S   Z*2_
+
+32 Va  _3Z*1  O*3
+32 Vc    O*1 2S   Z*2_
+
+33 Vn1    O*3/2     5B/2 Z*1 Z_
+33 Vc   _2Z*1   O*3
+
+34 Vn1  _5Z     O*3
+34 Vn2    O*3/2     4B/2 Z*1 Z_
+
+35 Vn2  _4Z     O*3
+35 Va     O*3/2     3B/2 Z*1 Z_
+
+36 Va  _3Z     O*3
+36 Vc    O*3/2     2B/2 Z*1 Z
+
+37 Va   O*2    4K*1 3Z
+37 Vc  3K   2Z  B    Z
+
+38 Vn1   O*2    4K*1 3Z
+38 Vn2  4K*1 3Z  B    Z
+38 Va   3B    Z  O*2
+38 Vc   3K    O  B    O
+
+39 Vn1  3B    Z  O*2
+39 Vn2   O*2    4K*1 3Z
+39 Va   4K*1 3Z  B    Z
+39 Vc   3Z    O 4K    O
+
+40 Vn1  4K*1 3Z  B    Z
+40 Vn2  3B    Z  O*2
+40 Va    O*2    4K*1 3Z
+40 Vc   4B    O  B    O
+
+41 Vn1  5K 4Z    B    Z
+41 Vn2   O      4K*1 3Z
+41 Va   3B  Z    Z    B
+41 Vc   4B  O*3
+
+42 Vn1  5K*2      B
+42 Vn2  4Z   5K   K K
+42 Va   4B    Z   Z Z
+42 Vc   4B*1  O*3
+
+43 Vn1  5S*1  B   T Z
+43 Vn2  5J   4Z   S B
+43 Va   4T    B   K K
+43 Vc   4K*1  O*3
+
+44 Vn1  6J   5Z  T 6J^
+44 Vn2  4T    Z 5S  S^
+44 Va   4S    B  T  T^
+44 Vc   4K*1  K  K  K^
+
+45 Vn1  5Z  B   M B
+45 Vn2  5B 4Z   Z B
+45 Va   4B  B   B M
+45 Vc   4M  O*3
+
+46 Vn1  5Z*2     6M
+46 Vn2  4B   Z    Z B
+46 Va   4M   B    B M
+46 Vc   4M*1 O*3
+
+47 Vn1  6K*1 M   P B
+47 Vn2  4L   B   P M
+47 Va   4P   M   K J
+47 Vc   3Z*1 O*3
+
+48 Vn1  6L    O*3
+48 Vn2  4K   5K    M P
+48 Va   3Z   4Z    Z Z
+48 Vc   3Z*1  Z   4J K
+
+49 Vn1  6B*1 P M K
+49 Vn2  5M   M M M
+49 Va   4Z   B L Z
+49 Vc   4M   M P B
+
+50 Vn1  6J*2    P
+50 Vn2  5M    J J 4P
+50 Va   5J   4M M  J
+50 Vc   4L   3L T  O
+
+51 Vn1  6K*1 M J K
+51 Vn2  4P   Z T L
+51 Va   4K   P P P
+51 Vc   3Z   O P O
+
+52 Vn1  5Z*2   6M
+52 Vn2  4P   P  M  Z
+52 Va   4K   K 3Z 4B
+52 Vc   3L   O  B  O
+
+53 Vn1  6M*1  K  J K
+53 Vn2  4Z   5L  L L
+53 Va   4B    P  P P
+53 Vc   3Z    O 2Z O
+
+54 Vn1  6M 5K M P
+54 Vn2  5B 4Z Z Z
+54 Va   3Z 4L B P
+54 Vc   3M 4P M K
+
+55 Vn1  5B  P M  K
+55 Vn2  4Z  Z Z  Z
+55 Va   4B 3Z Z 4M
+55 Vc   4M 3L B  O
+
+56 Vn1  5J K M  P
+56 Vn2  4L P P 5J
+56 Va   4M J J  P
+56 Vc   3L O T  O
+
+57 Vn1  5K M J K
+57 Vn2  4Z Z T L
+57 Va   4P P P P
+57 Vc   3Z O P O
+
+58 Vn1  4Z 5J  K M
+58 Vn2  4P  P  P B
+58 Va   4K  K 3Z B
+58 Vc   3L  O  B O
+
+59 Vn1  5M  K  J  K
+59 Vn2  3Z  L 4L  L
+59 Va   3B  P  P 4P
+59 Vc   3Z 2Z  Z  Z
+
+60 Vn1  5P  M  K M
+60 Vn2  4M 3Z 4Z Z
+60 Va   3Z  B 4B B
+60 Vc   3B 2B  B B
+
+61 Vn1  5B  P F P
+61 Vn2  4Z  Z Z Z
+61 Va   4P 3Z Z Z
+61 Vc   3K 2K K K
+
+62 Vn1  5L  B P B
+62 Vn2  4Z  Z Z Z
+62 Va   3Z  Z Z Z
+62 Vc   3M 2M M M
+
+63 Vn1  5Z  L  B  L
+63 Vn2  4L 5JM JM JM
+63 Va   4M  JM JM JM
+63 Vc   4J 3J  J  J
+
+64 Vn1  6J  5Z  T  Z
+64 Vn2  4ZM  ZM ZM ZM
+64 Va   3ZM  ZM ZM ZM
+64 Vc   3B  2B  B  B
+
+65 Vn1  6R  J   M  K
+65 Vn2  5JM JM 4ZM PK
+65 Va   4JM JP 3ZB ZL
+65 Vc   2L  T   Z  Z
+
+66 Vn1  6M  M   5Z  O
+66 Vn2  4MM O*2    5Z*1
+66 Va   3ZB O*3
+66 Vc   3M  O*3
+
+67 Vn2  5M    O*3
+67 Va    O*1 4M   3Z  O
+67 Vc    O           3Z*1
+
+68 Vn1   O*3         5B*1
+68 Vn2   O*1 4B    M  O
+68 Va    O   4M   3Z  O
+68 Vc   3M    O*2     Z*1
+
+69 Vn1  4B*2       L
+69 Vn2  3B*2       L
+69 Va    O   4M   3Z O
+69 Vc   3M    O*2    Z*1
+
+70 Vn1  4Z      5M
+70 Vn2  3Z      4M
+70 Va    O 4M   3Z O
+70 Vc   3M  O*2    Z*1
+
+71 Vn1  5P*1  B    L P
+71 Vn2  4P*1  B    L P
+71 Va    O   4M   3Z O
+71 Vc   3M    O*2    Z*1
+
+72 Vn1  5Z*2      6M*1 O
+72 Vn2  4Z*2      5M*1 O
+72 Va    O   4M   3Z   O
+72 Vc   3M    O*2      Z*1
+
+73 Vn1  4B*2       L
+73 Vn2  3B*2       L
+73 Va    O   4M   3Z O
+73 Vc   3M    O*2    Z*1
+
+74 Vn1  4Z      5M
+74 Vn2  3Z      4M
+74 Va    O 4M   3Z O
+74 Vc   3M  O*2    Z*1
+
+75 Vn1  5P*1  B    L P
+75 Vn2  4P*1  B    L P
+75 Va    O   4M   3Z O
+75 Vc   3M    O*2    Z*1
+
+76 Vn1  5M  O*3
+76 Vn2  4M  O*3
+76 Va    O 4M   3Z  Z
+76 Vc   3M  O*2    2Z*1
+
+77 Vn1  4B*2     L
+77 Vn2  3B*2     L
+77 Va   3M   4M 3Z Z
+77 Vc   2M   3M 2Z Z
+
+78 Vn1  4Z    5M
+78 Vn2  3Z    4M
+78 Va   3M 4M 3Z Z
+78 Vc   2M 3M 2Z Z
+
+79 Vn1  5P*1  B  L P
+79 Vn2  4P*1  B  L P
+79 Va   3M   4M 3Z Z
+79 Vc   2M   3M 2Z Z
+
+80 Vn1  5Z*2    6M*1 O
+80 Vn2  4Z*2    5M*1 O
+80 Va   3M   4M 3Z   Z
+80 Vc   2M   3M 2Z   Z
+
+81 Vn1  4B*2     L
+81 Vn2  3B*2     L
+81 Va   3M   4M 3Z Z
+81 Vc   2M   3M 2Z Z
+
+82 Vn1  4Z    5M
+82 Vn2  3Z    4M
+82 Va   3M 4M 3Z Z
+82 Vc   2M 3M 2Z Z
+
+83 Vn1  5P*1  B  L P
+83 Vn2  4P*1  B  L P
+83 Va   3M   4M 3Z Z
+83 Vc   2M   3M 2Z Z
+
+84 Vn1  5M M   4Z O
+84 Vn2  4M M   3Z O
+84 Va   3M O*2    Z*1
+84 Vc   2M O*2    Z*1
+
+85 Va  3M  O*2   P*1
+85 Vc  2M 3B   K O
+
+86 Va  3M  O*2   M*1
+86 Vc   O 3P   J O
+
+87 Va  3K  O*2    K*1
+87 Vc   O 3M   2Z O
+
+88 Va  3J  O*2    4J*1
+88 Vc   O 3K   2T  O
+
+89 Vn1   O   6J   5B  O
+89 Vn2   O*3         5Z*1
+89 Va   3Z    O*3
+
+90 Vn1   O 5Z   P O
+90 Vn2  5L  O*2   L*1
+
+91 Vn1   O 5L   M O
+91 Vn2  5B  O*2   B*1
+
+92 Vn1   O 5B   K O
+92 Vn2  5P  O*2   P*1
+
+93 Vn1   O   6M   5Z O
+93 Vn2  5M    O*2    Z*1
+93 Va   3B*2       L
+93 Vc   2B*2       L
+
+94 Vn1   O 6M   5Z O
+94 Vn2  5M  O*2    Z*1
+94 Va   3Z      4M
+94 Vc   2Z      3M
+
+95 Vn1   O   6M   5Z O
+95 Vn2  5M    O*2    Z*1
+95 Va   4P*1  B    L P
+95 Vc   3P*1  B    L P
+
+96 Vn1   O   6M   5Z   O
+96 Vn2  5M    O*2      Z*1
+96 Va   4Z*2      5M*1 O
+96 Vc   3Z*2      4M*1 O
+
+97 Vn1   O   6M   5Z O
+97 Vn2  5M    O*2    Z*1
+97 Va   3B*2       L
+97 Vc   2B*2       L
+
+98 Vn1   O 6M   5Z O
+98 Vn2  5M  O*2    Z*1
+98 Va   3Z      4M
+98 Vc   2Z      3M
+
+99 Vn1   O   6M   5Z O
+99 Vn2  5M    O*2    Z*1
+99 Va   4P*1  B    L P
+99 Vc   3P*1  B    L P
+
+100 Vn1   O 6M   5Z  Z
+100 Vn2  5B  O*2    4Z*1
+100 Va   4M  O*3
+100 Vc   3M  O*3
+
+101 Vn1  5M   6M 5Z Z
+101 Vn2  4M   5M 4Z Z
+101 Va   3B*2     L
+101 Vc   2B*2     L
+
+102 Vn1  5M 6M 5Z Z
+102 Vn2  4M 5M 4Z Z
+102 Va   3Z    4M
+102 Vc   2Z    3M
+
+103 Vn1  5M   6M 5Z Z
+103 Vn2  4M   5M 4Z Z
+103 Va   4P*1  B  L P
+103 Vc   3P*1  B  L P
+
+104 Vn1  5M   6M 5Z   Z
+104 Vn2  4M   5M 4Z   Z
+104 Va   4Z*2    5M*1 O
+104 Vc   3Z*2    4M*1 O
+
+105 Vn1  5M   6M 5Z Z
+105 Vn2  4M   5M 4Z Z
+105 Va   3B*2     L
+105 Vc   2B*2     L
+
+106 Vn1  5M 6M 5Z Z
+106 Vn2  4M 5M 4Z Z
+106 Va   3Z    4M
+106 Vc   2Z    3M
+
+107 Vn1  5M   6M 5Z Z
+107 Vn2  4M   5M 4Z Z
+107 Va   4P*1  B  L P
+107 Vc   3P*1  B  L P
+
+108 Vn1  5Z 6M 5Z Z
+108 Vn2  4Z 5M 4Z Z
+108 Va   4M  P  B M
+108 Vc   3M  P  B M
+
+109 Vn1  5Z 6M 5Z Z
+109 Vn2  4Z 5M 4Z Z
+109 Va   4P  B  L P
+109 Vc   3P  B  L P
+
+110 Vn1  5Z   6M 4L*2
+110 Vn2  4Z   5M 3L*2
+110 Va   4M*2    3L
+110 Vc   3M*2    2L
+
+111 Vn1  5J  M
+111 Vn2  4J  M
+111 Va   3J  M
+111 Vc   3J 2M
+
+112 Vn1  5P M
+112 Vn2  4P M
+112 Va   3P M
+112 Vc   2P M
+
+113 Vn1  5P*1 B L Z
+113 Vn2  4P*1 B L Z
+113 Va   3P*1 B L Z
+113 Vc   2P*1 B L Z
+
+114 Vn1  6J*2 5L
+114 Vn2  5J*2 4L
+114 Va   4J*2 3L
+114 Vc   3J*2 2L
+
+115 Vn1  5Z 6M
+115 Vn2  4Z 5M
+115 Va   3Z 4M
+115 Vc   2Z 3M
+
+116 Vn1  6R J
+116 Vn2  5R J
+116 Va   4R J
+116 Vc   3R J
+
+117 Vn1  5P*1 B L P
+117 Vn2  4P*1 B L P
+117 Va   3P*1 B L P
+117 Vc   2P*1 B L P
+
+118 Vn1  5M*2   4L
+118 Vn2  4M   R  J 5J
+118 Va   3M*4
+118 Vc   2M*2    L
+
+119 Vn1  5J      M
+119 Vn2   O   4Z L  5L
+119 Va   3J*2    L_
+119 Vc   2M      J
+
+120 Vn1   5P     M
+120 Vn2    O 5R 4L 5L
+120 Va   _3L     L
+120 Vc    2R     J
+
+121 Vn1  5P*1  B  L  Z
+121 Vn2   O   4R 3L 5R
+121 Va   3B*1  P  M  R
+121 Vc   2R*1  M  P  B
+
+122 Vn1  6J*2    5L
+122 Vn2   O   4R  J 5J
+122 Va   3J*2     L
+122 Vc   2L*2     P
+
+123 Vn1  5Z    6M
+123 Vn2   O 4P  M 5M
+123 Va   3Z     B
+123 Vc   2B     M
+
+124 Vn1  6R     J
+124 Vn2   O 4Z  L  5M
+124 Va   3Z    4J
+124 Vc   2B     L_
+
+125 Vn1   5Z       6J
+125 Vn2    O    5F  M  J
+125 Va    4R*1  5R  J 4M
+125 Vc   _2L*4_
+
+126 Vn1   6R       J
+126 Vn2    O   4B  L   M
+126 Va    3Z    O 4J  5J
+126 Vc   _2L*2     L_
+
+127 Vn1   6R       M
+127 Vn2    O    4Z L  J
+127 Va    4BZ    O J 3L
+127 Vc   _2L*4_
+
+128 Vn1   6P      M
+128 Vn2    O   4D L 3L
+128 Va    3K   4K M 5M
+128 Vc   _2L*2    J
+
+129 Vn1  5Z    6J
+129 Vn2   O 4P  B 5B
+129 Va   3P  O  F 4F
+129 Vc   2R     J
+
+130 Vn1  5Z    L
+130 Vn2   O 4B P 5P
+130 Va   3F  O P 4D
+130 Vc   2R    K
+
+131 Vn1  5M     Z
+131 Vn2   O 4P  M 5M
+131 Va   3L  O  B 4B
+131 Vc   2M    3M
+
+132 Vn1  6J    5L
+132 Vn2   O 4P  M  5M
+132 Va   3M  O 4J  5J
+132 Vc   2L     L_
+
+133 Vn1   5Z        6J
+133 Vn2    O    3BR 4J 5J
+133 Va    3B    4F   M 3L
+133 Vc   _2L*4_
+
+134 Vn1   6R      J
+134 Vn2    O   5F M   J
+134 Va    3BZ  4B L  5M
+134 Vc   _2L*2    L_
+
+135 Vn1   6R        M
+135 Vn2    O    3Z  L 4L
+135 Va    4BZ    O 3J 4J
+135 Vc   _2L*4_
+
+136 Vn1   6P       M
+136 Vn2   4K   5K  M 4M
+136 Va    4D    D 3L 4L
+136 Vc   _2L*2     J
+
+137 Vn1  5Z    6J
+137 Vn2   O 4P  F 5F
+137 Va   3P  O  B 4B
+137 Vc   2R     J
+
+138 Vn1  5Z     L
+138 Vn2   O 4P 3Z 4Z
+138 Va   3P  O 4P 3Z
+138 Vc   2R     K
+
+139 Vn1  5M      Z
+139 Vn2   O  4J 3Z 4Z
+139 Va   3JL 4L  M 5R
+139 Vc   2M      B
+
+140 Vn1  6J    5L
+140 Vn2   O 4R  M 5M
+140 Va   4M 3Z  J 4J
+140 Vc   2L    3J
+
+141 Vn1  6R*1 5Z   Z*2
+141 Vn2   O   5P   M    O
+141 Va   3Z    O*2     4R*1
+141 Vc   3M        B
+
+142 Vn1  6M*1  J   J*2
+142 Vn2   O   4P   M    O
+142 Va   4J    O*2     5J*1
+142 Vc   3M        L
+
+143 Vn1  6R*1 5Z    Z Z
+143 Vn2   O   5P    M O
+143 Va   4B    O*2    B*1
+143 Vc   3M        4R
+
+144 Vn1  6M  L    L*2
+144 Vn2   O 4P    M    O
+144 Va   4J  O*2      5M*1
+144 Vc   3M      4J
+
+145 Vn1  6R*1 5Z   Z*2
+145 Vn2   O   5P   M   O
+145 Va   4B    O*2     R*1
+145 Vc   3M        B
+
+146 Vn1  6M*1  J   J*2
+146 Vn2   O   4P   M    O
+146 Va   4J    O*2     5J*1
+146 Vc   3M        L
+
+147 Vn1  6R*1 5Z    Z Z
+147 Vn2   O   5P    M O
+147 Va   4B    O*2    B*1
+147 Vc   3M        4R
+
+148 Vn1  6J 5L    L*2
+148 Vn2   O 4P    M    M
+148 Va   4L  O*2      3M*1
+148 Vc   3M      4J
+
+149 Vn1   O      6R*1 5Z
+149 Va   3B*2    4M
+149 Vc   3R*1 2Z  Z*2
+
+150 Vn1   O*2   6M*1 J
+150 Vn2  4J*2    L
+150 Vc   3M*1 J  J*2
+
+151 Vn1   O*2    6R*1 5Z
+151 Va   4M      5R
+151 Vc   3R*1 2Z  Z    Z
+
+152 Vn1   O*2   6M*1 L
+152 Vn2  5J      L
+152 Va    O     4J
+152 Vc   3M   L  L*2
+
+153 Vn1   O*2   5L*1 P
+153 Va   3K      Z
+153 Vc   2L*1 P  P*2
+
+154 Vn1   O*2   5Z*1 B
+154 Vn2  3B     4M
+154 Vc   2Z*1 B  B*2
+
+155 Vn1   O*2   5L*1 P
+155 Va   4K      Z
+155 Vc   2L*1 P  P   P
+
+156 Vn1   O*2    5Z*1 6M
+156 Vn2  4B      5M
+156 Va    O      4B
+156 Vc   2Z   3M  M*2
+
+157 Vn1   O*2   5L*1 P
+157 Va   4K      Z
+157 Vc   2L*1 P  P   P
+
+158 Vn1   O*2    5Z*1 6M
+158 Vn2  4B      5M
+158 Va    O      4B
+158 Vc   2Z   3M  M*2
+
+159 Vn1   O*2   5L*1 P
+159 Vn2  4Z     5L
+159 Va   4K      Z
+159 Vc   2L*1 P  P   P
+
+161 Vn2  4L*1 O*3
+
+162 Vn1  4P O*3
+
+163 Va  4K*1 O*3
+
+164 Vc  4P O*3
+
+165 Va  4Z*1 O*3
+
+166 Vn2  4B*1 O*3
+
+167 Vn1  4M*1 O*3
+167 Vc   2Z*1 B   M B
+
+168 Va  4B*1 O*3
+
+169 Vn1  4Z*1 B   M B
+169 Vn2  3B*1 Z   Z B
+169 Va   3M*1 B   B M
+169 Vc   4M   O*3
+
+170 Vn1  4Z*2     5M
+170 Vn2  3B   Z    Z 4Z
+170 Va   3M   B    B 4B
+170 Vc   4M*1 O*3
+
+171 Vn1  5K*1 M   P B
+171 Vn2  4L   B   P M
+171 Va   4P   M   K J
+171 Vc   3Z*1 O*3
+
+172 Vn1  5L   O*3
+172 Vn2  4K   K    M P
+172 Va   3Z   Z   4J K
+172 Vc   3Z*1 O*3
+
+173 Vn1  5B*1 P   M K
+173 Vn2  4B   B   L Z
+173 Va   4M   M   P B
+173 Vc   4M*1 O*3
+
+174 Vn1  5J*2     P
+174 Vn2  5J   M   K J
+174 Va   4L   L   L L
+174 Vc   3L*1 O*3
+
+175 Vn1  5B*1  B B B
+175 Vn2  5D    K K K
+175 Va   4K   5D D D
+175 Vc   3B*1 4B B B
+
+176 Vn1  5B  O*3
+176 Vn2  5K 4B   B B
+176 Va   5D 3B   B B
+176 Vc   4B  O*3
+
+177 Vn1  5Z*1  B   M B
+177 Vn2  4B    Z   Z B
+177 Va   3B   4B   B M
+177 Vc   4M*1  O*3
+
+178 Vn1  5Z*2      6M
+178 Vn2  4B   5B   4Z B
+178 Va   4M    Z    B M
+178 Vc   4M*1  O*3
+
+179 Vn1  6K*1 M   P B
+179 Vn2  4L   B   P M
+179 Va   4P   M   K J
+179 Vc   3Z*1 O*3
+
+180 Vn1  6L    O*3
+180 Vn2  4K   5K    M P
+180 Va   3Z   4Z    Z Z
+180 Vc   3Z*1  Z   4J K
+
+181 Vn1  6B*1  P M  K
+181 Vn2  5B    B L  Z
+181 Va   4Z   5M M 4Z
+181 Vc   4M    M P  B
+
+182 Vn1  6J*2   P
+182 Vn2  5M   P P P
+182 Va   5J   J J J
+182 Vc   4L   L L L
+
+183 Vn1  6B*1 B B B
+183 Vn2  5K   K K K
+183 Va   5D   D D D
+183 Vc   4B   B B B
+
+184 Vn1  6B  O*3
+184 Vn2  5K 4B   B B
+184 Va   5D 3B   B B
+184 Vc   4B  O*3
+
+185 Vn1  5K*1  D   4B 5D
+185 Vn2  4D    K    K  D
+185 Va   3B   4D    D 3B
+185 Vc   4B*1  O*3
+
+186 Vn1  5K*2      B
+186 Vn2  4D    K   K  D
+186 Va   3B   4D   D 3B
+186 Vc   3B*1  O*3
+
+187 Vn1  5M*1  J   4B 5J
+187 Vn2  4J    M    M  J
+187 Va   3B   4J    J 3B
+187 Vc   4J*1  O*3
+
+188 Vn1  5M*2      L
+188 Vn2  4J    M   M  J
+188 Va   3L   4J   J 3L
+188 Vc   3J*1  O*3
+
+189 Vn1  5P*1  K   4Z 5K
+189 Vn2  4P    P    P  K
+189 Va   3Z   4K    K 3Z
+189 Vc   3P*1  O*3
+
+190 Vn1  5P*2      Z_
+190 Vn2  4P    P   P   KP
+190 Va   3Z   4K   K  3Z
+190 Vc   3K*1  O*3
+
+191 Vn1  _5Z*1 P Z*2_
+
+192 Vn1  _5Z*1  O*3
+192 Vn2    O   4P   Z*2_
+
+193 Vn2  _4Z*1  O*3
+193 Va     O   3P   Z*2_
+
+194 Va  _3Z*1  O*3
+194 Vc    O*1 2P   Z*2_
+
+195 Vn1    O*1 5S   Z*2_
+195 Vc   _2Z*1  O*3
+
+196 Vn1  _5Z*1  O*3
+196 Vn2    O*1 4S   Z*2_
+
+197 Vn2  _4Z*1  O*3
+197 Va     O*1 3S   Z*2_
+
+198 Va  _3Z*1  O*3
+198 Vc    O*1 2S   Z*2_
+
+199 Vn1    O*3/2     5B/2 Z*1 Z_
+199 Vc   _2Z*1   O*3
+
+200 Vn1  _5Z     O*3
+200 Vn2    O*3/2     4B/2 Z*1 Z_
+
+201 Vn2  _4Z     O*3
+201 Va     O*3/2     3B/2 Z*1 Z_
+
+202 Va  _3Z     O*3
+202 Vc    O*3/2     2B/2 Z*1 Z
+
+203 Va   O*2    4K*1 3Z
+203 Vc  3K   2Z  B    Z
+
+204 Vn1   O*2    4K*1 3Z
+204 Vn2  4K*1 3Z  B    Z
+204 Va   3B    Z  O*2
+204 Vc   3K    O  B    O
+
+205 Vn1  3B    Z  O*2
+205 Vn2   O*2    4K*1 3Z
+205 Va   4K*1 3Z  B    Z
+205 Vc   3Z    O 4K    O
+
+206 Vn1  4K*1 3Z  B    Z
+206 Vn2  3B    Z  O*2
+206 Va    O*2    4K*1 3Z
+206 Vc   4B    O  B    O
+
+207 Vn1  5K 4Z    B    Z
+207 Vn2   O      4K*1 3Z
+207 Va   3B  Z    Z    B
+207 Vc   4B  O*3
+
+208 Vn1  5K*2      B
+208 Vn2  4Z   5K   K K
+208 Va   4B    Z   Z Z
+208 Vc   4B*1  O*3
+
+209 Vn1  5S*1  B   T Z
+209 Vn2  5J   4Z   S B
+209 Va   4T    B   K K
+209 Vc   4K*1  O*3
+
+210 Vn1  6J   5Z  T 6J^
+210 Vn2  4T    Z 5S  S^
+210 Va   4S    B  T  T^
+210 Vc   4K*1  K  K  K^
+
+211 Vn1  5Z  B   M B
+211 Vn2  5B 4Z   Z B
+211 Va   4B  B   B M
+211 Vc   4M  O*3
+
+212 Vn1  5Z*2     6M
+212 Vn2  4B   Z    Z B
+212 Va   4M   B    B M
+212 Vc   4M*1 O*3
+
+213 Vn1  6K*1 M   P B
+213 Vn2  4L   B   P M
+213 Va   4P   M   K J
+213 Vc   3Z*1 O*3
+
+214 Vn1  6L    O*3
+214 Vn2  4K   5K    M P
+214 Va   3Z   4Z    Z Z
+214 Vc   3Z*1  Z   4J K
+
+215 Vn1  6B*1 P M K
+215 Vn2  5M   M M M
+215 Va   4Z   B L Z
+215 Vc   4M   M P B
+
+216 Vn1  6J*2    P
+216 Vn2  5M    J J 4P
+216 Va   5J   4M M  J
+216 Vc   4L   3L T  O
+
+217 Vn1  6K*1 M J K
+217 Vn2  4P   Z T L
+217 Va   4K   P P P
+217 Vc   3Z   O P O
+
+218 Vn1  5Z*2   6M
+218 Vn2  4P   P  M  Z
+218 Va   4K   K 3Z 4B
+218 Vc   3L   O  B  O
+
+219 Vn1  6M*1  K  J K
+219 Vn2  4Z   5L  L L
+219 Va   4B    P  P P
+219 Vc   3Z    O 2Z O
+
+220 Vn1  6M 5K M P
+220 Vn2  5B 4Z Z Z
+220 Va   3Z 4L B P
+220 Vc   3M 4P M K
+
+221 Vn1  5B  P M  K
+221 Vn2  4Z  Z Z  Z
+221 Va   4B 3Z Z 4M
+221 Vc   4M 3L B  O
+
+222 Vn1  5J K M  P
+222 Vn2  4L P P 5J
+222 Va   4M J J  P
+222 Vc   3L O T  O
+
+223 Vn1  5K M J K
+223 Vn2  4Z Z T L
+223 Va   4P P P P
+223 Vc   3Z O P O
+
+224 Vn1  4Z 5J  K M
+224 Vn2  4P  P  P B
+224 Va   4K  K 3Z B
+224 Vc   3L  O  B O
+
+225 Vn1  5M  K  J  K
+225 Vn2  3Z  L 4L  L
+225 Va   3B  P  P 4P
+225 Vc   3Z 2Z  Z  Z
+
+226 Vn1  5P  M  K M
+226 Vn2  4M 3Z 4Z Z
+226 Va   3Z  B 4B B
+226 Vc   3B 2B  B B
+
+227 Vn1  5B  P F P
+227 Vn2  4Z  Z Z Z
+227 Va   4P 3Z Z Z
+227 Vc   3K 2K K K
+
+228 Vn1  5L  B P B
+228 Vn2  4Z  Z Z Z
+228 Va   3Z  Z Z Z
+228 Vc   3M 2M M M
+
+229 Vn1  5Z  L  B  L
+229 Vn2  4L 5JM JM JM
+229 Va   4M  JM JM JM
+229 Vc   4J 3J  J  J
+
+230 Vn1  6J  5Z  T  Z
+230 Vn2  4ZM  ZM ZM ZM
+230 Va   3ZM  ZM ZM ZM
+230 Vc   3B  2B  B  B
+
+231 Vn1  6R  J   M  K
+231 Vn2  5JM JM 4ZM PK
+231 Va   4JM JP 3ZB ZL
+231 Vc   2L  T   Z  Z
+
+232 Vn1  6M  M   5Z  O
+232 Vn2  4MM O*2    5Z*1
+232 Va   3ZB O*3
+232 Vc   3M  O*3
+
+233 Vn2  5M    O*3
+233 Va    O*1 4M   3Z  O
+233 Vc    O           3Z*1
+
+234 Vn1   O*3         5B*1
+234 Vn2   O*1 4B    M  O
+234 Va    O   4M   3Z  O
+234 Vc   3M    O*2     Z*1
+
+235 Vn1  4B*2       L
+235 Vn2  3B*2       L
+235 Va    O   4M   3Z O
+235 Vc   3M    O*2    Z*1
+
+236 Vn1  4Z      5M
+236 Vn2  3Z      4M
+236 Va    O 4M   3Z O
+236 Vc   3M  O*2    Z*1
+
+237 Vn1  5P*1  B    L P
+237 Vn2  4P*1  B    L P
+237 Va    O   4M   3Z O
+237 Vc   3M    O*2    Z*1
+
+238 Vn1  5Z*2      6M*1 O
+238 Vn2  4Z*2      5M*1 O
+238 Va    O   4M   3Z   O
+238 Vc   3M    O*2      Z*1
+
+239 Vn1  4B*2       L
+239 Vn2  3B*2       L
+239 Va    O   4M   3Z O
+239 Vc   3M    O*2    Z*1
+
+240 Vn1  4Z      5M
+240 Vn2  3Z      4M
+240 Va    O 4M   3Z O
+240 Vc   3M  O*2    Z*1
+
+241 Vn1  5P*1  B    L P
+241 Vn2  4P*1  B    L P
+241 Va    O   4M   3Z O
+241 Vc   3M    O*2    Z*1
+
+242 Vn1  5M  O*3
+242 Vn2  4M  O*3
+242 Va    O 4M   3Z  Z
+242 Vc   3M  O*2    2Z*1
+
+243 Vn1  4B*2     L
+243 Vn2  3B*2     L
+243 Va   3M   4M 3Z Z
+243 Vc   2M   3M 2Z Z
+
+244 Vn1  4Z    5M
+244 Vn2  3Z    4M
+244 Va   3M 4M 3Z Z
+244 Vc   2M 3M 2Z Z
+
+245 Vn1  5P*1  B  L P
+245 Vn2  4P*1  B  L P
+245 Va   3M   4M 3Z Z
+245 Vc   2M   3M 2Z Z
+
+246 Vn1  5Z*2    6M*1 O
+246 Vn2  4Z*2    5M*1 O
+246 Va   3M   4M 3Z   Z
+246 Vc   2M   3M 2Z   Z
+
+247 Vn1  4B*2     L
+247 Vn2  3B*2     L
+247 Va   3M   4M 3Z Z
+247 Vc   2M   3M 2Z Z
+
+248 Vn1  4Z    5M
+248 Vn2  3Z    4M
+248 Va   3M 4M 3Z Z
+248 Vc   2M 3M 2Z Z
+
+249 Vn1  5P*1  B  L P
+249 Vn2  4P*1  B  L P
+249 Va   3M   4M 3Z Z
+249 Vc   2M   3M 2Z Z
+
+250 Vn1  5M M   4Z O
+250 Vn2  4M M   3Z O
+250 Va   3M O*2    Z*1
+250 Vc   2M O*2    Z*1
+
+251 Va  3M  O*2   P*1
+251 Vc  2M 3B   K O
+
+252 Va  3M  O*2   M*1
+252 Vc   O 3P   J O
+
+253 Va  3K  O*2    K*1
+253 Vc   O 3M   2Z O
+
+254 Va  3J  O*2    4J*1
+254 Vc   O 3K   2T  O
+
+255 Vn1   O   6J   5B  O
+255 Vn2   O*3         5Z*1
+255 Va   3Z    O*3
+
+256 Vn1   O 5Z   P O
+256 Vn2  5L  O*2   L*1
+
+257 Vn1   O 5L   M O
+257 Vn2  5B  O*2   B*1
+
+258 Vn1   O 5B   K O
+258 Vn2  5P  O*2   P*1
+
+259 Vn1   O   6M   5Z O
+259 Vn2  5M    O*2    Z*1
+259 Va   3B*2       L
+259 Vc   2B*2       L
+
+260 Vn1   O 6M   5Z O
+260 Vn2  5M  O*2    Z*1
+260 Va   3Z      4M
+260 Vc   2Z      3M
+
+261 Vn1   O   6M   5Z O
+261 Vn2  5M    O*2    Z*1
+261 Va   4P*1  B    L P
+261 Vc   3P*1  B    L P
+
+262 Vn1   O   6M   5Z   O
+262 Vn2  5M    O*2      Z*1
+262 Va   4Z*2      5M*1 O
+262 Vc   3Z*2      4M*1 O
+
+263 Vn1   O   6M   5Z O
+263 Vn2  5M    O*2    Z*1
+263 Va   3B*2       L
+263 Vc   2B*2       L
+
+264 Vn1   O 6M   5Z O
+264 Vn2  5M  O*2    Z*1
+264 Va   3Z      4M
+264 Vc   2Z      3M
+
+265 Vn1   O   6M   5Z O
+265 Vn2  5M    O*2    Z*1
+265 Va   4P*1  B    L P
+265 Vc   3P*1  B    L P
+
+266 Vn1   O 6M   5Z  Z
+266 Vn2  5B  O*2    4Z*1
+266 Va   4M  O*3
+266 Vc   3M  O*3
+
+267 Vn1  5M   6M 5Z Z
+267 Vn2  4M   5M 4Z Z
+267 Va   3B*2     L
+267 Vc   2B*2     L
+
+268 Vn1  5M 6M 5Z Z
+268 Vn2  4M 5M 4Z Z
+268 Va   3Z    4M
+268 Vc   2Z    3M
+
+269 Vn1  5M   6M 5Z Z
+269 Vn2  4M   5M 4Z Z
+269 Va   4P*1  B  L P
+269 Vc   3P*1  B  L P
+
+270 Vn1  5M   6M 5Z   Z
+270 Vn2  4M   5M 4Z   Z
+270 Va   4Z*2    5M*1 O
+270 Vc   3Z*2    4M*1 O
+
+271 Vn1  5M   6M 5Z Z
+271 Vn2  4M   5M 4Z Z
+271 Va   3B*2     L
+271 Vc   2B*2     L
+
+272 Vn1  5M 6M 5Z Z
+272 Vn2  4M 5M 4Z Z
+272 Va   3Z    4M
+272 Vc   2Z    3M
+
+273 Vn1  5M   6M 5Z Z
+273 Vn2  4M   5M 4Z Z
+273 Va   4P*1  B  L P
+273 Vc   3P*1  B  L P
+
+274 Vn1  5Z 6M 5Z Z
+274 Vn2  4Z 5M 4Z Z
+274 Va   4M  P  B M
+274 Vc   3M  P  B M
+
+275 Vn1  5Z 6M 5Z Z
+275 Vn2  4Z 5M 4Z Z
+275 Va   4P  B  L P
+275 Vc   3P  B  L P
+
+276 Vn1  5Z   6M 4L*2
+276 Vn2  4Z   5M 3L*2
+276 Va   4M*2    3L
+276 Vc   3M*2    2L
+
+277 Vn1  5J  M
+277 Vn2  4J  M
+277 Va   3J  M
+277 Vc   3J 2M
+
+278 Vn1  5P M
+278 Vn2  4P M
+278 Va   3P M
+278 Vc   2P M
+
+279 Vn1  5P*1 B L Z
+279 Vn2  4P*1 B L Z
+279 Va   3P*1 B L Z
+279 Vc   2P*1 B L Z
+
+280 Vn1  6J*2 5L
+280 Vn2  5J*2 4L
+280 Va   4J*2 3L
+280 Vc   3J*2 2L
+
+281 Vn1  5Z 6M
+281 Vn2  4Z 5M
+281 Va   3Z 4M
+281 Vc   2Z 3M
+
+282 Vn1  6R J
+282 Vn2  5R J
+282 Va   4R J
+282 Vc   3R J
+
+283 Vn1  5P*1 B L P
+283 Vn2  4P*1 B L P
+283 Va   3P*1 B L P
+283 Vc   2P*1 B L P
+
+284 Vn1  5M*2   4L
+284 Vn2  4M   R  J 5J
+284 Va   3M*4
+284 Vc   2M*2    L
+
+285 Vn1  5J      M
+285 Vn2   O   4Z L  5L
+285 Va   3J*2    L_
+285 Vc   2M      J
+
+286 Vn1   5P     M
+286 Vn2    O 5R 4L 5L
+286 Va   _3L     L
+286 Vc    2R     J
+
+287 Vn1  5P*1  B  L  Z
+287 Vn2   O   4R 3L 5R
+287 Va   3B*1  P  M  R
+287 Vc   2R*1  M  P  B
+
+288 Vn1  6J*2    5L
+288 Vn2   O   4R  J 5J
+288 Va   3J*2     L
+288 Vc   2L*2     P
+
+289 Vn1  5Z    6M
+289 Vn2   O 4P  M 5M
+289 Va   3Z     B
+289 Vc   2B     M
+
+290 Vn1  6R     J
+290 Vn2   O 4Z  L  5M
+290 Va   3Z    4J
+290 Vc   2B     L_
+
+291 Vn1   5Z      6J
+291 Vn2    O   5F  M  J
+291 Va    4R*1 5R  J 4M
+291 Vc   _2L*4
+
+292 Vn1  6R       J
+292 Vn2   O   4B  L   M
+292 Va   3Z    O 4J  5J
+292 Vc   2L*2     L_
+
+293 Vn1   6R       M
+293 Vn2    O    4Z L  J
+293 Va    4BZ    O J 3L
+293 Vc   _2L*4_
+
+294 Vn1   6P      M
+294 Vn2    O   4D L 3L
+294 Va    3K   4K M 5M
+294 Vc   _2L*2    J
+
+295 Vn1  5Z    6J
+295 Vn2   O 4P  B 5B
+295 Va   3P  O  F 4F
+295 Vc   2R     J
+
+296 Vn1  5Z    L
+296 Vn2   O 4B P 5P
+296 Va   3F  O P 4D
+296 Vc   2R    K
+
+297 Vn1  5M     Z
+297 Vn2   O 4P  M 5M
+297 Va   3L  O  B 4B
+297 Vc   2M    3M
+
+298 Vn1  6J    5L
+298 Vn2   O 4P  M  5M
+298 Va   3M  O 4J  5J
+298 Vc   2L     L_
+
+299 Vn1   5Z        6J
+299 Vn2    O    3BR 4J 5J
+299 Va    3B    4F   M 3L
+299 Vc   _2L*4_
+
+300 Vn1   6R      J
+300 Vn2    O   5F M   J
+300 Va    3BZ  4B L  5M
+300 Vc   _2L*2    L_
+
+301 Vn1   6R        M
+301 Vn2    O    3Z  L 4L
+301 Va    4BZ    O 3J 4J
+301 Vc   _2L*4_
+
+302 Vn1   6P       M
+302 Vn2   4K   5K  M 4M
+302 Va    4D    D 3L 4L
+302 Vc   _2L*2     J
+
+303 Vn1  5Z    6J
+303 Vn2   O 4P  F 5F
+303 Va   3P  O  B 4B
+303 Vc   2R     J
+
+304 Vn1  5Z     L
+304 Vn2   O 4P 3Z 4Z
+304 Va   3P  O 4P 3Z
+304 Vc   2R     K
+
+305 Vn1  5M      Z
+305 Vn2   O  4J 3Z 4Z
+305 Va   3JL 4L  M 5R
+305 Vc   2M      B
+
+306 Vn1  6J    5L
+306 Vn2   O 4R  M 5M
+306 Va   4M 3Z  J 4J
+306 Vc   2L    3J
+
+307 Vn1  6R*1 5Z   Z*2
+307 Vn2   O   5P   M    O
+307 Va   3Z    O*2     4R*1
+307 Vc   3M        B
+
+308 Vn1  6M*1  J   J*2
+308 Vn2   O   4P   M    O
+308 Va   4J    O*2     5J*1
+308 Vc   3M        L
+
+309 Vn1  6R*1 5Z    Z Z
+309 Vn2   O   5P    M O
+309 Va   4B    O*2    B*1
+309 Vc   3M        4R
+
+310 Vn1  6M  L    L*2
+310 Vn2   O 4P    M    O
+310 Va   4J  O*2      5M*1
+310 Vc   3M      4J
+
+311 Vn1  6R*1 5Z   Z*2
+311 Vn2   O   5P   M   O
+311 Va   4B    O*2     R*1
+311 Vc   3M        B
+
+312 Vn1  6M*1  J   J*2
+312 Vn2   O   4P   M    O
+312 Va   4J    O*2     5J*1
+312 Vc   3M        L
+
+313 Vn1  6R*1 5Z    Z Z
+313 Vn2   O   5P    M O
+313 Va   4B    O*2    B*1
+313 Vc   3M        4R
+
+314 Vn1  6J 5L    L*2
+314 Vn2   O 4P    M    M
+314 Va   4L  O*2      3M*1
+314 Vc   3M      4J
+
+315 Vn1   O      6R*1 5Z
+315 Va   3B*2    4M
+315 Vc   3R*1 2Z  Z*2
+
+316 Vn1   O*2   6M*1 J
+316 Vn2  4J*2    L
+316 Vc   3M*1 J  J*2
+
+317 Vn1   O*2    6R*1 5Z
+317 Va   4M      5R
+317 Vc   3R*1 2Z  Z    Z
+
+318 Vn1   O*2   6M*1 L
+318 Vn2  5J      L
+318 Va    O     4J
+318 Vc   3M   L  L*2
+
+319 Vn1   O*2   5L*1 P
+319 Va   3K      Z
+319 Vc   2L*1 P  P*2
+
+320 Vn1   O*2   5Z*1 B
+320 Vn2  3B     4M
+320 Vc   2Z*1 B  B*2
+
+321 Vn1   O*2   5L*1 P
+321 Va   4K      Z
+321 Vc   2L*1 P  P   P
+
+322 Vn1   O*2    5Z*1 6M
+322 Vn2  4B      5M
+322 Va    O      4B
+322 Vc   2Z   3M  M*2
+
+323 Vn1   O*2   5L*1 P
+323 Va   4K      Z
+323 Vc   2L*1 P  P   P
+
+324 Vn1   O*2    5Z*1 6M
+324 Vn2  4B      5M
+324 Va    O      4B
+324 Vc   2Z   3M  M*2
+
+325 Vn1   O*2   5L*1 P
+325 Vn2  4Z     5L
+325 Va   4K      Z
+325 Vc   2L*1 P  P   P
+
+327 Vn1   O*2     4L*1 O
+327 Vn2  4L*1 O*3
+
+328 Vn1  4P   O*3
+328 Vn2   O*2     4P*1 O
+
+329 Vn2   O*2     4K*1 O
+329 Va   4K*1 O*3
+
+330 Va   O*2     4P*1 O
+330 Vc  4P   O*3
+
+331 Vn1   O*2     4Z*1 O
+331 Va   4Z   O*3
+
+332 Vn2  4B   O*3
+332 Va    O*2     4B*1 O
+
+333 Vn1  4M   O*3
+333 Vn2   O*2     4M*1 O
+333 Vc   2Z*1 B    M   B
+
+334 Vn2   O*2     4B*1 O
+334 Va   4B   O*3
+
+335 Vn1  4Z*1 B   M B
+335 Vn2  3B   Z   Z B
+335 Va   3M*1 B   B M
+335 Vc   4M   O*3
+
+336 Vn1  4Z*2     5M
+336 Vn2  3B   Z    Z 4Z
+336 Va   3M   B    B 4B
+336 Vc   4M*1 O*3
+
+337 Vn1  5K*1 M   P B
+337 Vn2  4L   B   P M
+337 Va   4P   M   K J
+337 Vc   3Z*1 O*3
+
+338 Vn1  5L   O*3
+338 Vn2  4K   K    M P
+338 Va   3Z   Z   4J K
+338 Vc   3Z*1 O*3
+
+339 Vn1  5B*1 P   M K
+339 Vn2  4B   B   L Z
+339 Va   4M   M   P B
+339 Vc   4M*1 O*3
+
+340 Vn1  5J*2     P
+340 Vn2  5J   M   K J
+340 Va   4L   L   L L
+340 Vc   3L*1 O*3
+
+341 Vn1  5B*1  B B B
+341 Vn2  5D    K K K
+341 Va   4K   5D D D
+341 Vc   3B*1 4B B B
+
+342 Vn1  5B  O*3
+342 Vn2  5K 4B   B B
+342 Va   5D 3B   B B
+342 Vc   4B  O*3
+
+343 Vn1  5Z*1  B   M B
+343 Vn2  4B    Z   Z B
+343 Va   3B   4B   B M
+343 Vc   4M*1  O*3
+
+344 Vn1  5Z*2      6M
+344 Vn2  4B   5B   4Z B
+344 Va   4M    Z    B M
+344 Vc   4M*1  O*3
+
+345 Vn1  6K*1 M   P B
+345 Vn2  4L   B   P M
+345 Va   4P   M   K J
+345 Vc   3Z*1 O*3
+
+346 Vn1  6L    O*3
+346 Vn2  4K   5K    M P
+346 Va   3Z   4Z    Z Z
+346 Vc   3Z*1  Z   4J K
+
+347 Vn1  6B*1  P M  K
+347 Vn2  5B    B L  Z
+347 Va   4Z   5M M 4Z
+347 Vc   4M    M P  B
+
+348 Vn1  6J*2   P
+348 Vn2  5M   P P P
+348 Va   5J   J J J
+348 Vc   4L   L L L
+
+349 Vn1  6B*1 B B B
+349 Vn2  5K   K K K
+349 Va   5D   D D D
+349 Vc   4B   B B B
+
+350 Vn1  6B  O*3
+350 Vn2  5K 4B   B B
+350 Va   5D 3B   B B
+350 Vc   4B  O*3
+
+351 Vn1  5K*1  D   4B 5D
+351 Vn2  4D    K    K  D
+351 Va   3B   4D    D 3B
+351 Vc   4B*1  O*3
+
+352 Vn1  5K*2      B
+352 Vn2  4D    K   K  D
+352 Va   3B   4D   D 3B
+352 Vc   3B*1  O*3
+
+353 Vn1  5M*1  J   4B 5J
+353 Vn2  4J    M    M  J
+353 Va   3B   4J    J 3B
+353 Vc   4J*1  O*3
+
+354 Vn1  5M*2      L
+354 Vn2  4J    M   M  J
+354 Va   3L   4J   J 3L
+354 Vc   3J*1  O*3
+
+355 Vn1  5P*1  K   4Z 5K
+355 Vn2  4P    P    P  K
+355 Va   3Z   4K    K 3Z
+355 Vc   3P*1  O*3
+
+356 Vn1  5P*2      Z_
+356 Vn2  4P    P   P   KP
+356 Va   3Z   4K   K  3Z
+356 Vc   3K*1  O*3
+
+357 Vn1  _5Z*1 P Z*2_
+
+358 Vn1  _5Z*1  O*3
+358 Vn2    O   4P   Z*2_
+
+359 Vn2  _4Z*1  O*3
+359 Va     O   3P   Z*2_
+
+360 Va  _3Z*1  O*3
+360 Vc    O*1 2P   Z*2_
+
+361 Vn1    O*1 5S   Z*2_
+361 Vc   _2Z*1  O*3
+
+362 Vn1  _5Z*1  O*3
+362 Vn2    O*1 4S   Z*2_
+
+363 Vn2  _4Z*1  O*3
+363 Va     O*1 3S   Z*2_
+
+364 Va  _3Z*1  O*3
+364 Vc    O*1 2S   Z*2_
+
+365 Vn1    O*3/2     5B/2 Z*1 Z_
+365 Vc   _2Z*1   O*3
+
+366 Vn1  _5Z     O*3
+366 Vn2    O*3/2     4B/2 Z*1 Z_
+
+367 Vn2  _4Z     O*3
+367 Va     O*3/2     3B/2 Z*1 Z_
+
+368 Va  _3Z     O*3
+368 Vc    O*3/2     2B/2 Z*1 Z
+
+369 Va   O*2    4K*1 3Z
+369 Vc  3K   2Z  B    Z
+
+370 Vn1   O*2    4K*1 3Z
+370 Vn2  4K*1 3Z  B    Z
+370 Va   3B    Z  O*2
+370 Vc   3K    O  B    O
+
+371 Vn1  3B    Z  O*2
+371 Vn2   O*2    4K*1 3Z
+371 Va   4K*1 3Z  B    Z
+371 Vc   3Z    O 4K    O
+
+372 Vn1  4K*1 3Z  B    Z
+372 Vn2  3B    Z  O*2
+372 Va    O*2    4K*1 3Z
+372 Vc   4B    O  B    O
+
+373 Vn1  5K 4Z    B    Z
+373 Vn2   O      4K*1 3Z
+373 Va   3B  Z    Z    B
+373 Vc   4B  O*3
+
+374 Vn1  5K*2      B
+374 Vn2  4Z   5K   K K
+374 Va   4B    Z   Z Z
+374 Vc   4B*1  O*3
+
+375 Vn1  5S*1  B   T Z
+375 Vn2  5J   4Z   S B
+375 Va   4T    B   K K
+375 Vc   4K*1  O*3
+
+376 Vn1  6J   5Z  T 6J^
+376 Vn2  4T    Z 5S  S^
+376 Va   4S    B  T  T^
+376 Vc   4K*1  K  K  K^
+
+377 Vn1  5Z  B   M B
+377 Vn2  5B 4Z   Z B
+377 Va   4B  B   B M
+377 Vc   4M  O*3
+
+378 Vn1  5Z*2     6M
+378 Vn2  4B   Z    Z B
+378 Va   4M   B    B M
+378 Vc   4M*1 O*3
+
+379 Vn1  6K*1 M   P B
+379 Vn2  4L   B   P M
+379 Va   4P   M   K J
+379 Vc   3Z*1 O*3
+
+380 Vn1  6L    O*3
+380 Vn2  4K   5K    M P
+380 Va   3Z   4Z    Z Z
+380 Vc   3Z*1  Z   4J K
+
+381 Vn1  6B*1 P M K
+381 Vn2  5M   M M M
+381 Va   4Z   B L Z
+381 Vc   4M   M P B
+
+382 Vn1  6J*2    P
+382 Vn2  5M    J J 4P
+382 Va   5J   4M M  J
+382 Vc   4L   3L T  O
+
+383 Vn1  6K*1 M J K
+383 Vn2  4P   Z T L
+383 Va   4K   P P P
+383 Vc   3Z   O P O
+
+384 Vn1  5Z*2   6M
+384 Vn2  4P   P  M  Z
+384 Va   4K   K 3Z 4B
+384 Vc   3L   O  B  O
+
+385 Vn1  6M*1  K  J K
+385 Vn2  4Z   5L  L L
+385 Va   4B    P  P P
+385 Vc   3Z    O 2Z O
+
+386 Vn1  6M 5K M P
+386 Vn2  5B 4Z Z Z
+386 Va   3Z 4L B P
+386 Vc   3M 4P M K
+
+387 Vn1  5B  P M  K
+387 Vn2  4Z  Z Z  Z
+387 Va   4B 3Z Z 4M
+387 Vc   4M 3L B  O
+
+388 Vn1  5J K M  P
+388 Vn2  4L P P 5J
+388 Va   4M J J  P
+388 Vc   3L O T  O
+
+389 Vn1  5K M J K
+389 Vn2  4Z Z T L
+389 Va   4P P P P
+389 Vc   3Z O P O
+
+390 Vn1  4Z 5J  K M
+390 Vn2  4P  P  P B
+390 Va   4K  K 3Z B
+390 Vc   3L  O  B O
+
+391 Vn1  5M  K  J  K
+391 Vn2  3Z  L 4L  L
+391 Va   3B  P  P 4P
+391 Vc   3Z 2Z  Z  Z
+
+392 Vn1  5P  M  K M
+392 Vn2  4M 3Z 4Z Z
+392 Va   3Z  B 4B B
+392 Vc   3B 2B  B B
+
+393 Vn1  5B  P F P
+393 Vn2  4Z  Z Z Z
+393 Va   4P 3Z Z Z
+393 Vc   3K 2K K K
+
+394 Vn1  5L  B P B
+394 Vn2  4Z  Z Z Z
+394 Va   3Z  Z Z Z
+394 Vc   3M 2M M M
+
+395 Vn1  5Z  L  B  L
+395 Vn2  4L 5JM JM JM
+395 Va   4M  JM JM JM
+395 Vc   4J 3J  J  J
+
+396 Vn1  6J  5Z  T  Z
+396 Vn2  4ZM  ZM ZM ZM
+396 Va   3ZM  ZM ZM ZM
+396 Vc   3B  2B  B  B
+
+397 Vn1  6R  J   M  K
+397 Vn2  5JM JM 4ZM PK
+397 Va   4JM JP 3ZB ZL
+397 Vc   2L  T   Z  Z
+
+398 Vn1  6M  O*3
+398 Vn2  4MM B   B  K
+398 Va   3ZB B   B 4D
+398 Vc   3M  O*2   4B*1
+
+399 Vn1  5K*1  D   4B 5D
+399 Vn2  4D    K    K  D
+399 Va   3B   4D    D 3B
+399 Vc   4B    O*3
+
+400 Vn1  5K*2      B
+400 Vn2  4D    K   K  D
+400 Va   3B   4D   D 3B
+400 Vc   3B*1  O*3
+
+401 Vn1  5M*1  J   4B 5J
+401 Vn2  4J    M    M  J
+401 Va   3B   4J    J 3B
+401 Vc   4J*1  O*3
+
+402 Vn1  5M*2      L
+402 Vn2  4J    M   M  J
+402 Va   3L   4J   J 3L
+402 Vc   3J*1  O*3
+
+403 Vn1  5P*1  K   4Z 5K
+403 Vn2  4P    P    P  K
+403 Va   3Z   4K    K 3Z
+403 Vc   3P*1  O*3
+
+404 Vn1  5P*2      Z_
+404 Vn2  4P    P   P   KP
+404 Va   3Z   4K   K  3Z
+404 Vc   3K*1  O*3
+
+405 Vn1  _5Z*1 P Z*2_
+
+406 Vn1  _5Z*1  O*3
+406 Vn2    O   4P   Z*2_
+
+407 Vn2  _4Z*1  O*3
+407 Va     O   3P   Z*2_
+
+408 Va  _3Z*1  O*3
+408 Vc    O*1 2P   Z*2_
+
+409 Vn1    O*1 5S   Z*2_
+409 Vc   _2Z*1  O*3
+
+410 Vn1  _5Z*1  O*3
+410 Vn2    O*1 4S   Z*2_
+
+411 Vn2  _4Z*1  O*3
+411 Va     O*1 3S   Z*2_
+
+412 Va  _3Z*1  O*3
+412 Vc    O*1 2S   Z*2_
+
+413 Vn1    O*3/2     5B/2 Z*1 Z_
+413 Vc   _2Z*1   O*3
+
+414 Vn1  _5Z     O*3
+414 Vn2    O*3/2     4B/2 Z*1 Z_
+
+415 Vn2  _4Z     O*3
+415 Va     O*3/2     3B/2 Z*1 Z_
+
+416 Va  _3Z     O*3
+416 Vc    O*3/2     2B/2 Z*1 Z
+
+417 Va   O*2    4K*1 3Z
+417 Vc  3K   2Z  B    Z
+
+418 Vn1   O*2    4K*1 3Z
+418 Vn2  4K*1 3Z  B    Z
+418 Va   3B    Z  O*2
+418 Vc   3K    O  B    O
+
+419 Vn1  3B    Z  O*2
+419 Vn2   O*2    4K*1 3Z
+419 Va   4K*1 3Z  B    Z
+419 Vc   3Z    O 4K    O
+
+420 Vn1  4K*1 3Z  B    Z
+420 Vn2  3B    Z  O*2
+420 Va    O*2    4K*1 3Z
+420 Vc   4B    O  B    O
+
+421 Vn1  5K 4Z    B    Z
+421 Vn2   O      4K*1 3Z
+421 Va   3B  Z    Z    B
+421 Vc   4B  O*3
+
+422 Vn1  5K*2      B
+422 Vn2  4Z   5K   K K
+422 Va   4B    Z   Z Z
+422 Vc   4B*1  O*3
+
+423 Vn1  5S*1  B   T Z
+423 Vn2  5J   4Z   S B
+423 Va   4T    B   K K
+423 Vc   4K*1  O*3
+
+424 Vn1  6J   5Z  T 6J^
+424 Vn2  4T    Z 5S  S^
+424 Va   4S    B  T  T^
+424 Vc   4K*1  K  K  K^
+
+425 Vn1  5Z  B   M B
+425 Vn2  5B 4Z   Z B
+425 Va   4B  B   B M
+425 Vc   4M  O*3
+
+426 Vn1  5Z*2     6M
+426 Vn2  4B   Z    Z B
+426 Va   4M   B    B M
+426 Vc   4M*1 O*3
+
+427 Vn1  6K*1 M   P B
+427 Vn2  4L   B   P M
+427 Va   4P   M   K J
+427 Vc   3Z*1 O*3
+
+428 Vn1  6L    O*3
+428 Vn2  4K   5K    M P
+428 Va   3Z   4Z    Z Z
+428 Vc   3Z*1  Z   4J K
+
+429 Vn1  6B*1 P M K
+429 Vn2  5M   M M M
+429 Va   4Z   B L Z
+429 Vc   4M   M P B
+
+430 Vn1  6J*2    P
+430 Vn2  5M    J J 4P
+430 Va   5J   4M M  J
+430 Vc   4L   3L T  O
+
+431 Vn1  6K*1 M J K
+431 Vn2  4P   Z T L
+431 Va   4K   P P P
+431 Vc   3Z   O P O
+
+432 Vn1  5Z*2   6M
+432 Vn2  4P   P  M  Z
+432 Va   4K   K 3Z 4B
+432 Vc   3L   O  B  O
+
+433 Vn1  6M*1  K  J K
+433 Vn2  4Z   5L  L L
+433 Va   4B    P  P P
+433 Vc   3Z    O 2Z O
+
+434 Vn1  6M 5K M P
+434 Vn2  5B 4Z Z Z
+434 Va   3Z 4L B P
+434 Vc   3M 4P M K
+
+435 Vn1  5B  P M  K
+435 Vn2  4Z  Z Z  Z
+435 Va   4B 3Z Z 4M
+435 Vc   4M 3L B  O
+
+436 Vn1  5J K M  P
+436 Vn2  4L P P 5J
+436 Va   4M J J  P
+436 Vc   3L O T  O
+
+437 Vn1  5K M J K
+437 Vn2  4Z Z T L
+437 Va   4P P P P
+437 Vc   3Z O P O
+
+438 Vn1  4Z 5J  K M
+438 Vn2  4P  P  P B
+438 Va   4K  K 3Z B
+438 Vc   3L  O  B O
+
+439 Vn1  5M  K  J  K
+439 Vn2  3Z  L 4L  L
+439 Va   3B  P  P 4P
+439 Vc   3Z 2Z  Z  Z
+
+440 Vn1  5P  M  K M
+440 Vn2  4M 3Z 4Z Z
+440 Va   3Z  B 4B B
+440 Vc   3B 2B  B B
+
+441 Vn1  5B  P F P
+441 Vn2  4Z  Z Z Z
+441 Va   4P 3Z Z Z
+441 Vc   3K 2K K K
+
+442 Vn1  5L  B P B
+442 Vn2  4Z  Z Z Z
+442 Va   3Z  Z Z Z
+442 Vc   3M 2M M M
+
+443 Vn1  5Z  L  B  L
+443 Vn2  4L 5JM JM JM
+443 Va   4M  JM JM JM
+443 Vc   4J 3J  J  J
+
+444 Vn1  6J  5Z  T  Z
+444 Vn2  4ZM  ZM ZM ZM
+444 Va   3ZM  ZM ZM ZM
+444 Vc   3B  2B  B  B
+
+445 Vn1  6R  J   M  K
+445 Vn2  5JM JM 4ZM PK
+445 Va   4JM JP 3ZB ZL
+445 Vc   2L  T   Z  Z
+
+446 Vn1  6M   O*3
+446 Vn2  4MM  O*3
+446 Va   3ZB 4M   3Z O
+446 Vc   3M   O*2    Z*1
+
+447 Vn1  4B*2       L
+447 Vn2  3B*2       L
+447 Va    O   4M   3Z O
+447 Vc   3M    O*2    Z*1
+
+448 Vn1  4Z      5M
+448 Vn2  3Z      4M
+448 Va    O 4M   3Z O
+448 Vc   3M  O*2    Z*1
+
+449 Vn1  5P*1  B    L P
+449 Vn2  4P*1  B    L P
+449 Va    O   4M   3Z O
+449 Vc   3M    O*2    Z*1
+
+450 Vn1  5Z*2    6M*1 O^
+450 Vn2  4Z*2    5M*1 O^
+450 Va    O   3Z  M   O^
+450 Vc   3M   2Z  M   O^
+
+451 Vn1  5P B L P
+451 Vc   4P B L P
+
+452 Vn1  5M*2   4L
+452 Vn2  5P   B  L P
+452 Va   4P   B  L P
+452 Vc   4M*2   3L
+
+453 Vn1  5J    M
+453 Vn2  5M*2 4L_
+453 Va   4M*2 3L_
+453 Vc   4J    M
+
+454 Vn1   5P  M*1 O^
+454 Vn2  _4L 5J*1 O^
+454 Va   _3L 4J*1 O^
+454 Vc    4P  M*1 O^
+
+455 Vn1  6R   5Z  Z*2
+455 Vn2   O*2    5B*1 M
+
+456 Vn1  6M*1 J  J*2
+456 Vn2   O*2   5L*1 M
+
+457 Vn1  6R*1 5Z  Z   Z
+457 Vn2   O*2    5B*1 M
+
+458 Vn1  6M   L  L*2
+458 Vn2   O*2   5L*1  J
+458 Va    O*2   4J*1 3L
+458 Vc    O*2   3J*1 2L
+
+459 Vn1   O      6R*1 5Z
+459 Vn2   O*2    5R*1 4Z
+459 Va   4R   3Z  Z    Z
+459 Vc   3R   2Z  Z    Z
+
+460 Vn1   O*2   6M*1 J
+460 Vn2   O*2   5M*1 J
+460 Va   4M   L  L*2
+460 Vc   3M   L  L*2
+
+461 Vn1   O*2    6R*1 5Z
+461 Vn2   O*2    5R*1 4Z
+461 Va   4R*1 3Z  Z    Z
+461 Vc   3R*1 2Z  Z    Z
+
+463 Va  4M J 3L 4J
+463 Vc  3M J 2L 3J
+
+465 Vn2  5M   O*3
+465 Va    O*2     5M*1 O
+
+466 Vn1  5J   O*3
+466 Vn2   O*2     5J*1 O
+
+467 Vn1   O*2     4Z*1 O
+467 Va   4Z   O*3
+
+468 Vn2   O*2     4B*1 O
+468 Vc   4B   O*3
+
+469 Vn1  4M   O*3
+469 Va    O*2     4M*1 O
+469 Vc   4Z*1 B    M   B
+
+470 Vn1  5Z*1 B    M   B
+470 Vn2  4B   O*3
+470 Va    O*2     4B*1 O
+470 Vc   4Z   B    M   B
+
+471 Vn1  5Z    B  M  B
+471 Vn2  5B*1  M 4Z 5M
+471 Va   5M   4Z  B  Z
+471 Vc   4Z    B  M  B
+
+472 Vn1  5Z*2   6M
+472 Vn2  5B   B  L B
+472 Va   5M   M  P M
+472 Vc   4Z   Z  Z Z
+
+473 Vn1  6K*1 M P B
+473 Vn2  5L   B P M
+473 Va   5P   M K J
+473 Vc   4Z   Z Z Z
+
+474 Vn1  6L O*3
+474 Vn2  5K J   4Z 5K
+474 Va   4Z L    B  P
+474 Vc   4Z Z    Z  Z
+
+475 Vn1  6B*1 P M K
+475 Vn2  5M   M P B
+475 Va   4B   B L Z
+475 Vc   4Z   Z Z Z
+
+476 Vn1  6J K M P
+476 Vn2  5B P M K
+476 Va   4Z L B P
+476 Vc   4Z Z Z Z
+
+477 Vn1  6K M J K
+477 Vn2  5K J J P
+477 Va   4P T L L
+477 Vc   4Z Z Z Z
+
+478 Vn1  5Z 6J K M
+478 Vn2  5P  M P B
+478 Va   4B  B B B
+478 Vc   4Z  Z Z Z
+
+479 Vn1  6M K  J K
+479 Vn2  5M P  L L
+479 Va   4B L 5P P
+479 Vc   4Z Z  Z Z
+
+480 Vn1  6M K J K
+480 Vn2  5B L L L
+480 Va   5M P P P
+480 Vc   4Z Z Z Z
+
+481 Vn1  6M K J K
+481 Vn2  5B L L L
+481 Va   5M P P P
+481 Vc   4Z Z Z Z
+
+482 Vn1  6M 5L B L
+482 Vn2  5B  P M P
+482 Va   5M 3Z Z Z
+482 Vc   4Z  Z Z Z
+
+483 Vn1  5Z L B L
+483 Vn2  5B P M P
+483 Va   3M P B P
+483 Vc   4Z Z Z Z
+
+484 Vn1  5Z L B L
+484 Vn2  5B P M P
+484 Va   3M P B P
+484 Vc   4Z Z Z Z
+
+485 Vn1  5Z L B L
+485 Vn2  5B P M P
+485 Va   3M P B P
+485 Vc   4Z Z Z Z
+
+486 Vn1  5Z L B L
+486 Vn2  5B P M P
+486 Va   3M P B P
+486 Vc   4Z Z Z Z
+
+487 Vn1  5Z  L B L
+487 Vn2  5B  P M P
+487 Va   3M  P B P
+487 Vc   4Z 2M M M
+
+488 Vn1  5B  P M P
+488 Vn2  5M 4Z B Z
+488 Va   3B  L Z L
+488 Vc   2M  P B P
+
+489 Vn1  5M 4Z  B  Z
+489 Vn2  4B  P 3Z 4P
+489 Va   3Z 4K  M 3M
+489 Vc   2B  Z 3M 2Z
+
+490 Vn1  4B  P  M P
+490 Vn2  4M 3Z  Z Z
+490 Va   3B  L 4M K
+490 Vc   3M  P  B Z
+
+491 Vn1  4M  P  B  P
+491 Vn2  3B  Z 4M 3Z
+491 Va   4B  P  M  P
+491 Vc   4M 3Z  B  Z
+
+492 Vn1  4B  Z 5M 4Z
+492 Vn2  4M  P  B  P
+492 Va   4M 3Z  B  Z
+492 Vc   3B  P  M  P
+
+493 Vn1  5M  P  B  P
+493 Vn2  4B  Z 5M 4Z
+493 Va   3B  P  M  P
+493 Vc   3M 2Z  B  Z
+
+494 Vn1  5B Z 6M 5Z
+494 Vn2  5M P  B  P
+494 Va   3M K  J  K
+494 Vc   2B P  M  P
+
+495 Vn1  6M O 4M O
+495 Vn2  5B O 4M O
+495 Va   3M O  M O
+495 Vc   2M O 4M O
+
+496 Vn1  6M   O*3
+496 Vn2  4MZB O*3
+496 Va   3MZB O*3
+496 Vc   2M   O*3
+
+497 Vn1  5B*1 O 3B O
+497 Vn2  4B*1 O 3B O
+497 Va   4B*1 O 3B O
+497 Vc   2B*1 O 4B O
+
+498 Vn1  5B O*3
+498 Vn2  4B O*3
+498 Va   3B O*3
+498 Vc   2B O*3
+
+section_title  VI. Adagio quasi un poco andante
+bpm            52
+bpb            3
+
+ 1 Vn1   O*1 4K*2_
+ 1 Vn2   O*1 3Z*2_
+ 1 Va    O*1 4B*2_
+ 1 Vc    O*1 3B*2_
+
+ 2 Vn1  _4K K*1
+ 2 Vn2  _3Z Z*1
+ 2 Va   _4B B*1
+ 2 Vc   _3B B*1
+
+ 3 Vn1  4K*2        K*1
+ 3 Vn2  4J*2       3Z*1
+ 3 Va   4S*7/4 K/4  B*1
+ 3 Vc   3T*2        B*1
+
+ 4 Vn1  4K  K   B
+ 4 Vn2  4J 3Z   BM
+ 4 Va   4T  Z*2
+ 4 Vc   3S  B   M
+
+ 5 Vn1  4M         3Z   4J
+ 5 Vn2  4J          K   3TK
+ 5 Va   4Z*3/4 T/4  B*1  S
+ 5 Vc   3J          K    K
+
+ 6 Vn1  3Z   O 5B
+ 6 Vn2  3BK 4Z  Z
+ 6 Va   4B   K  K_
+ 6 Vc   3B   B  B
+
+ 7 Vn1   5S*7/4 K/4  B*1
+ 7 Vn2   5J*2       4Z*1
+ 7 Va   _4K*2        K*1_
+ 7 Vc    3T*2        B*1
+
+ 8 Vn1   5T  Z*2
+ 8 Vn2   5J 4Z    Z
+ 8 Va   _4K  K    B
+ 8 Vc    3S  B   4M
+
+ 9 Vn1  5Z*3/4 L/4  B*1  S
+ 9 Vn2  5M         4Z   5J
+ 9 Va   4M          B    T
+ 9 Vc   4J          K    K_
+
+10 Vn1   5B*2     P*1
+10 Vn2   4Z*2    5J*1
+10 Va    4B*2     P*1
+10 Vc   _4K   3B  T_
+
+11 Vn1    O*2           5M*1
+11 Va    4M*3/4 K/4 J*1  O
+11 Vc   _3T*2            Z*1_
+
+12 Vn1   5K*3/4 J/4 4Z*1  O
+12 Va     O*2            4K*1
+12 Vc   _3Z*2             S*1_
+
+13 Vn2    O*2            5J*1
+13 Va    4J*3/4 3Z/4 T*1 4K_
+13 Vc   _3S*2             B*1_
+
+14 Vn1    O         5Z*3/4 T/4  B*1
+14 Vn2   4Z*3/4 T/4  B*1        Z
+14 Va   _4K*3/4 J/4 3Z*1       4K
+14 Vc   _3B*2                   B*1
+
+15 Vn1  5S*7/4   K/4  B*1
+15 Vn2  5J     K     4Z
+15 Va   4K     J      K_
+15 Vc   3T*2          B*1
+
+16 Vn1   5T  Z*2
+16 Vn2   5J 4Z*2
+16 Va   _4K  K    B
+16 Vc    3S  B   4M
+
+17 Vn1  5Z*3/4 L/4 B*1  S
+17 Vn2  4M*1       B   5J
+17 Va   4L         Z    T
+17 Vc   4J         K    K_
+
+18 Vn1   5B*2     P*1
+18 Vn2   4Z*2    5J*1_
+18 Va    4B*2     J*1_
+18 Vc   _4K   3B  T_
+
+19 Vn1   5M*3/4 K/4  J*1 O
+19 Vn2  _5J         4P   O
+19 Va   _4J*2            M*1
+19 Vc   _3T*2            Z*1_
+
+20 Vn2    O*2            5K*1
+20 Va    4K*3/4 J/4 3Z*1  T_
+20 Vc   _3Z*2             S*1_
+
+21 Vn1    O*2            6J*1
+21 Vn2   5J*3/4 4Z/4 T*1  O
+21 Va   _3T*2            4K*1_
+21 Vc   _3S*2             B*1_
+
+22 Vn1   5Z*3/4 T/4  B*1        B
+22 Vn2    O         5K*3/4 J/4 4Z/2  Z
+22 Va   _4K*3/4 J/4 3Z*3/4 T/4  B/2 5K
+22 Vc   _3B*2                  4B*1
+
+23 Vn1  5S*7/4 K/4  B*1
+23 Vn2  5J*2       4Z*1
+23 Va   5K*2        K*1
+23 Vc   4T*2        B*1
+
+24 Vn1  5T  Z*2
+24 Vn2  5J 4Z    B
+24 Va   5M  K    M_
+24 Vc   4P 3Z   4M
+
+25 Vn1   5Z*3/4    L/4 B*1  S
+25 Vn2   4L/2    L     Z*1 5J
+25 Va   _5M/2   4M     B*1  T
+25 Vc    4J            K    K
+
+26 Vn1  5P*3/4 M/4 K*1  J
+26 Vn2  5D*2           4B*1
+26 Va   4L*3/4 B/4 P*1  M
+26 Vc   3B*3_
+
+27 Vn1   5D*3/4 4T/4 B/2 P   M 5L_
+27 Vn2   4P*3/4  M/4 K/2 D   J  MJ_
+27 Va    4K*3/4  J/4 D/2 K   J  J_
+27 Vc   _3B*3/2          B/2 L 2P
+
+28 Vn1  _5L  B_  B/4 B 6J  M  P 4D K*3/8 J/8
+28 Vn2  _4MJ MJ  MJ     MJ   5K    O
+28 Va   _4J  J   J      J     D    O
+28 Vc    2S  B  3J     2B     B    O
+
+section_title  VII. Allegro
+bpm            240
+bpb            4
+
+ 1 Vn1  4J*1 O*3
+ 1 Vn2  4J*1 O*3
+ 1 Va   3J*1 O*3
+ 1 Vc   2J*1 O*3
+
+ 2 Vn1   O*1 4J/2 M B*1 L/2 J
+ 2 Vn2   O*1 4J/2 M B*1 L/2 J
+ 2 Va    O*1 3J/2 M B*1 L/2 J
+ 2 Vc    O*1 2J/2 M B*1 L/2 J
+
+ 3 Vn1  4D*1 O*3
+ 3 Vn2  4D*1 O*3
+ 3 Va   3D*1 O*3
+ 3 Vc   2D*1 O*3
+
+ 4 Vn1   O*1 4D/2 K B*1 L/2 D
+ 4 Vn2   O*1 4D/2 K B*1 L/2 D
+ 4 Va    O*1 3D/2 K B*1 L/2 D
+ 4 Vc    O*1 2D/2 K B*1 L/2 D
+
+ 5 Vn1  4J*1 O       5J    O/2 K
+ 5 Vn2  4J*1 O/2 3BM  BM*1 O/2 BM
+ 5 Va   3J*1 O/2 4J   J*1  O/2 J
+ 5 Vc   2J*1 O/2 3J   J*1  O/2 J
+
+ 6 Vn1  5M*1  O/2 P  B*1  O/2 L
+ 6 Vn2  3BM*1 O/2 BM BM*1 O/2 BM
+ 6 Va   4J*1  O/2 J  J*1  O/2 J
+ 6 Vc   3J*1  O/2 J  J*1  O/2 J
+
+ 7 Vn1  5B*1  O      B    O/2 P
+ 7 Vn2  3BM*1 O/2 BM BM*1 O/2 BM
+ 7 Va   4J*1  O/2 J  J*1  O/2 J
+ 7 Vc   3J*1  O/2 J  J*1  O/2 J
+
+ 8 Vn1  5M*1  O/2 K  M*1  O/2 J
+ 8 Vn2  3BM*1 O/2 BM BM*1 O/2 BM
+ 8 Va   4J*1  O/2 J  J*1  O/2 J
+ 8 Vc   3J*1  O/2 J  J*1  O/2 J
+
+ 9 Vn1  5K*1  O       J    O/2 K
+ 9 Vn2  3BK*1 O/2  BM BM*1 O/2 BM
+ 9 Va   4D*1  O/2  J  J*1  O/2 J
+ 9 Vc   2B*1  O/2 3J  J*1  O/2 J
+
+10 Vn1  5M*1  O/2 P  B*1  O/2 T
+10 Vn2  3BM*1 O/2 BM BM*1 O/2 BM
+10 Va   4J*1  O/2 J  J*1  O/2 J
+10 Vc   3J*1  O/2 J  J*1  O/2 J
+
+11 Vn1  5Z*1  O      Z    O/2 B
+11 Vn2  3BK*1 O/2 BK BK*1 O/2 BK
+11 Va   3Z*1  O/2 Z  Z*1  O/2 Z
+11 Vc   3K*1  O/2 K  K*1  O/2 K
+
+12 Vn1  5T*1  O/2  B   T*1  O/2 S
+12 Vn2  4JK*1 O/2 3ZK 4JK*1 O/2 JK
+12 Va   3S*1  O/2  B   S*1  O/2 T
+12 Vc   3K*1  O/2  K   K*1  O/2 K
+
+13 Vn1  5B*1  O       L    O/2 B
+13 Vn2  3ZK*1 O/2 4DK DK*1 O/2 DK
+13 Va   3B*1  O/2  B  B*1  O/2 B
+13 Vc   2B*1  O/2  B  B*1  O/2 B
+
+14 Vn1  5P*1  O/2 M  P*1  O/2 K
+14 Vn2  4DK*1 O/2 DK DK*1 O/2 DK
+14 Va   3B*1  O/2 B  B*1  O/2 B
+14 Vc   2B*1  O/2 B  B*1  O/2 B
+
+15 Vn1  5M*1  O      P    O/2 M
+15 Vn2  3BM*1 O/2 BM BM*1 O/2 BM
+15 Va   4J*1  O/2 J  J*1  O/2 J
+15 Vc   2B*1  O/2 B  B*1  O/2 B
+
+16 Vn1  5K*1  O/2 J  K*1  O/2 D
+16 Vn2  3BP*1 O/2 BP BP*1 O/2 BP
+16 Va   4K*1  O/2 K  K*1  O/2 K
+16 Vc   2B*1  O/2 B  B*1  O/2 B
+
+17 Vn1  5J*1  O       L*3/2     S/2
+17 Vn2  3BM*1 O/2 BM 4R*1   O/2 R
+17 Va   4J*1  O/2 J  3L*1   O/2 L
+17 Vc   3J*1  O/2 J   P*1   O/2 P
+
+18 Vn1  5P*3/2 M/2  P*1 R
+18 Vn2   O*2       4R*1 O/2 R
+18 Va    O*2       3L*1 O/2 L
+18 Vc    O*2       3P*1 O/2 P
+
+19 Vn1  5M*2  P*3/2     M/2
+19 Vn2   O*2 4M*1   O/2 M
+19 Va    O*2 4J*1   O/2 J
+19 Vc    O*2 3B*1   O/2 B
+
+20 Vn1  5R*3/2 J/2  R*3/2     D/2
+20 Vn2   O*2       4M*1   O/2 M
+20 Vc    O*2       3B*1   O/2 B
+
+21 Vn1  5J*3            6J*1
+21 Vn2  4M*3             M*1
+21 Va   4J*1 O/2 3B B*1  O/2 B
+21 Vc   3B*1 O*2         J*1
+
+22 Vn1  6D*2       5L
+22 Vn2  4P*2        L*1 P
+22 Va   3B*1 O/2 B  B*1 O/2 B
+22 Vc   3K*2        P
+
+23 Vn1  5B*3           6J*1
+23 Vn2  5D*2       J*1 4M
+23 Va   3B*1 O/2 B B*1  O/2 B
+23 Vc   3M*3            J*1
+
+24 Vn1  6D   J     K   M
+24 Vn2  4P   M     K   J
+24 Va   3B*1 O/2 B B*1 O/2 B
+24 Vc   3K   J     D   J
+
+25 Vn1  6K   O*2        J*1
+25 Vn2  4D   O*2        M*1
+25 Va   3B*1 O/2 B B*1  O/2 B
+25 Vc   2B   O*2       3J*1
+
+26 Vn1  6D*2       5L
+26 Vn2  4P*2        L*1 P
+26 Va   3B*1 O/2 B  B*1 O/2 B
+26 Vc   3K*2        P
+
+27 Vn1  5B*3           6J*1
+27 Vn2  5D*2       J*1  J
+27 Va   3B*1 O/2 B B*1  O/2 M
+27 Vc   3M*3            J*1
+
+28 Vn1  6M    K     J   D
+28 Vn2  5M    K     J   D
+28 Va   3B*1  O/2 P M*1 O/2 P
+28 Vc   2B   3D     J   K
+
+29 Vn1  6J   O*3
+29 Vn2  5J   O*3
+29 Va   3M*1 O/2 J J*1  JJ
+29 Vc   3J   O*2       2JJ*1
+
+30 Vn1   O      4P*1
+30 Vn2   O      4P*1
+30 Va   4D*2 3L
+30 Vab  3D*4
+30 Vc   3D*2 2L
+30 Vcb  2D*4
+
+31 Vn1  5D*2      J
+31 Vn2  4D*2      J
+31 Va   3DB*1 O*2   J*1
+31 Vc   2DB*1 O*2   J*1
+
+32 Va  3D J K M
+32 Vc  2D J K M
+
+33 Va  3K O*2 JJ*1
+33 Vc  2K O*2 JJ*1
+
+34 Vn1   O*3    5P*1
+34 Vn2   O*3    4P*1
+34 Va   4D*2 3L
+34 Vab  3D
+34 Vc   3D*2 2L
+34 Vcb  2D
+
+35 Vn1  6D*2      J
+35 Vn2  5D*2      J
+35 Va   3DB*1 O*2   J*1
+35 Vc   2DB*1 O*2   J*1
+
+36 Vn2   O*3     3B*1
+36 Va   3M   K J  D
+36 Vc   2M   K J  D
+
+37 Vn1   O*3     5D*1
+37 Vn2  4M   K J  D
+37 Va   3B   P M  K
+37 Vc   2B   P M  K
+
+38 Vn1  5B P M K
+38 Vn2  4J K M P
+38 Va   3M D J B
+38 Vc   2M K J D
+
+39 Vn1  5M K J  D
+39 Vn2  4M P M  K
+39 Va   3B L B 4P
+39 Vc   2J P B 4B
+
+40 Vn1  5J O*3
+40 Vn2  4J O/2 5M M*1 O/2 M
+40 Va   4M O/2 5J J*1 O/2 J
+40 Vc   4B O/2  B B*1 O/2 B
+
+41 Vn1   O*1 4J/2 M B*1 L/2 J
+41 Vn2  5M*1  O/2 M M*1 O/2 M
+41 Va   5J*1  O/2 J J*1 O/2 J
+41 Vc   4B*1  O/2 B B*1 O/2 B
+
+42 Vn1  4D*1 O*3
+42 Vn2  5P*1 O/2 P P*1 O/2 P
+42 Va   5K*1 O/2 K K*1 O/2 K
+42 Vc   4B*1 O/2 B B*1 O/2 B
+
+43 Vn1   O*1 4D/2 K B*1 L/2 D
+43 Vn2  5P*1  O/2 P P*1 O/2 P
+43 Va   5K*1  O/2 K K*1 O/2 K
+43 Vc   4B*1  O/2 B B*1 O/2 B
+
+44 Vn1  4J*1 O      5J   O/2 K
+44 Vn2  5M*1 O/2 4B  B*1 O/2 B
+44 Va   5J*1 O/2 4M  M*1 O/2 M
+44 Vc   4B*1 O/2  J  J*1 O/2 J
+
+45 Vn1  5M*1 O/2 P B*1 O/2 T
+45 Vn2  4B*1 O/2 B B*1 O/2 B
+45 Va   4M*1 O/2 M M*1 O/2 M
+45 Vc   4J*1 O/2 J J*1 O/2 J
+
+46 Vn1  5Z*2       6J*1 O/2 5Z
+46 Vn2  4B*1 O/2 Z  Z*1 O/2  Z
+46 Va   4Z*1 O/2 B  B*1 O/2  B
+46 Vc   4K*1 O/2 K  K*1 O/2  K
+
+47 Vn1  5Z/6 T*5/6 O/2  B  T*1 O/2 S
+47 Vn2  5J*1       O/2 4Z 5J*1 O/2 J
+47 Va   4S*1       O/2  B  S*1 O/2 T
+47 Vc   4K*1       O/2  K  K*1 O/2 K
+
+48 Vn1  5B*2        L*1 O/2 B
+48 Vn2  4Z*1 O/2 Z 5D*1 O/2 D
+48 Va   4B*1 O/2 K  K*1 O/2 K
+48 Vc   3B*1 O/2 B  B*1 O/2 B
+
+49 Vn1  5B/6 P*5/6 O/2 M  P*1 O/2 K
+49 Vn2  5D*1       O/2 J 4B*1 O/2 B
+49 Va   4K*1       O/2 J  D*1 O/2 D
+49 Vc   3B*1       O/2 B  B*1 O/2 B
+
+50 Vn1  5M*2       P*1 O/2 M
+50 Vn2  4B*1 O/2 B M*1 O/2 M
+50 Va   4J*1 O/2 J J*1 O/2 J
+50 Vc   3B*1 O/2 B B*1 O/2 B
+
+51 Vn1  5M/6 K*5/6 O/2 J K*1 O/2 D
+51 Vn2  4P*1       O/2 P P*1 O/2 P
+51 Va   4K*1       O/2 K K*1 O/2 K
+51 Vc   3B*1       O/2 B B*1 O/2 B
+
+52 Vn1  5J*1 O*3
+52 Vn2  4M*1 O*3
+52 Va   4J*1 O*3
+52 Vc   3B*2     L*1 O/2 B
+
+53 Va   4B*2       L*1 O/2 B
+53 Vab  4J*3           O*1
+53 Vc   3P*1 O/2 M P*1 O/2 M
+
+54 Vn2  4Z*2        5J*1 4Z
+54 Va   4P*1 O/2 3M  K*1  O/2  M
+54 Vc   3K*1 O/2  J 2Z*1  O/2 3J
+
+55 Vn1  5P*2       B*1 O/2 L
+55 Vn2  4Z   O/2 K M*1 O/2 P
+55 Va   3K*1 O/2 Z Z*1 O/2 Z
+55 Vc   2Z*1 O/2 L B*1 O/2 P
+
+56 Vn1  5B*2_   B/2 P M K
+56 Vn2  4B*2   3B_
+56 Va   3Z*4_
+56 Vc   2MZ*4_
+
+57 Vn1   5M   K J 4Z L B P M
+57 Vn2  _3B*4
+57 Va   _3Z
+57 Vc   _2MZ
+
+58 Vn1  4M*3/2 K/2 5Z*2
+58 Vn2  3L_
+58 Va   3Z_
+58 Vc   2PZ_
+
+59 Vn1   5Z  Z
+59 Vn2  _3L
+59 Va   _3Z
+59 Vc   _2PZ
+
+60 Vn1  5Z   6M
+60 Vn2  3B
+60 Va   4B*2  B/2 P M K
+60 Vc   2MZ
+
+61 Vn1  6B         Z
+61 Vn2  3B
+61 Va   4M  K J 3Z L B P M
+61 Vc   2MZ
+
+62 Vn1  5Z         6K
+62 Vn2  3L
+62 Va   3M*3/2 K/2 4Z*2
+62 Vc   2PZ_
+
+63 Vn1   6P  Z
+63 Vn2   3L
+63 Va    4Z  Z
+63 Vc   _2PZ
+
+64 Vn1  5Z    6M
+64 Vn2  5B*2_  B/2 P M K
+64 Va   4Z     B
+64 Vc   2MZ_
+
+65 Vn1   6B          Z
+65 Vn2   5M  K J 4Z  L B P M
+65 Va    4M         3Z
+65 Vc   _2MZ
+
+66 Vn1  5L_         L/2 B P M
+66 Vn2  4M*3/2 K/2 5Z*2
+66 Va   4Z          P
+66 Vc   2PZ_
+
+67 Vn1   5K  J 4Z L  Z L B P
+67 Vn2   5Z          Z
+67 Va    4K         3Z
+67 Vc   _2PZ
+
+68 Vn1  4P*3/2 M/2 6R*2
+68 Vn2  5Z          Z
+68 Va   3Z          Z
+68 Vc   2BZ*2       BZ
+
+69 Vn1  6R   R
+69 Vn2  4F*4
+69 Va   3Z*4
+69 Vc   3B*4
+
+70 Vn1  4Z*3/2 T/2 6M*2
+70 Vn2  4S
+70 Va   4M
+70 Vc   4J
+
+71 Vn1  6M M
+71 Vn2  4T
+71 Va   4J
+71 Vc   4S
+
+72 Vn1  6P    B*1 L
+72 Vn2  4L*2  B_
+72 Va   4K*2  M_
+72 Vc   4D*2 3Z_
+
+73 Vn1   6Z*2 5K
+73 Vn2  _4B    L*1 Z
+73 Va   _4M    P
+73 Vc   _3Z*4
+
+74 Vn1  5R   J
+74 Vn2  4Z*2 L
+74 Va   4B   M
+74 Vc   4M_
+
+75 Vn1   5K  M
+75 Vn2   4L  Z
+75 Va    4P  B_
+75 Vc   _4M_
+
+76 Vn1   5R    J_
+76 Vn2   4Z*4_
+76 Va   _4B*4
+76 Vc   _4M*2  F
+
+77 Vn1  _5J*4_
+77 Vn2  _4Z*1  J/2 F B*1  F/2 B
+77 Va    4BZ
+77 Vc    4F*3            3J/2 F
+
+78 Vn1  _5J*1 4P/2 L 5J*1 R/2 4P
+78 Vn2   4L*1  P/2 L 5J*1 R/2 4P
+78 Va    4J*1 3P/2 L 4J*1 R/2 3P
+78 Vc    3P*1 2P/2 L 3J*1 R/2 2P
+
+79 Vn1  4F*1 O*3
+79 Vn2  4F*1 O*3
+79 Va   3F*1 O*3
+79 Vc   2F*1 O*3
+
+80 Vn1   O*1 4F/2 B 5J*1 R/2 4F
+80 Vn2   O*1 4F/2 B 5J*1 R/2 4F
+80 Va    O*1 3F/2 B 4J*1 R/2 3F
+80 Vc    O*1 2F/2 B 3J*1 R/2 2F
+
+81 Vn1  4P*1 O       5P    O/2 B
+81 Vn2  4P*1 O/2  LJ  LJ*1 O/2 LJ
+81 Va   3P*1 O/2 4P   P*1  O/2 P
+81 Vc   2P*1 O/2 3P   P*1  O/2 P
+
+82 Vn1  5L*1  O/2 Z  6J*1  O/2 R
+82 Vn2  4LJ*1 O/2 LJ  LJ*1 O/2 LJ
+82 Va   4P*1  O/2 P   P*1  O/2 P
+82 Vc   3P*1  O/2 P   P*1  O/2 P
+
+83 Vn1  6J*1  O      J    O/2 5Z
+83 Vn2  4LJ*1 O/2 LJ LJ*1 O/2  LJ
+83 Va   4P*1  O/2 P  P*1  O/2  P
+83 Vc   3P*1  O/2 P  P*1  O/2  P
+
+84 Vn1  5L/6  Z L*2/3 O/2 B  L*1  O/2 P
+84 Vn2  4LJ*1         O/2 LJ LJ*1 O/2 LJ
+84 Va   4P*1          O/2 P  P*1  O/2 P
+84 Vc   3P*1          O/2 P  P*1  O/2 P
+
+85 Vn1  5B*1  O      P    O/2 B
+85 Vn2  4BJ*1 O/2 LJ LJ*1 O/2 LJ
+85 Va   4F*1  O/2 P  P*1  O/2 P
+85 Vc   3J*1  O/2 P  P*1  O/2 P
+
+86 Vn1  5L*1  O/2 Z  6J*1  O/2 K
+86 Vn2  4LJ*1 O/2 LJ  LJ*1 O/2 LJ
+86 Va   4P*1  O/2 P   P*1  O/2 P
+86 Vc   3P*1  O/2 P   P*1  O/2 P
+
+87 Vn1  6M*1  O       M    O/2 J
+87 Vn2  4BJ*1 O/2 BJ  BJ*1 O/2 BJ
+87 Va   4M*1  O/2 M   M*1  O/2 M
+87 Vc   3B*1  O/2 B  4B*1  O/2 B
+
+88 Vn1  6K/6  M K*2/3 O/2 J  K*1  O/2 D
+88 Vn2  4BD*1         O/2 BJ BD*1 O/2 BD
+88 Va   4P*1          O/2 M  P*1  O/2 P
+88 Vc   4B*1          O/2 B  B*1  O/2 B
+
+89 Vn1  6J*1  O      R    O/2 J
+89 Vn2  4BJ*1 O/2 BJ BJ*1 O/2 BJ
+89 Va   4M*1  O/2 F  F*1  O/2 F
+89 Vc   4J*1  O/2 J  J*1  O/2 J
+
+90 Vn1  5Z/6  6J 5Z*2/3 O/2  L Z*1 O/2 B
+90 Vn2  4BJ*1           O/2 5J J*1 O/2 J
+90 Va   4F*1            O/2  P B*1 O/2 F
+90 Vc   4J*1            O/2  J J*1 O/2 J
+
+91 Vn1  5L*1 O       Z    O/2 L
+91 Vn2  5J*1 O/2  J  J*1  O/2 J
+91 Va   4P*1 O/2  JP JB*1 O/2 JP
+91 Vc   4J*1 O/2 3J  J*1  O/2 J
+
+92 Vn1  5B/6 L B*2/3 O/2 P B*1 O/2 F
+92 Vn2  5J*1         O/2 J J*1 O/2 J
+92 Va   3Z*1         O/2 L Z*1 O/2 B
+92 Vc   3J*1         O/2 J J*1 O/2 J
+
+93 Vn1  5P*1  O*3
+93 Vn2  4PJ*1 O   5R O/2 J
+93 Va   3PL*1 O*3
+93 Vc   2P*1  O*3
+
+94 Vn1  5F*4
+94 Vn2  4Z*1 O/2 L Z*1 O/2 B
+
+95 Vn1  5P
+95 Vn2  4L*1 O  Z   O/2 L
+95 Va    O*2   5R*1 O/2 J
+
+96 Vn1  5B
+96 Vn2  4B*1 O/2 P B*1 O/2 F
+96 Va   4Z*1 O/2 L Z*1 O/2 B
+
+97 Vn1  5L*1 O      S   O/2 P
+97 Vn2  4P*1 O/2 P 5M*1 O/2 R
+97 Va   4J*1 O*3
+
+98 Vn1  5M*1   O/2  R M*1 O/2  J
+98 Vn2  5J*1   O/2 4P P*1 O
+98 Va   3T*4
+98 Vc    O*7/2                3P/2
+
+99 Vn1  5R*1   O          M   O/2 R
+99 Vn2   O*3/2       4P/2 P*1 O
+99 Va   3Z
+99 Vc   3P*1   O*5/2              P/2
+
+100 Vn1  5J*1   O/2   4Z   5J*1 O/2 4T
+100 Vn2   O*3/2       4P/2  P*1 O
+100 Va   4J
+100 Vc   3T*1   O*5/2                P/2
+
+101 Vn1  4Z*1   O/2   5Z   Z*1 O
+101 Vn2   O*3/2       5R/2 R*1 O
+101 Va   4R*1   O          R   O/2  J
+101 Vc   3Z*1   O*5/2              2Z/2
+
+102 Vn1   O*3/2       6R/2 R*1 O
+102 Vn2  4F*4
+102 Va   3Z*1   O/2    L   Z*1 O/2 B
+102 Vc   3J*1   O*5/2              J/2
+
+103 Vn1   O*3/2       6J/2 J*1 O
+103 Vn2  4P
+103 Va   3L*1   O          Z   O/2 L
+103 Vc   3J*1   O*5/2              J/2
+
+104 Vn1   O*3/2       6J/2 J*1 O
+104 Vn2  4B
+104 Va   3B*1   O/2    P   B*1 O/2 F
+104 Vc   3F*1   O*5/2              J/2
+
+105 Vn1   O*3/2     6J/2 5P*1 O
+105 Vn2  4L
+105 Va   4J*1   O*3
+105 Vc   2P*1   O        4S   O/2 P
+
+106 Vn1   O*3/2     5P/2 P*1 O
+106 Vn2  4T
+106 Va   4S*1   O/2  P   S*1 O/2 M
+106 Vc   4M*1   O/2  R   M*1 O/2 J
+
+107 Vn1   O*3/2   5P/2  P*1 O
+107 Vn2  4Z
+107 Va   4P*1   O       M   O/2 R
+107 Vc   4R*1   O      3S   O/2 P
+
+108 Vn1   O*3/2     5P/2  P*1 O
+108 Vn2  4PJ
+108 Va   4J*1   O/2 3Z   4J*1 O/2 3T
+108 Vc   3M*1   O/2  R    M*1 O/2  J
+
+109 Vn1  5P    O/2 Z 6D*1    O/2 5Z
+109 Vn2  4PR*2        PK*3/2      Z/2
+109 Va   3Z*1  O/2 Z  Z*1    O
+109 Vc   2Z*1  O*3
+
+110 Vn1  5L*1   O/2  S   L*1 O/2   P
+110 Vn2  3ZP*3_              ZP/2 5P
+110 Va    O*3/2     4Z/2 Z*1 O
+110 Vc   2K*4
+
+111 Vn1  5S*1   O      L   O/2   S
+111 Vn2  3ZS*3_            ZS/2 5S
+111 Va    O*3/2   4Z/2 Z*1 O
+111 Vc   2M
+
+112 Vn1  5P*1   O/2  M   P*1 O/2   K
+112 Vn2  3ZL*3_              ZL/2 5L
+112 Va    O*3/2     4Z/2 Z*1 O
+112 Vc   2P
+
+113 Vn1  5M*1   O/2 6M    M*1 O
+113 Vn2  3SMZ*1 O        5S   O/2  P
+113 Va    O*3/2     4Z/2  Z*1 O/2 3R
+113 Vc   2S
+
+114 Vn1   O*3/2     6M/2 M*1 O
+114 Vn2  5M*1   O/2  R   M*1 O/2 4PJ
+114 Va   3J*3_               J/2 4J
+114 Vc   2T
+
+115 Vn1   O*3/2     6R/2 M*1 O/2  R
+115 Vn2  4PR*1  O/2  P   S*1 O/2  P
+115 Va   3R*3_               R/2 4R
+115 Vc   2Z
+
+116 Vn1  6J*1  O/2 5Z 6J*1 O/2 5T
+116 Vn2  4P*1  O/2  P  P*1 O/2  P
+116 Va   3M*3_             M/2 4M
+116 Vc   3J
+
+117 Vn1  5Z*1 3Z/2 4R P*1 S/2 3Z
+117 Vn2  3Z*1  Z/2 4R P*1 S/2 3Z
+117 Va   4P*1 3Z/2 4R P*1 S/2 3Z
+117 Vc   3R*1 2Z/2 3R P*1 S/2 2Z
+
+118 Vn1  3T*1 O*3
+118 Vn2  3T*1 O*3
+118 Va   3T*1 O*3
+118 Vc   2T*1 O*3
+
+119 Vn1   O*1 3Z/2 4R P*1 S/2 3Z
+119 Vn2   O*1 3Z/2 4R P*1 S/2 3Z
+119 Va    O*1 3Z/2 4R P*1 S/2 3Z
+119 Vc    O*1 2Z/2 3R P*1 S/2 2Z
+
+120 Vn1  4J*1 J/2 M S*1 L/2 J
+120 Vn2  4J*1 J/2 M S*1 L/2 J
+120 Va   4J*1 J/2 M S*1 L/2 J
+120 Vc   3J*1 J/2 M S*1 L/2 J
+
+121 Vn1  4R*1  R/2 P L*1 Z/2 R
+121 Vn2  4R*1  R/2 P L*1 Z/2 R
+121 Va   4R*1 3R/2 P L*1 Z/2 R
+121 Vc   3R*1  R/2 P L*1 Z/2 R
+
+122 Vn1  4J*1 O*3
+122 Vn2  4J*1 O*3
+122 Va   3J*1 O*3
+122 Vc   3J*1 O*3
+
+123 Vn1   O*1 4J/2 M S*1 L/2  J
+123 Vn2   O*1 4J/2 M S*1 L/2 5S
+123 Va    O*1 3J/2 M S*1 L/2  J
+123 Vc    O*1 3J/2 M S*1 L/2  J
+
+124 Vn1  4R*1   R/2 P Z*1    O
+124 Vn2  5P   S P   M R   J  R   4Z
+124 Va   3R*1   O*2         4L/2  L
+124 Vc   3R*1   O*2         4P/2  P
+
+125 Vn1   O     4M/2 S 5J*1   O
+125 Vn2  5S   L  S   P  M   R M   J
+125 Va   4S*1    O*2          Z/2 Z
+125 Vc   4M*1    O*2          S/2 S
+
+126 Vn1   O     4P/2 L 5K*1   O
+126 Vn2  5L   Z  L   S  P   M P   K
+126 Va   4L*1    O*2          L/2 L
+126 Vc   4P*1    O*2          P/2 P
+
+127 Vn1   O      4S/2 Z 5M*1    O
+127 Vn2  5Z   6D 5Z   L  S   P  S   M
+127 Va   4S*1     O*2           S/2 S
+127 Vc   4M*1     O*2          3M/2 M
+
+128 Vn1   O     4K/2 Z 5P*1    O
+128 Vn2  5L   S  P   M  K   D 4Z   L
+128 Va   3K*1    O*2          4P/2 P
+128 Vc   2Z*1    O*2           Z/2 Z
+
+129 Vn1   O     4M/2 Z 5S*1     O
+129 Vn2  4S   P  M   R  D   3Z  L   S
+129 Va   3M*1    O*2           4S/2 S
+129 Vc   2M*1    O*2           4M/2 M
+
+130 Vn1  5M/2 P  M   R J   4Z 5J   4L
+130 Vn2   O*1   4J/2 M L*1     O
+130 Va   4M*1    O*2           S/2  S
+130 Vc   4J*1    O*2           M/2  M
+
+131 Vn1  5P   S  P   M R   J R   4Z
+131 Vn2   O     4R/2 P Z*1   O
+131 Va   4P*1    O*2         L/2  L
+131 Vc   4R*1    O*2         P/2  P
+
+132 Vn1  5S   L  S   P  M   J  R   J
+132 Vn2   O     4M/2 S 5J*1    O
+132 Va   4S*1    O*2          3S/2 S
+132 Vc   4M*1    O*2          3L/2 L
+
+133 Vn1  5L   Z  L   S  P   M  P   R
+133 Vn2   O     4P/2 L 5R*1    O
+133 Va   4P*1    O*2          3P/2 P
+133 Vc   3R*1    O*2           R/2 R
+
+134 Vn1  5S   P  M   R  J   4Z  L   S
+134 Vn2   O     4J/2 L 5M*1     O
+134 Va   4M*1    O*2           3M/2 M
+134 Vc   2L*1    O*2            L/2 L
+
+135 Vn1  4P   M  R   J 3Z   L  S    4P
+135 Vn2   O     4R/2 L 5P*1    O
+135 Va   3P*1    O*2           LP/2  LP
+135 Vc   2R*1    O*2          4R/2   R
+
+136 Vn1   O*1   4D/2 B 5K*1    O
+136 Vn2  5K/2 M  K   J  J   D  K   D
+136 Va   4P*1    O*2           P/2 P
+136 Vc   4D*1    O*2          3B/2 B
+
+137 Vn1   O     4J/2 B 5M*1   O
+137 Vn2  5M   P  M   K  K   J M   J
+137 Va   4M*1    O*2          M/2 M
+137 Vc   3J*1    O*2          J/2 J
+
+138 Vn1   O     4K/2 B 5P*1   O
+138 Vn2  5P   B  P   M  M   K P   K
+138 Va   4K*1    O*2          D/2 D
+138 Vc   2B*1    O*2          B/2 B
+
+139 Vn1   O     4M/2 5J B*1    O
+139 Vn2  5B   P  M    K J   4Z L    B
+139 Va   4J*1    O*2           JM/2 JM
+139 Vc   2M*1    O*2           B/2  B
+
+140 Vn1   O     4B/2 5K 6D*1    O
+140 Vn2  4P   M  K    J  D   3L B   4P
+140 Va   4D*1    O*2            K/2  K
+140 Vc   2B*1    O*2            B/2  B
+
+141 Vn1   O     4B/2 5M 6J*1    O
+141 Vn2  4M   P  B    L  Z   5J K   M
+141 Va   4J*1    O*2            J/2 J
+141 Vc   2B*1    O*2            B/2 B
+
+142 Vn1   O     4B/2 5M 6J*1    O
+142 Vn2  5B   P  M    K  J   4Z L   B
+142 Va   4M   K  J   3Z  L    B P   M
+142 Vc   2B*1    O*2            B/2 B
+
+143 Vn1   O     4B/2 5P 6K*1    O
+143 Vn2  4P   M  K    J  D   3L B   4P
+143 Va   3K   M  P    B  B   4D J    K
+143 Vc   2B*1    O*2            B/2  B
+
+144 Vn1  6M/2 K J   5Z L  B P    M
+144 Vn2  4M   P B    L Z 5J K    M
+144 Va   4J   K M    P B  L Z   5J
+144 Vc   2B*1   O*2         B/2  B
+
+145 Vn1  5B   L  B    P  B    M P   M
+145 Vn2   O*1   4B/2 5M 6J*1    O
+145 Va   3M   P  B    L  Z   4J K   M
+145 Vc   2B*1    O*2            B/2 B
+
+146 Vn1  5P   B  P    M  P   K M   K
+146 Vn2   O     4B/2 5P 6K*1   O
+146 Va   3K   M  P    B  B   P B   P
+146 Vc   2B*1    O*2           B/2 B
+
+147 Vn1  5M   P  M    K  M   J K    J
+147 Vn2   O     4B/2 5M 6J*1   O
+147 Va   3J   K  M    P  B   L Z   4J
+147 Vc   2B*1    O*2           B/2  B
+
+148 Vn1  4B*4_
+148 Vn2  4D/2  J D J D  J D J
+148 Va   3K    J K J K  J K J
+148 Vc   2B*2        P_
+
+149 Vn1  _4B/2  L B L B L B L
+149 Vn2   4D    J D J D J D J
+149 Va    3K    J K J K J K J
+149 Vc   _2P*4_
+
+150 Vn1   4B L B L B L B L
+150 Vn2   4D J D J D J D J
+150 Va    3K J K J K J K M
+150 Vc   _2P
+
+151 Vn1  4B*2       5B_
+151 Vn2  4D   J D J  D  J D J
+151 Va   3K   J K J  K  J K J
+151 Vc   2B*2        P_
+
+152 Vn1  _5B/2  L B L B L B L
+152 Vn2   4D    J D J D J D J
+152 Va    3K    J K J K J K J
+152 Vc   _2P*4_
+
+153 Vn1   5B L B L B L B L
+153 Vn2   4D J D J D J D J
+153 Va    3K J K J K J K M
+153 Vc   _2P
+
+154 Vn1  5B   L B L B L B L
+154 Vn2  4D   J D J D J D J
+154 Va   3K   J K J K J K M
+154 Vc   2B*2       P
+
+155 Vn1  5B L B L B L B L
+155 Vn2  4D J D J D J D J
+155 Va   3K J K J K J K M
+155 Vc   2B       P
+
+156 Vn1  5B L B L B L B L
+156 Vn2  4D J D J D J D J
+156 Va   3K J K J K J K M
+156 Vc   2B       P
+
+157 Vn1  5B   L B L B L B L
+157 Vn2  4D   J D J D J D J
+157 Va   3K   J K M K J K M
+157 Vc   2B*1   P   B   P
+
+158 Vn1  5B L B L B L B L
+158 Vn2  4D J D J D J D J
+158 Va   3K J K M K J K M
+158 Vc   2B   P   B   P
+
+159 Vn1  5B L B L B L B B
+159 Vn2  4D J D J D J D D
+159 Va   3K J K M K J K K
+159 Vc   2B   P   B   B
+
+160 Vn1  5B   L B   L  B   L B   L
+160 Vn2  4J*1   M/2 B 5J*1   M/2 B
+160 Va   3J*1   M/2 B 4J*1   M/2 B
+160 Vc   2J     O*3
+
+161 Vn1  5B   L  B    L  B    L B   L
+161 Vn2  6J*1    O/2 3BM BM*1   O/2 BM
+161 Va   5J*1    O/2 4J  J*1    O/2 J
+161 Vc    O*1   2J/2  M  B*1    L/2 J
+
+162 Vn1  5B    L  B   L B   L  B   L
+162 Vn2  3BP*1   4D/2 K P*1   5D/2 K
+162 Va   4K*1    3D/2 K P*1   4D/2 K
+162 Vc   2D*1     O*3
+
+163 Vn1  5B   L  B    L  B    L B   L
+163 Vn2  5P*1    O/2 3BP BP*1   O/2 BP
+163 Va   4P*1    O/2  K  K*1    O/2 K
+163 Vc    O*1   2D/2  K  B*1    L/2 D
+
+164 Vn1  5B*1   O*3
+164 Vn2  3BM*1  O/2 BM  BM*1 O/2 BM
+164 Va   4J*1  3M/2 B  4J*1  M/2 B
+164 Vc   2J*1   M/2 B  3J*1  M/2 B
+
+165 Vn1   O*1  5J/2 M  B*1  L/2 J
+165 Vn2  3BM*1  O/2 BM BM*1 O/2 BM
+165 Va   5J*1   O*3
+165 Vc   4J*1   O*3
+
+166 Vn1  5D*1   O*3
+166 Vn2  3BP*1  O/2 BP BP*1  O/2 BP
+166 Va   3B*1  4D/2 K  B*1  5D/2 K
+166 Vc   2B*1  3D/2 K  B*1  4D/2 K
+
+167 Vn1   O*1  5D/2  K  B*1  L/2 D
+167 Vn2  3BK*1  O/2  BK BK*1 O/2 BP
+167 Va   5P*1   O/2 4D  D*1  O/2 K
+167 Vc   4P*1   O/2 2B  B*1  O/2 B
+
+168 Vn1  5J*1  O      J    O/2  K
+168 Vn2  3BM*1 O/2 BM BM*1 O/2 4D
+168 Va   4J*1  O/2 J  J*1  O/2 3B
+168 Vc   2B*1  O/2 B  B*1  O/2  P
+
+169 Vn1  5M*1 O/2  P B*1 O/2  L
+169 Vn2  4J*1 O/2 3B B*1 O/2 4P
+169 Va   3B*1 O/2  P M*1 K
+169 Vc   2M*1 O/2  K J*1 O/2  D
+
+170 Vn1  5B*1 O     B   O/2 P
+170 Vn2  4M*1 O/2 M M*1 O/2 M
+170 Va   3M   O/2 M M*1 O/2 M
+170 Vc   2J*4
+
+171 Vn1  5M*1 O/2 K M*1 O/2 J
+171 Vn2  4P*1 O/2 P P*1 O/2 P
+171 Va   4J*1 O/2 J J*1 O/2 J
+171 Vc   2L
+
+172 Vn1  5K*1 O      P   O/2 M
+172 Vn2  4B*1 O/2 3B B*1 O/2 L
+172 Va   4D*1 O/2  D D*1 O/2 J
+172 Vc   2B*1 O*3
+
+173 Vn1  5K*1 O/2 J D*1 O/2 4L
+173 Vn2  4D*1 O/2 J K*1 O/2  KP
+173 Va   4K*1 O/2 M P*1 O/2 3B
+
+174 Vn1  4B*1  O/2 B  B*1 O/2 B
+174 Vn2  4KP*1 O     5P   O/2 M
+174 Va   3B*4
+
+175 Vn1  4B*1 O/2 B B*1 O/2 B
+175 Vn2  5K*1 O/2 J K*1 O/2 D
+175 Va   4P
+
+176 Vn1  4B*1 O/2 B  M*1 O/2 P
+176 Vn2  5J*1 O/2 B  B*1 O/2 P
+176 Va   4M*1 O     3J   O/2 K
+
+177 Vn1  4B*1 O/2 L M*1 O/2 P
+177 Vn2  5M*1 O/2 K J*1 O/2 D
+177 Va   3M*1 O/2 P B*1 O/2 L
+
+178 Vn1  4M*1 O/2  JM  JM*1 O/2 JM
+178 Vn2  5J*4
+178 Va   3B*1 O/2 4B  5M*1  O/2 K
+178 Vc    O*2         2B*1  O/2 P
+
+179 Vn1  4JM*1 O/2 JM JM*1 O/2  JM
+179 Vn2  5L
+179 Va   5J*1  O/2 D  J*1  O/2 3M
+179 Vc   2M*1  O/2 K  M*1  O/2  J
+
+180 Vn1  4KP*1 O/2 KP D*1 O/2 J
+180 Vn2  5B*1  O*3
+180 Va   3P*1  O      P   O/2 P
+180 Vc   2D*1  O      B   O/2 L
+
+181 Vn1  4K*1 O/2 M P*1 O/2 B
+181 Va   3P*1 O/2 M K*1 O/2 J
+181 Vc   3D*1 O/2 J K*1 O/2 M
+
+182 Vn1  4B*4
+182 Vn2  4K*1 O/2 K  K*1 O/2 J
+182 Va   3D*1 O     4P   O/2 M
+182 Vc   3P*1 O*3
+
+183 Vn1  5P
+183 Vn2  4D*1 O/2 M P*1 O/2 K
+183 Va   4K*1 O/2 J K*1 O/2 D
+
+184 Vn1  5F*3           P*1
+184 Vn2  4F*1 O/2 Z Z*1 O/2 L
+184 Va   4R*1 O/2 J R*1 O/2 J
+184 Vc   3J*4
+
+185 Vn1  5F*2       R
+185 Vn2  4B*1 O/2 P B*1  J
+185 Va   3Z*1 O/2 L Z*1 4F
+185 Vc   3Z
+
+186 Vn1  5J*3     P*1
+186 Vn2  4F*2 P*1 P
+186 Va   4J*3     J*1
+186 Vc   3L*3     L*1
+
+187 Vn1  5F    P B L
+187 Vn2  4J*4_
+187 Va   3Z    L B P
+187 Vc   3B    P F P
+
+188 Vn1   5B   O*2 P*1
+188 Vn2  _4J
+188 Va    3F*4
+188 Vc    3J*4
+
+189 Vn1  5F*2 R
+189 Vn2  3B*3   4J*1
+189 Va   3M*3    J*1
+189 Vc   3Z
+
+190 Vn1  5J*3     P*1
+190 Vn2  4F*2 P*1 J_
+190 Va   3F*2 P*1 L
+190 Vc   3L*3     P*1
+
+191 Vn1   5L    B P F
+191 Vn2  _4J   3Z L Z
+191 Va    3P    B P B
+191 Vc    3J*4
+
+192 Vn1  5P   O*3
+192 Vn2  3L   O*3
+192 Va   3J   B   P P
+192 Vc   2L*1 B   P P
+
+193 Vn1   O     4F*1
+193 Vn2   O     3B*1
+193 Va   3F*2 R
+193 Vc   2F*2 R
+
+194 Vn1  4B*2 L*1 O
+194 Vn2  4F*2 P*1 O
+194 Va   3J*3     P*1
+194 Vc   2J*3     P*1
+
+195 Va  3F P B L
+195 Vc  2F P B L
+
+196 Va  3B*3 P*1
+196 Vc  2B*3 P*1
+
+197 Vn1   O*3   5F*1
+197 Vn2   O*3   3B*1
+197 Va   3F*2 R
+197 Vc   2F*2 R
+
+198 Vn1  5B*2 L*1 O
+198 Vn2  4F*2 P*1 O
+198 Va   3J*3     P*1
+198 Vc   2J*3     P*1
+
+199 Va  3L B P F
+199 Vc  2L B P F
+
+200 Vn2   O*3     4P*1
+200 Va   3Z   L B  P
+200 Vc   2Z   L B  P
+
+201 Vn2  4L  B P F
+201 Va   4J 3Z L B
+201 Vc   3J 2Z L B
+
+202 Vn1   O*3      6J*1
+202 Vn2  4Z   L  B  P
+202 Va   4R   J 3Z  L
+202 Vc   3R   J 2Z  L
+
+203 Vn1  5Z     O/2    L Z*1   O/2 B
+203 Vn2  4B/2 L B      P B   F P   F
+203 Va   3B     O*5/2              J/2
+203 Vc   3J     O/2   4J J*1   O/2 J
+
+204 Vn1  5L*2           Z*1   O/2 L
+204 Vn2  4P   B P     F P   L B   P
+204 Va   3J*1   O*5/2             J/2
+204 Vc   4J*1   O/2   J J*1   O/2 J
+
+205 Vn1  5B*1     O/2   P B*1   O/2 F
+205 Vn2  4Z   5J 4Z     L Z   B L   B
+205 Va   3J*1     O*5/2             J/2
+205 Vc   4J*1     O/2   J J*1   O/2 J
+
+206 Vn1  5P*2           Z*1   O/2 L
+206 Vn2  4L   Z L     B L   P S   P
+206 Va   3J*1   O*5/2             R/2
+206 Vc   4J*1   O/2   J J*1   O/2 R
+
+207 Vn1  5S*1   O/2   P S*1   O/2 M
+207 Vn2  4M   P M     R M   J R   J
+207 Va   4J*1   O*5/2             S/2
+207 Vc   3L*1   O/2   L L*1   O/2 L
+
+208 Vn1  5P   R M     P S L S   P
+208 Vn2  4R*1   O       R   O/2 J
+208 Va   4P*1   O*5/2           P/2
+208 Vc   3L*1   O       Z   O/2 L
+
+209 Vn1  5M   P M     K M   J R    J
+209 Vn2  3Z*1   O/2   L Z*1   O/2  S
+209 Va   4Z*1   O*5/2             3L/2
+209 Vc   3S*1   O/2   P S*1   O/2  M
+
+210 Vn1  5R*1    O*3
+210 Vn2  4L*1    O/2 5R R*1     O/2 R
+210 Va   3L   4P S    L Z   5J 4Z   L
+210 Vc   3P*1    O/2  P S*1     O/2 P
+
+211 Vn1   O*3/2       4L/2 L*1   O/2 L
+211 Vn2  5S*1     O*3
+211 Va   4S     L S    P   S   M P   M
+211 Vc   3M*1     O/2  R   M*1   O/2 J
+
+212 Vn1  5P*1     O         S     O/2 P
+212 Vn2   O*3/2       5R/2  R*1   O/2 R
+212 Va   4P     S P    M    R   M R   J
+212 Vc   3R*1     O/2  J   2Z*1   O/2 L
+
+213 Vn1  5M*1     O/2  K  M*1   O/2 R
+213 Vn2  5Z*1     O/2 6D 5Z*1   O/2 Z
+213 Va   3Z   4D 3Z    L  Z   M Z   M
+213 Vc   2S*1     O/2  P  S*1   O/2 B
+
+214 Vn1  5J*1   O/2 4Z   L*1    O/2 B
+214 Vn2  5L*1   O/2  MB  MS*1   O/2 RF
+214 Va   3M   P M    R   M    P M   Z
+214 Vc   2L*1   O/2  Z  3J*1    O/2 R
+
+215 Vn1  4S*1   O/2 5M  L*1   O/2  J
+215 Vn2  5J*1   O/2 4M  R*1   O/2 3LL
+215 Va   4J   R J    L 3L   Z L    S
+215 Vc   3M*1   O/2 2S  P*1   O/2  M
+
+216 Vn1  5P*2_  P/2 M R J
+216 Vn2  3LL*4_
+216 Va   3P*4_
+216 Vc   2RL*4_
+
+217 Vn1   5R  J 4Z L S P M R
+217 Vn2  _3LL
+217 Va   _3P
+217 Vc   _2RL
+
+218 Vn1  4R*3/2 J/2 5L*2
+218 Vn2  3LL_
+218 Va   3S_
+218 Vc   2ML_
+
+219 Vn1   5L  L
+219 Vn2  _3LL
+219 Va   _3S
+219 Vc   _2ML
+
+220 Vn1  5L    6R
+220 Vn2  3LL*2 4P_
+220 Va   4P*2_  P/2 M R J
+220 Vc   2RL_
+
+221 Vn1   6P           L
+221 Vn2   3LP*4
+221 Va    4R    J 3Z L S P M R
+221 Vc   _2RL
+
+222 Vn1  5L         6J
+222 Vn2  3LS_
+222 Va   3R*3/2 J/2 4L*2
+222 Vc   2ML_
+
+223 Vn1   6M  L
+223 Vn2  _3LS
+223 Va    4L  L
+223 Vc   _2ML
+
+224 Vn1  5L     6R
+224 Vn2  5P*2_   P/2 M R J
+224 Va   3LP*4_
+224 Vc   2RL_
+
+225 Vn1   6P         L
+225 Vn2   5R  J 4Z L S P M R
+225 Va   _3LP
+225 Vc   _2RL
+
+226 Vn1  5S_         S/2 P M R
+226 Vn2  4R*3/2 J/2 5L*2
+226 Va   3LS_
+226 Vc   2ML_
+
+227 Vn1   5J  4Z L S L S P M
+227 Vn2   5L         L
+227 Va   _3LS
+227 Vc   _2ML
+
+228 Vn1  4M*3/2 K/2 6D*2
+228 Vn2  5L         4K
+228 Va   3LL*2       PL
+228 Vc   2P*2        P
+
+229 Vn1  6D    D
+229 Vn2  4K    K
+229 Va   3PL  4L
+229 Vc   3P*4
+
+230 Vn1  4L*3/2 B/2 6R*2
+230 Vn2   O         4B
+230 Va    O         4RF
+230 Vc   3Z
+
+231 Vn1  6R  R
+231 Vn2  4B  B
+231 Va   3ZR ZR
+231 Vc   4F
+
+232 Vn1  6M  P*1 S
+232 Vn2  4T  L*1 S
+232 Va   4S  P*1 M
+232 Vc   3L_
+
+233 Vn1   6L*2 5J
+233 Vn2   4P*2  S
+233 Va    4R*2  M
+233 Vc   _3L
+
+234 Vn1  5D  4Z
+234 Vn2  4L   R
+234 Va   4P   S
+234 Vc   4R_
+
+235 Vn1   5J R
+235 Vn2   4S P
+235 Va    4M L
+235 Vc   _4R
+
+236 Vn1  5D   4Z_
+236 Vn2  4L    S*1 P
+236 Va   4P    R*1 L
+236 Vc   4R*3      K*1_
+
+237 Vn1  _4Z*4_
+237 Vn2   4PL*4
+237 Va     O    3Z/2 4K P*1 P/2 3Z
+237 Vc   _4K*4
+
+238 Vn1  _4Z*2   Z
+238 Vn2   4S*2   M
+238 Va    4M*1 O S*2
+238 Vc    4M_
+
+239 Vn1   5K M
+239 Vn2   4L S
+239 Va    4P Z
+239 Vc   _4M
+
+240 Vn1  5R   J_
+240 Vn2  4B*4
+240 Va   4Z   B*1 J
+240 Vc   4F_
+
+241 Vn1  _5J*3            B*1
+241 Vn2   4JB_
+241 Va     O   3J/2 F B*1 B/2 J
+241 Vc   _4F
+
+242 Vn1   5B*2  6J
+242 Vn2  _4JB*2 3BF_
+242 Va    4F*2_  F/2 K J D
+242 Vc    2JB_
+
+243 Vn1   6F           B
+243 Vn2  _3BF*4
+243 Va    4J    D 3T B P F K J
+243 Vc   _2JB
+
+244 Vn1  5B         6D
+244 Vn2  3BP_
+244 Va   3J*3/2 D/2 4B*2
+244 Vc   2KB_
+
+245 Vn1   6K  B
+245 Vn2  _3BP
+245 Va    4B  B
+245 Vc   _2KB
+
+246 Vn1  5F          F/2 K J D
+246 Vn2  3B*2       4J
+246 Va   4B/2 P F K  F   K J D
+246 Vc   2JB
+
+247 Vn1  5J  D 4T B P F K J
+247 Vn2  4F         B
+247 Va   4J  D 3T B P F K J
+247 Vc   2JB
+
+248 Vn1  4J*3/2 D/2 5B*2
+248 Vn2  3B         4D_
+248 Va   3J*3/2 D/2 4B*2
+248 Vc   2KB_
+
+249 Vn1   5B   B
+249 Vn2  _4D  3BP
+249 Va    4B   B
+249 Vc   _2KB
+
+250 Vn1  4K*3/2 R/2 5Z*2
+250 Vn2   O         4R
+250 Va    O         3B
+250 Vc   2FB*2       FB
+
+251 Vn1  5Z   Z
+251 Vn2  4Z   R
+251 Va   3B   B
+251 Vc   3F*4
+
+252 Vn1  4B*3/2 S/2 6J*2
+252 Vn2  4M*4
+252 Va   4J*4
+252 Vc   3T
+
+253 Vn1  6J J
+253 Vn2  4T
+253 Va   4S
+253 Vc   4M
+
+254 Vn1  6K   F*1 P
+254 Vn2  5D*2 J*1 K
+254 Va   4P*2 F
+254 Vc   4L*2 B_
+
+255 Vn1   6B*2 5D
+255 Vn2   5F*2 4P
+255 Va    4F    K
+255 Vc   _4B   3B
+
+256 Vn1  4Z    T
+256 Vn2  4B    P_
+256 Va   4F    J
+256 Vc   4J*4_
+
+257 Vn1   5D  J
+257 Vn2  _4P  F
+257 Va    4K  B_
+257 Vc   _4J_
+
+258 Vn1   4Z L
+258 Vn2   4F P
+258 Va   _4B J
+258 Vc   _4J
+
+259 Vn1  4B*4
+259 Vn2  4P   M
+259 Va   4K   J
+259 Vc   4D*2 J
+
+260 Vn1  4P*2 M_
+260 Vn2  3L   B
+260 Va   4K   J
+260 Vc   3D   J
+
+261 Vn1  _4M K
+261 Vn2   4J D
+261 Va    3T K
+261 Vc    2S B
+
+262 Vn1  4K*1 O/2   K K*1 O/2 K
+262 Vn2  4D*1 O/2   D D*1 O/2 D
+262 Va   3K*1 O*5/2           L/2
+262 Vc   2B*1 O/2   L B*1 O/2 P
+
+263 Vn1  4B*1 O/2 5K K*1 O/2 K
+263 Vn2  4J*1 O/2  P L*1 O/2 B
+263 Va   3B*1 O/2  P P*1 O/2 P
+263 Vc   2M*1 O/2  K J*1 O/2 D
+
+264 Vn1  5M*1 O/2 6J J*1 O/2 J
+264 Vn2  4B*1 O/2  B B*1 O/2 B
+264 Va   3M*1 O/2  M M*1 M
+264 Vc   2J*1 J/2  M B*1 L/2 J
+
+265 Vn1  5M*1 O/2 6J J*1 O/2 J
+265 Vn2  4B*1 O/2 5M M*1 O/2 M
+265 Va   3M   J/2  M B*1 L/2 J
+265 Vc   2B*1 O*3
+
+266 Vn1  5P*1  O/2 6K K*1 O/2 K
+266 Vn2  5K*1  O/2  P P*1 O/2 P
+266 Va   3D*1  O/2 4B B*1 O/2 B
+266 Vc    O*1 2D/2  K B*1 L/2 D
+
+267 Vn1  5P*1  O/2 6K K*1 O/2 K
+267 Vn2  5K*1  O/2  P P*1 O/2 P
+267 Va   4B*1 3D/2  K B*1 L/2 D
+267 Vc   2B*1  O/2 4B B*1 O/2 B
+
+268 Vn1  6M*1  O*3
+268 Vn2  4BM*1 M/2 B 5J*1 M/2 B
+268 Va   3J*1  M/2 B 4J*1 M/2 B
+268 Vc   4B*1  O/2 B  B*1 O/2 B
+
+269 Vn1   O*1 5J/2  M  B*1  L/2 J
+269 Vn2  6J*1  O/2 4JM JM*1 O/2 JM
+269 Va   5J*1  O/2 3B  B*1  O/2 B
+269 Vc   4B*1  O/2  B  B*1  O/2 B
+
+270 Vn1  5D*1  O*3
+270 Vn2  4KP*1 D/2 K B*1 5D/2 K
+270 Va   3B*1  D/2 K B*1 4D/2 K
+270 Vc   4B*1  O/2 B B*1  O/2 B
+
+271 Vn1   O*1 5D/2  K  B*1  L/2 D
+271 Vn2  5P*1  O/2 4KP KP*1 O/2 KP
+271 Va   4P*1  O/2 3B  B*1  O/2 B
+271 Vc   4B*1  O/2  B  B*1  O/2 B
+
+272 Vn1  5J*1  4J/2 M B*1 L/2 J
+272 Vn2  4JM*1  J/2 M B*1 L/2 J
+272 Va   3B*1   J/2 M B*1 L/2 J
+272 Vc   4B*1  2J/2 M B*1 O
+
+273 Vn1  4K*1  K/2 P L*1 5D/2 4K
+273 Vn2  4K*1  K/2 P L*1 5D/2 4K
+273 Va   3K*1  K/2 P L*1 4D/2 3K
+273 Vc    O   2K/2 P L*1  O
+
+274 Vn1  4M*1 5J/2 4M P*1 5J/2 4P
+274 Vn2  4M*1 5J/2 4M P*1 5J/2 4P
+274 Va   3M*1 4J/2 3M P*1 4J/2 3P
+274 Vc    O   2M      O    P
+
+275 Vn1  4B*1 5J/2 4B L*1 5J/2 P
+275 Vn2  4B*1  J/2 3B L*1 4J/2 P
+275 Va   3B*1 4J/2 3B L*1  J/2 P
+275 Vc    O   2B      O    L
+
+276 Vn1  5D*1  K/2 B J*1 M/2 B
+276 Vn2  4D*1  K/2 B J*1 M/2 B
+276 Va   3D*1  K/2 B J*1 M/2 B
+276 Vc    O   3D     O   J
+
+277 Vn1  5K*1  P/2 B B*1 6J
+277 Vn2  4K*1  P/2 B B*1  B
+277 Va   3K*1  P/2 B B*1 4M
+277 Vc    O   3K     M   4M
+
+278 Vn1  6D*2 5L
+278 Vn2  5D*4
+278 Va   4P*4
+278 Vc   4K*4
+
+279 Vn1  5B*3 6J*1
+279 Vn2  5J*3  J*1
+279 Va   4B*3  B*1_
+279 Vc   4M*3  M*1
+
+280 Vn1   6D    J K M
+280 Vn2   5K    J D J
+280 Va   _4B*4_
+280 Vc    4P    M K J
+
+281 Vn1   6K    O*2   J*1
+281 Vn2   5D    B   P M
+281 Va   _4B*1  M   K M
+281 Vc    4B*4_
+
+282 Vn1   6D*2 5L
+282 Vn2   5K*2  D
+282 Va    4P*4
+282 Vc   _4B_
+
+283 Vn1   5B*3     6J*1
+283 Vn2   5J   P*1  M
+283 Va    4M*2 K*1  J
+283 Vc   _4B_
+
+284 Vn1   6M    K J D
+284 Vn2   5M    P M K
+284 Va    3B   4D J B_
+284 Vc   _4B*3      P*1
+
+285 Vn1   6J O*3
+285 Vn2   5J D   J  O
+285 Va   _4B P   M 3JJ
+285 Vc    4M K   J 2JJ
+
+286 Vn1   O      4P*1
+286 Vn2   O*3    4P*1
+286 Va   4D*2 3L
+286 Vab  3D*4
+286 Vc   3D*2 2L
+286 Vcb  2D
+
+287 Vn1  5D*2      J*1 O
+287 Vn2  4D*2      J*1 O
+287 Va   3DB*1 O*2     JJ*1
+287 Vc   2DB*1 O*2     JJ*1
+
+288 Vn1   O*3    5P*1
+288 Vn2   O*3    4P*1
+288 Va   4D*2 3L
+288 Vab  3D
+288 Vc   3D*2 2L
+288 Vcb  2D
+
+289 Vn1  6D*2      J*1 5B
+289 Vn2  5D*2      J*1 4B
+289 Va   3D*1  O*2      B*1
+289 Vc   2DB*1 O*2      B*1
+
+290 Vn1  6D*2 J*1 5M
+290 Vn2  5D*2 J*1 4M
+290 Va   4D*2 J*1 3M
+290 Vc   3D*2 J*1 2M
+
+291 Vn1  5B*2 L*1 J
+291 Vn2  4B*2 L*1 J
+291 Va   3B*2 L*1 J
+291 Vc   2B*2 L*1 J
+
+292 Vn1  5F*2 P*1 O/2 D
+292 Vn2  4F*2 P*1 O/2 D
+292 Va   3F*2 P*1 O/2 D
+292 Vc   2F*2 P*1 O/2 D
+
+293 Vn1  5K*1 O/2 M P*1 O/2 J
+293 Vn2  4K*1 O/2 M P*1 O/2 J
+293 Va   3K*1 O/2 M P*1 O/2 J
+293 Vc   2K*1 O/2 M P*1 O/2 J
+
+294 Vn1  5M*1 O/2 P B*1 O/2 D
+294 Vn2  4M*1 O/2 P B*1 O/2 D
+294 Va   3M*1 O/2 P B*1 O/2 D
+294 Vc   2M*1 O/2 P B*1 O/2 D
+
+295 Vn1  5K*1 O/2 M P*1 O/2 J
+295 Vn2  4K*1 O/2 M P*1 O/2 J
+295 Va   3K*1 O/2 M P*1 O/2 J
+295 Vc   2K*1 O/2 M P*1 O/2 J
+
+296 Vn1  5M*1 O/2 P B*1 O/2 D
+296 Vn2  4M*1 O/2 P B*1 O/2 D
+296 Va   3M*1 O/2 P B*1 O/2 D
+296 Vc   2M*1 O/2 P B*1 O/2 D
+
+297 Vn1  5K*1 O/2 M P*1 O/2 J
+297 Vn2  4K*1 O/2 M P*1 O/2 J
+297 Va   3K*1 O/2 M P*1 O/2 J
+297 Vc   2K*1 O/2 M P*1 O/2 J
+
+298 Vn1  5M*1 O/2 P B*1 O/2 6J
+298 Vn2  4M*1 O/2 P B*1 O/2  L
+298 Va   3M*1 O/2 P B*1 O/2  L
+298 Vc   2M*1 O/2 P B*1 O/2  L
+
+299 Vn1  5K*1 O/2 6J 5K*1 O/2 6D
+299 Vn2  4L*1 O/2  L  B*1 O/2  B
+299 Va   3L*1 O/2  P 4K*1 O/2  K
+299 Vc   2P*1 O/2  P  P*1 O/2  P
+
+300 Vn1  5M*1 O/2 6J 5M*1 O/2 6J
+300 Vn2  4B*1 O/2  B  M*1 O/2  L
+300 Va   4J*1 O/2  J  J*1 O/2  J
+300 Vc   2M*1 O/2  M  L*1 O/2  L
+
+301 Vn1  5K*1  O/2 6J  5K*1 O/2 6D
+301 Vn2  4PL*1 O/2  PL  P*1 O/2  B
+301 Va   4K*1  O/2  K   K*1 O/2  K
+301 Vc   2P*1  O/2  P   B*1 O/2  B
+
+302 Vn1  6J*1 4J/2 M B*1 L/2 J
+302 Vn2  4B*1  J/2 M B*1 L/2 J
+302 Va   4M*1 3J/2 M B*1 L/2 J
+302 Vc   2J*1  J/2 M B*1 L/2 J
+
+303 Vn1  4K*1 O*3
+303 Vn2  4K*1 O*3
+303 Va   3K*1 O*3
+303 Vc   2K*1 O*3
+
+304 Vn1   O*1 4K/2 P L*1 5D/2 4K
+304 Vn2   O*1 4K/2 P L*1 5D/2 4K
+304 Va    O*1 3K/2 P L*1 4D/2 3K
+304 Vc    O*1 2K/2 P L*1 3D/2 2K
+
+305 Vn1  4M*1 M/2 B 5J*1 4P/2 L
+305 Vn2  4M*1 M/2 B 5J*1 3L_
+305 Va   3M*1 M/2 B 4J*1 3P_
+305 Vc   2M*1 M/2 B 3J*1 2J
+
+306 Vn1   5K*1 4B/2 Z 5F*1 4L/2 5J
+306 Vn2  _3L    Z      Z   4J_
+306 Va   _3P    B      B    L_
+306 Vc    3J   2J     3J   2P
+
+307 Vn1   5P*1 4L/2 5J  L*1 4M/2 5J
+307 Vn2  _4J    L       L    M_
+307 Va   _3L   4J       J    J_
+307 Vc    3P   2P      3P   2B
+
+308 Vn1   5B*1 4B/2 5K 6D*1 4B/2 5M
+308 Vn2  _4M    K       K    M_
+308 Va   _4J    D       D    J_
+308 Vc    3B   2B      3B   2J
+
+309 Vn1   6J*1 4M/2 B 5J*1 4P/2 L
+309 Vn2  _4M   3B      B    L_
+309 Va   _4J   3M      M    P_
+309 Vc    3J   4J     3J   4J
+
+310 Vn1   5K*1 4B/2 Z 5F*1 4L/2 5J
+310 Vn2  _3L    Z      Z   4J_
+310 Va   _3P    B      B    L_
+310 Vc    3J    J     2J   3J
+
+311 Vn1   5P*1 4P/2 5J L*1 4M/2 5J
+311 Vn2  _4J    L      L    M_
+311 Va   _3L   4J      J    J_
+311 Vc    2P   3L      P    B
+
+312 Vn1   5B*1 4B/2 5K 6D*1 5M
+312 Vn2  _4M   5D       D    J_
+312 Va   _4J    K       K    J_
+312 Vc    2B   3B      2B   4J
+
+313 Vn1   5MM*4_
+313 Vn2  _5J     O*3
+313 Va   _4J     O   J O/2 K
+313 Vc    3J*4_
+
+314 Vn1  _5MM
+314 Va    4M*1 O/2 P B*1 O/2 L
+314 Vc   _3J
+
+315 Vn1  5KK
+315 Vn2   O*2     5J*1 O/2 K
+315 Va   4Z*1 O*3
+315 Vc   2Z
+
+316 Vn1  5JJ
+316 Vn2  5M*1 O/2 P B*1 O/2 L
+316 Vc   2L
+
+317 Vn1  4ZZ
+317 Vn2  5Z*1 O 4L   O/2 Z
+317 Va    O*2   3L*1 O/2 Z
+317 Vc   2B
+
+318 Vn1  4LL
+318 Vn2  5J*1 O/2 K M*1 O/2 P
+318 Va   4J*1 O/2 K M*1 O/2 P
+318 Vc   2P
+
+319 Vn1  5B*1 O      L   O
+319 Vn2  5B*1 O/2 J 4K*1 O/2 5J
+319 Va   4B*1 O/2 J 3K*1 O/2 4J
+319 Vc   2M*1 O      P   O
+
+320 Vn1  5M   O      K   O
+320 Vn2  5J*1 O/2 4J D*1 O
+320 Va   4J*1 O/2 3J D*1 O/2 4D
+320 Vc   2B   O      B   O
+
+321 Vn1   O*2  5M*1 O/2 P
+321 Va   4M*4_
+321 Vc   4J*4_
+
+322 Vn1   5B*1 O/2 L Z*1 O/2 6J
+322 Va   _4M
+322 Vc   _4J
+
+323 Vn1  6K*1 O 4L   O/2 B
+323 Vn2   O*2   4J*1 O/2 K
+323 Va   4K
+323 Vc   3Z
+
+324 Vn1  4P*1 O/2 M K*1 O/2 J
+324 Vn2  4M*1 O/2 P B*1 O/2 L
+324 Va   4J
+324 Vc   3L
+
+325 Vn1  3B*1 O 5L O/2 Z
+325 Vn2  4Z*1 O  L O/2 Z
+325 Va   3Z
+325 Vc   3B
+
+326 Vn1  6J*1 O/2 K M*1 O/2 P
+326 Vn2  5J*1 O/2 K M*1 O/2 P
+326 Va   3L
+326 Vc   3P
+
+327 Vn1  6B*1 O       L   O
+327 Vn2  5B*1 O/2  J 4K*1 O/2 5J
+327 Va   3B*1 O/2 4J 3K*1 O/2 4J
+327 Vc   3M*1 O      2P   O
+
+328 Vn1  5M   O       R   O
+328 Vn2  5J*1 O/2 4J 3L*1 O/2  L
+328 Va   4J*1 O/2  M  L*1 O/2  R
+328 Vc   2B   O/2 3B  P*1 O/2 2P
+
+329 Vn1  5R/2 4R M P S L Z 5J
+329 Vn2  4R    R R R R R R  R
+329 Va   3R    R R R R R R  R
+329 Vc   2R    R R R R R R  R
+
+330 Vn1  5R M P S L Z 6J R
+330 Vn2  4R R R R R R  R R
+330 Va   3R R R R R R  R R
+330 Vc   2R R R R R R  R R
+
+331 Vn1  6R*1 D J  K
+331 Vn2  4R*1 D J 3Z
+331 Va   3R*1 D J  B
+331 Vc   2R*1 D J  B
+
+332 Vn1  6M  B 7J 4R
+332 Vn2  4J  J  J  R
+332 Va   4J 3B  J  R
+332 Vc   3J 2B  J  R
+
+333 Vn1  5R/2 4R M P S L Z 5J
+333 Vn2  4R/2  R R R R R R  R
+333 Va   3R/2  R R R R R R  R
+333 Vc   2R/2  R R R R R R  R
+
+334 Vn1  5R M P S L Z 6J R
+334 Vn2  4R R R R R R  R R
+334 Va   3R R R R R R  R R
+334 Vc   2R R R R R R  R R
+
+335 Vn1  6R*1 D J K
+335 Vn2  4R*1 D J D
+335 Va   3R*1 D J B
+335 Vc   2R*1 D J B
+
+336 Vn1  6M  B 7J     5J
+336 Vn2  4J  J  J/2 K  M K
+336 Va   3B  B  J      B
+336 Vc   3J 2B  J     3J
+
+337 Vn1  5J   O/2   4B 5M*1   O/2 M
+337 Vn2  4M P M      K  M   J K   J
+337 Va   3B   O*5/2               B/2
+337 Vc   3J   O*5/2               J/2
+
+338 Vn1  5K*1   O/2   4B 5B*1   O/2 B
+338 Vn2  4P   B P      M  P   K M   K
+338 Va   3B*1   O*5/2               B/2
+338 Vc   3D*1   O*5/2               D/2
+
+339 Vn1  5B*1   O/2   M 6J*1   O/2 J
+339 Vn2  4M   P M     P  M   K M   J
+339 Va   3B*1   O*5/2              B/2
+339 Vc   3J*1   O*5/2              J/2
+
+340 Vn1  6D*1   O/2   D D*1   O/2 K
+340 Vn2  4P   B P     M P   M P   K
+340 Va   3B*1   O*5/2             B/2
+340 Vc   2B*1   O*5/2             B/2
+
+341 Vn1  6J*1   O/2 4B 5M*1   O/2 M
+341 Vn2  5M   P M    K  M   J K   J
+341 Va   4M   P M    K  M   J K   J
+341 Vc   3J*1   O/2  J  J*1   O/2 J
+
+342 Vn1  5K*1   O/2 4B 5B*1   O/2 B
+342 Vn2  5P   B P    M  P   K M   K
+342 Va   4P   B P    M  P   K M   K
+342 Vc   3D*1   O/2  D  D*1   O/2 D
+
+343 Vn1  5B*1   O/2 M 6J*1   O/2 J
+343 Vn2  5M   P M   P  M   K M   J
+343 Va   4M   P M   P  M   K M   M
+343 Vc   3J*1   O/2 J  J*1   O/2 J
+
+344 Vn1  6D*1   O/2 D D*1   O/2 K
+344 Vn2  5P   B P   M P   M P   K
+344 Va   4P   B P   M P   M P   P
+344 Vc   2B*1   O/2 B B*1   O/2 B
+
+345 Vn1  6J*1   O/2 J  D*1   O/2 K
+345 Vn2  5M   K M   J  P   M P   K
+345 Va   4M   P M   M  P   B P   P
+345 Vc   3J*1   O/2 J 2B*1   O/2 B
+
+346 Vn1  6J*1   O/2 J  D*1   O/2 K
+346 Vn2  5M   K M   J  P   M P   K
+346 Va   4M   P M   M  P   B P   P
+346 Vc   3J*1   O/2 J 2B*1   O/2 B
+
+347 Vn1  6K*1 4D/2 K P*1 L/2 D
+347 Vn2  5K*1 4D/2 K P*1 L/2 D
+347 Va   4P*1 3D/2 K P*1 L/2 D
+347 Vc   2B*1  D/2 K P*1 L/2 D
+
+349 Vn1   O*1 4J/2 M B*1 5J
+349 Vn2   O*1 4J/2 M B*1 5J/2 4J
+349 Va    O*1 3J/2 M B*1 4J
+349 Vc    O*1 2J/2 M B*1 3J/2 2J
+
+350 Vn1  5D*2        4L
+350 Vn2   O*3             5J/2 4J
+350 Va   4D*2        3L
+350 Vc    O*1 2J/2 P  L*1  O
+
+351 Vn1  4B*3             Z*1
+351 Vn2   O*3            5J/2 4J
+351 Va   3B*3             Z*1
+351 Vc    O   2J/2 F B*1  O
+
+352 Vn1  4T*2        S
+352 Vn2   O*3            5J/2 4J
+352 Va   3T*2        S
+352 Vc    O   2J/2 P T*1  O
+
+353 Vn1  4P*3            5L*1
+353 Vn2   O*3            5J/2 4J
+353 Va   3P*3            4L*1
+353 Vc    O   2J/2 P L*1  O
+
+354 Vn1  5B*2        P
+354 Vn2   O*3            5J/2 4J
+354 Va   4B*2        P
+354 Vc    O   2J/2 F B*1  O
+
+355 Vn1  5F          R
+355 Vn2   O*3            5J/2 4J
+355 Va   4F          R
+355 Vc    O   2J/2 F B*1  O
+
+356 Vn1  5J          4Z
+356 Vn2   O*3             5J/2 4J
+356 Va   4J          3Z
+356 Vc    O   2J/2 F  B*1  O
+
+357 Vn1  4L          B
+357 Vn2   O*3            5J/2 4J
+357 Va   3L          B
+357 Vc    O   2J/2 P L*1  O
+
+358 Vn1  4P*3            5L*1
+358 Vn2   O*3            5J/2 4J
+358 Va   3P*3            4L*1
+358 Vc    O   2J/2 P L*1  O
+
+359 Vn1  5B*2        P
+359 Vn2   O*3            5J/2 4J
+359 Va   4B*2        P
+359 Vc    O   2J/2 F B*1  O
+
+360 Vn1  5F          R
+360 Vn2   O*3            5J/2 4J
+360 Va   4F          R
+360 Vc    O   2J/2 F B*1  O
+
+361 Vn1  5J          4Z
+361 Vn2   O*3             5J/2 4J
+361 Va   4J          3Z
+361 Vc    O   2J/2 P  L*1  O
+
+362 Vn1  4L          L
+362 Vn2   O*3            5R/2 4R
+362 Va   3PL         PL
+362 Vc    O   2R/2 P L*1  O
+
+363 Vn1  4PL*4_
+363 Vn2  4DK*4_
+363 Va   3PL*4_
+363 Vc    O     2D/2 K P*1 L/2 D
+
+364 Vn1  _4PL
+364 Vn2  _4DK
+364 Va   _3PL
+
+365 Vn1  4PL_
+365 Vn2  4DK_
+365 Va   3PL_
+365 Vc    O*1 2D/2 K P*1 L/2 D
+
+366 Vn1  _4PL
+366 Vn2  _4DK
+366 Va   _3PL
+
+367 Vn1  4B*2          P*1 O/2 B
+367 Vn2  4R*1  J       J   O/2 F
+367 Va   3F*2          P*1 O
+367 Vc    O*1 2Z/2 3J 2L*1 O/2 B
+
+368 Vn1  4L*1 O/2  Z 5J*1 O/2 R
+368 Vn2  4P*1 O/2 3Z  L*1 O/2 B
+368 Va   3L   O/2  B  P*1 O/2 F
+368 Vc   2P*1 O/2 4J  J*1 O/2 J
+
+369 Vn1  5J*1 O*3
+369 Vn2  3L*1 O*3
+369 Va   3P*1 O   4J O/2 3Z
+369 Vc   4J*4
+
+370 Va  3L*1 O/2 B L*1 O/2 P
+370 Vc  4P
+
+371 Vn2   O*2        5J*1 O/2 4Z
+371 Va   3J*4
+371 Vc   4F*1 2J/2 F  B*1 J/2  P
+
+372 Vn1   O*1 4P/2 Z 5J*1 4J/2 L
+372 Vn2  4L*1  O/2 B  L*1  O/2 P
+372 Va   3P
+372 Vc   2L*1  O*3
+
+373 Vn1  4B*1  O     6J   O/2 5Z
+373 Vn2  5J*4
+373 Va   3F*1  O*3
+373 Vc    O*1 2J/2 F  B*1 J/2  P
+
+374 Vn1  5L*1  O/2 B  L*1  O/2 P
+374 Vn2  5P
+374 Va    O*1 3P/2 Z 4J*1 3P/2 L
+374 Vc   2L*1  O*3
+
+375 Vn1  5J*4
+375 Vn2  5F*1 4J/2 F  B*1 O
+375 Va   3B*1  O*2        J/2  P
+375 Vc    O*2        3J*1 O/2 2Z
+
+376 Vn1  5P
+376 Vn2   O   4P/2 Z 5J*1 O
+376 Va   3L*1  O*2        J/2 L
+376 Vc   2L*1  O/2 B  L*1 O/2 P
+
+377 Vn1  5F*1 O     6J    O/2 5Z
+377 Vn2   O*3            4J/2  P
+377 Va   3B*1 J/2 F  B*1  O
+377 Vc   2J*4
+
+378 Vn1  5L*1  O/2 B  L*1 O/2 P
+378 Vn2  4L*1  O*2        J/2 L
+378 Va    O   3P/2 Z 4J*1 O
+378 Vc   2P
+
+379 Vn1  5B*1 O*3
+379 Vn2  4B*1 O     5J   O/2 4Z
+379 Va   4J*4
+379 Vc   2F*1 J/2 F  B*1 J/2  P
+
+380 Vn1   O*1 4P/2 Z 5J*1 4P/2 L
+380 Vn2  4L*1  O/2 B  L*1  O/2 P
+380 Va   4P
+380 Vc   2L*1  O*3
+
+381 Vn1  5J*1 O     6J    O/2 5Z
+381 Vn2  4B*1 J/2 F  B*1  O
+381 Va   4F*1 O*2        3J/2  B
+381 Vc   2J*4
+
+382 Vn1  5L*1  O/2 B  L*1 O/2 P
+382 Vn2   O   4P/2 Z 5J*1 O
+382 Va   3L*1  O*2        J/2 L
+382 Vc   2P
+
+383 Vn1  5JB*4_
+383 Va   3JB*4_
+383 Vc   2J*1   O/2 3D J*1 O/2 K
+
+384 Vn1  _5JB_
+384 Va   _3JB_
+384 Vc    3F*1 O/2 P B*1 O/2 4D
+
+385 Vn1  _5JB_
+385 Vn2   4F   O/2 P B*1 O/2 5D
+385 Va   _3JB_
+385 Vc    4J*1 O*3
+
+386 Vn1  _5JB*1  O/2 6J   F*1 O/2 B
+386 Vn2   5J*1   O/2  J   F*1 O/2 B
+386 Va   _3JB*1  O/2 4J   F*1 O/2 B
+386 Vc     O*3/2     2J/2 F*1 O/2 B
+
+387 Vn1  7J*1 O 4JBFJ JBFJ
+387 Vn2  6J*1 O 3BFJ  BFJ
+387 Va   5J*1 O 3JBFJ JBFJ
+387 Vc   3J*1 O 2J    J
+
+388 Vn1  4JBFJ O*3
+388 Vn2  3BFJ  O*3
+388 Va   3JBFJ O*3
+388 Vc   2J    O*3

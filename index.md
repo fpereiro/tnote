@@ -119,8 +119,9 @@ As for the notes, this is how you write them:
    2. If there's no overlap between two notes in different voices, then the note that starts later should be pushed to the right until its starting voice avoids overlap with the other note.
    - In other words: *notes from different voices that are aligned start at the same time; and notes from different voices that overlap graphically must also overlap in sound.* For rule #1, the reverse is also true: if two notes start at the same time, they should be aligned; but for rule #2, it is possible for two notes that overlap in time to not overlap in space; however *the converse cannot be true*.
 
-The notes in a tnote voice can be abridged in the following ways, both within a bar and across bars:
-   - If the previous note in the same voice has the same octave, the octave can be omitted. For a chord, the octave that carries over is that of its lowest note.
+The notes in a tnote voice can be abridged in the following ways:
+   - Within a bar, if the previous note in the same voice has the same octave, the octave can be omitted. For a chord, the octave that carries over is that of its lowest note.
+   - The octave never carries over from one bar to the next: the first note of each voice in each bar must always have its octave, even if it is the same as that of the last note in the previous bar. If a bar starts with rests, the octave goes on its first note. This way, every bar can be read on its own.
    - If the previous note in the same voice has the same value (duration), the value can be omitted.
    - Rests don't change the octave that carries over.
    - Nothing carries over from one section to the next: the first note of each voice in a section must have both octave and value.
