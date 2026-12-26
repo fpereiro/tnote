@@ -18,7 +18,9 @@ tnote uses Keith Horwood's amazing [audiosynth library](https://github.com/keith
 
 ## Demo
 
-To be uploaded.
+The opening of Bach's Prelude & Fugue I (BWV 846), played in the tnote interface.
+
+<video src="demo/tnote-demo.mp4" poster="demo/tnote-demo.jpg" controls playsinline preload="metadata" width="100%"></video>
 
 ## Notational principles
 
