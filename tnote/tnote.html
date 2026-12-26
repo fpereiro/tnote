@@ -992,8 +992,9 @@
       });
    });
 
-   var initial = new URLSearchParams (location.search).get ('file');
-   if (initial) load (initial);
+   // With no file in the address, the first prelude of the Well-Tempered Clavier is loaded.
+   var DEFAULT = 'https://raw.githubusercontent.com/' + REPO + '/master/music/Bach-BVW846-WTC1-1.txt';
+   load (new URLSearchParams (location.search).get ('file') || DEFAULT);
 }) ();
 </script>
 </body>
