@@ -295,9 +295,9 @@ bpb            4
 
               6   7    8    9     0   9 8   0
  7 R1   O/2  5D   R    M    F*3/4 S/8 F M/2 L
- 7 R2 _4S*1       O         O*2
+ 7 R2 _4S         O         O*2
         5              5    5    5      4     5   4
- 7 L1  3S*1       O/2 3S    L    Z     4D*3/4 R/8 D
+ 7 L1  3S         O/2 3S    L    Z     4D*3/4 R/8 D
         3   4 3 2 3 4  3  2 1    3      3   2
  7 L2  3M/4 F M R D R  D 2Z L/2 3R      L   P
 
@@ -313,12 +313,12 @@ bpb            4
                6   7    8    6          7   6  5    8
  9 R2   O/2   4S   L    Z   5D*3/4      R/8 D 4Z/2 5M
                    5              3  4  2      3 2  1  3
- 9 L1 _4M*1        R         D/4 3Z 4D 3L     4M R  D 3Z
+ 9 L1 _4M          R         D/4 3Z 4D 3L     4M R  D 3Z
         2   3  4 5 4  3 2 1  4
  9 L2  3L/4 Z 4D R D 3Z L S 4D/2     O         O*1
 
                     0           0   9 8 7 9 0 9  8
-10 R1 _5S*1         P           S/4 F M R D R D 4Z
+10 R1 _5S           P           S/4 F M R D R D 4Z
         6      8        9  8 7  6             6
 10 R2  4L/2   5R_   R/4 M  R D 4Z/2   O   O  4R
         4    2 3  4 5   4  3 2  1
@@ -352,13 +352,13 @@ bpb            4
 13 L2 _3M/2   R*1         M/2 F   M/4  R M*1
 
         6
-14 R1  4L*1    O      O*2
+14 R1  4L      O      O*2
              6 7    8 9     0   9 8   0
 14 R2   O/2 4D R    M F*3/4 S/8 F M/2 L
         5           1 2 3         4     5   4
-14 L1  3L*1    O/2 3S L Z        4D*3/4 R/8 D
+14 L1  3L      O/2 3S L Z        4D*3/4 R/8 D
         1
-14 L2  2L*1    O      O*2
+14 L2  2L      O      O*2
 
         7    9      0 9 8 8   90       678  9
 15 R1  4R/2  S_ S/4 L S F M/2 MS       RPL  Z
@@ -415,7 +415,7 @@ bpb            4
         9     0     9     0   9  8     0   8   9
 21 R1  4L/2   Z    5D*3/4 R/8 D 4Z/2  5M  4L  5R_
         7           6                7 6 7 6 7 6 7
-21 R2  4M*1         R_           R/4 L S F M S F L
+21 R2  4M           R_           R/4 L S F M S F L
             5 4   5 4 3 4 2            2   3   5
 21 L1 _4D/4 R D  3Z L S L P/4    S/2   Z  4D   R
               2   3 2   1        1
@@ -424,23 +424,23 @@ bpb            4
             0 9 8     7   8 9 0  8 9 0 9 8   7 9 8
 22 R1 _5R/4 M R D    4Z  5D R M  F S L S F   M R D
         6             6   7 6    6       6     6
-22 R2  4S*1_          S/4 L T/2 5D*1     R/2  4S
+22 R2  4S_            S/4 L T/2 5D*1     R/2  4S
         4       5   4 3     5    2   4       5 4 3
 22 L1  4M*3/4   F/8 M R/2   S    D   F_  F/4 S F M
                                  1       1     2
 22 L2 _3S*2                      L*1     Z/2  4D
 
         8         9   0         0        9
-23 R1  4Z*1      5D/2 R    4S  5D*1     4Z/2
+23 R1  4Z        5D/2 R    4S  5D*1     4Z/2
         7             7         7   6
 23 R2  4S*3/2        4F/2_  F   M   R*1
         5         6   6         5   5
-23 L1  4R*1       M/2 R_    R  3S   S*1_
+23 L1  4R         M/2 R_    R  3S   S*1_
         2   4 3 2   4 3  2  1 2 4 4      1
 23 L2  3F/4 L S F M R D 2Z 3D R M F O/2 2S
 
         0      9   9    8  0            9
-24 R1  5D*1   4Z/2 T    L 5R*1          D/2
+24 R1  5D     4Z/2 T    L 5R*1          D/2
         6   8      7       6        7   8
 24 R2  4M/2 L*1    S/2_ S  F        S   L
                2   3    4     5   4 3   5
@@ -467,6 +467,6 @@ bpb            4
             6 7 8 9   0 8        9    0
 27 R1 _5F/8 D R M F/4 S L*3/4    Z/4 6D*2^
         5                    7  6     67
-27 R2  4L*1             O/4 5F 5R/2   MS*2^
+27 R2  4L               O/4 5F 5R/2   MS*2^
 27 L1  4D*4^
 27 L2 _3D*4^

@@ -116,7 +116,9 @@
          var used = {};
 
          // The octave does not carry over between bars: the first note of each voice line must have its own.
+         // Neither does the value: the first note of each voice line has its own, or else lasts one beat.
          var firstNote = true;
+         durations [voice] = [1, 1];
          var tokenRegex = /\S+/g, t;
          while ((t = tokenRegex.exec (m [3]))) {
             var token = t [0], column = offset + t.index;
@@ -129,10 +131,6 @@
 
             if (octaveMark) octaves [voice] = parseInt (octaveMark);
             if (durationMark) durations [voice] = parseDuration (durationMark);
-            if (! durations [voice]) {
-               warn (lineNumber, 'note "' + token + '" in bar ' + bar + ' ' + voice + ' has no duration, and none to carry over');
-               durations [voice] = [1, 1];
-            }
             var beats = durations [voice];
             var letterColumn = column + p [1].length + p [2].length;
 
@@ -144,7 +142,8 @@
                section: sections.length - 1, bar: bar, voice: voice,
                timeFrac: add (barStart, time), beatsFrac: beats,
                text: token, tieIn: tieIn, octaveMark: octaveMark, letters: letters, durationMark: durationMark,
-               tieOut: tieOut, ornaments: ornaments, rest: letters === 'O', octaves: [], fingers: [], ornamentFingers: []
+               tieOut: tieOut, ornaments: ornaments, rest: letters === 'O', octaves: [], fingers: [], ornamentFingers: [],
+               line: lineNumber, column: letterColumn, from: column, to: column + token.length
             };
             tokens.push (tok);
 
@@ -229,6 +228,33 @@
          }
       });
 
+      // Layout. Within a bar, notes (and rests) of different voices that start together must have their pitch letters
+      // in the same column, and notes in the same column must start together. A note that starts later must be further
+      // right, and two notes that overlap on the page must also overlap in time.
+      var byBar = {};
+      tokens.forEach (function (t) {
+         var key = t.section + ' ' + t.bar;
+         (byBar [key] = byBar [key] || []).push (t);
+      });
+      var describe = function (t) {return t.voice + ' "' + t.text + '" (line ' + t.line + ')'};
+      for (var key in byBar) {
+         var list = byBar [key];
+         for (var a = 0; a < list.length; a++) {
+            for (var b = a + 1; b < list.length; b++) {
+               var x = list [a], y = list [b];
+               if (x.voice === y.voice) continue;
+               var order = num (x.timeFrac) - num (y.timeFrac), at = 'bar ' + x.bar + ': ' + describe (x) + ' and ' + describe (y);
+               var xEnd = add (x.timeFrac, x.beatsFrac), yEnd = add (y.timeFrac, y.beatsFrac);
+               var inTime = num (x.timeFrac) < num (yEnd) && num (y.timeFrac) < num (xEnd);
+               var onPage = x.from < y.to && y.from < x.to;
+               if (order === 0 && x.column !== y.column) warnings.push (at + ' start together but are not aligned');
+               else if (order !== 0 && x.column === y.column) warnings.push (at + ' are aligned but do not start together');
+               else if (order !== 0 && (order < 0) !== (x.column < y.column)) warnings.push (at + ': the one that starts later is not further right');
+               else if (onPage && ! inTime) warnings.push (at + ' overlap on the page but not in time');
+            }
+         }
+      }
+
       // Times in seconds; sections play one after another.
       var start = 0;
       sections.forEach (function (s, i) {
@@ -264,7 +290,7 @@
             start: s.start + num (t.timeFrac) * seconds, duration: num (t.beatsFrac) * seconds,
             text: t.text, tieIn: t.tieIn, octaveMark: t.octaveMark, letters: t.letters, durationMark: t.durationMark,
             tieOut: t.tieOut, ornaments: t.ornaments, rest: t.rest, octaves: t.octaves, fingers: t.fingers,
-            ornamentFingers: t.ornamentFingers
+            ornamentFingers: t.ornamentFingers, line: t.line, column: t.column
          };
       });
 

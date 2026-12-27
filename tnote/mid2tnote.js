@@ -24,8 +24,9 @@
 //    grid unit become chords; legato overlaps of one unit are trimmed; remaining polyphony goes to extra voices
 //    (suffixes a, b...), and voices with only a few notes are folded back into a sibling.
 // 6. Bars: downbeats are placed where low notes and kick drums fall most; a pickup is padded with rests.
-// 7. Output: octave and duration are written on the first note of each voice in each bar, then only when they
-//    change; pitch letters of notes that start together are aligned in the same column.
+// 7. Output: octave and duration are written on the first note of each voice in each bar (the duration only when
+//    it is not one beat), then only when they change; pitch letters of notes that start together are aligned in the
+//    same column.
 //
 // The result parses with parse.js; check its warnings, and listen to it, before trusting it.
 
@@ -320,7 +321,7 @@
             if (t < b1) tokens.push ({at: t, rest: true, u: b1 - t});
             var lastOctave = null, lastDuration = null;
             tokens.forEach (function (k, i) {
-               var d = durationMark (k.u), dm = i === 0 || d !== lastDuration ? d : '';
+               var d = durationMark (k.u), dm = i === 0 ? (d === '*1' ? '' : d) : d !== lastDuration ? d : '';
                lastDuration = d;
                if (k.rest) return k.pre = '', k.post = 'O' + dm;
                var ch = chord (k.g.pitches);

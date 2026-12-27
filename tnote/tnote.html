@@ -227,6 +227,36 @@
    .keys .w { width: 16px; height: 32px; background: #fff; border: 1px solid #d8d0c2; }
    .keys .b { width: 10px; height: 20px; background: var(--ink); z-index: 1; }
    .keys .on { background: var(--c) !important; }
+   .keys .home {
+      align-self: flex-start; margin: 10px 0 0 18px; font-size: 13px; padding: 3px 8px; text-decoration: none;
+      border: 1px solid var(--ink); border-radius: 4px; background: var(--ink); color: var(--paper);
+   }
+
+   /* shown while the score is being drawn, which for a long piece on staves takes a few seconds */
+   .busy {
+      position: fixed; inset: 0; z-index: 10; display: none; align-items: center; justify-content: center;
+      background: rgba(251, 248, 242, .75); cursor: progress;
+   }
+   body.isbusy .busy { display: flex; }
+   .busy div {
+      display: flex; align-items: center; gap: 14px; padding: 18px 26px; border-radius: 8px;
+      background: var(--paper); border: 1px solid var(--faint); box-shadow: 0 10px 40px rgba(31, 28, 24, .16);
+      font-size: 17px; font-style: italic;
+   }
+   .busy span {
+      width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--faint); border-top-color: var(--ink);
+      animation: spin .8s linear infinite;
+   }
+   @keyframes spin { to { transform: rotate(360deg); } }
+
+   /* d'Arezzo mode: each bar on its own staves */
+   /* the bars follow one another on each line, like the measures of a system */
+   body.staffmode .bar { display: inline-flex; vertical-align: top; gap: 2px; padding: 10px 6px 4px 0; border-bottom: 0; overflow: visible; }
+   body.staffmode .barno { flex: none; width: auto; font-size: 13px; padding-top: 0; }
+   .staff { flex: none; }
+   .staff svg { display: block; overflow: visible; }
+   .staff .abcjs-note, .staff .abcjs-rest { cursor: pointer; }
+   .staff .playing, .staff .playing path { fill: var(--tie); color: var(--tie); }
    @media (max-height: 860px) {
       .keys { gap: 3px; }
       .keys .oct8, .keys .w { height: 24px; }
@@ -253,6 +283,8 @@
 <main id="music"></main>
 </div>
 
+<div class="busy"><div><span></span><em id="busytext"></em></div></div>
+
 <div class="dock" id="dock">
    <div class="load">
       <select id="pieces" title="Pieces in the tnote repository on GitHub"><option value="">Pieces…</option></select>
@@ -275,10 +307,12 @@
       <label><input type="checkbox" id="t-col" checked> octave colours</label>
       <label><input type="checkbox" id="t-fing"> fingering</label>
       <label title="Write the twelve notes as 1 2 3 4 5 6 7 8 9 A B C, from D (C) upwards"><input type="checkbox" id="t-num"> numbers</label>
+      <label title="Show the score in classical notation, on staves"><input type="checkbox" id="t-staff"> d'Arezzo mode</label>
    </div>
 </div>
 
 <script src="parse.js"></script>
+<script src="darezzo.js"></script>
 <script>
 (function () {
    var $ = function (id) {return document.getElementById (id)};
@@ -315,6 +349,7 @@
       barno.title = 'Play from here';
       barno.addEventListener ('click', function () {Player.from (bar.start)});
       wrap.appendChild (barno);
+      if (staffMode) return renderStaffBar (bar, section, wrap);
 
       var barStart = (bar.n - 1) * section.bpb;
       var keys = {};
@@ -392,7 +427,94 @@
       return wrap;
    };
 
+   // *** D'AREZZO MODE ***
+   // The same bars drawn on staves by abcjs, from the ABC notation that darezzo.js writes for each of them. The notes
+   // drawn for a token become its cells, so that playback lights them up and clicking them plays, as in the letters.
+
+   var staffMode = false;
+   var ABCJS_URL = 'https://cdn.jsdelivr.net/npm/abcjs@6.7.3/dist/abcjs-basic-min.js';
+   var loadAbcjs = function (cb) {
+      if (window.ABCJS) return cb ();
+      var s = el ('script');
+      s.src = ABCJS_URL;
+      s.onload = cb;
+      s.onerror = function () {
+         setStatus ('Could not load abcjs, which draws the staves', true);
+         $('t-staff').checked = false;
+         document.body.classList.remove ('isbusy');
+      };
+      document.head.appendChild (s);
+   };
+
+   var stage = null, staffRoom = 600;
+   var staging = function () {
+      if (! stage) {
+         stage = el ('div');
+         stage.style.cssText = 'position: absolute; left: -10000px; top: 0; width: 5000px; height: 100px; visibility: hidden; contain: strict;';
+         document.body.appendChild (stage);
+      }
+      return stage;
+   };
+   // The widest a bar can be: the width of a page, less the bar number.
+   var measureRoom = function () {
+      var pages = $('pages'), cs = getComputedStyle (pages);
+      staffRoom = pages.clientWidth - parseFloat (cs.paddingLeft) - parseFloat (cs.paddingRight) - 70;
+   };
+
+   // Shows the loading box, lets the browser paint it, then does the work (which blocks the page) and takes the box away.
+   var busy = function (text, fn) {
+      $('busytext').textContent = text;
+      document.body.classList.add ('isbusy');
+      requestAnimationFrame (function () {
+         setTimeout (function () {
+            try {fn ()}
+            finally {document.body.classList.remove ('isbusy')}
+         }, 0);
+      });
+   };
+
+   var renderStaffBar = function (bar, section, wrap) {
+      var r = tnote.darezzo.toAbc (bar, section.bpb, section.layout, bar.n === section.firstBar);
+      var onsets = {};
+      bar.voices.forEach (function (v) {v.tokens.forEach (function (t) {onsets [Math.round (t.time * Q)] = true})});
+      var box = el ('div', 'staff');
+      wrap.appendChild (box);
+      // abcjs measures what it draws, so the bar is drawn in a hidden box of its own, where measuring it doesn't lay out
+      // the rest of the page; whoever called renderBar then moves it to its place.
+      staging ().appendChild (wrap);
+      var tune = ABCJS.renderAbc (box, r.abc, {
+         add_classes: true, staffwidth: Math.max (140, Math.min (staffRoom, 60 + 28 * Object.keys (onsets).length)),
+         paddingtop: 0, paddingbottom: 0, paddingleft: 0, paddingright: 0
+      }) [0];
+      tune.lines.forEach (function (line) {
+         (line.staff || []).forEach (function (staff) {
+            staff.voices.forEach (function (voice) {
+               voice.forEach (function (e) {
+                  var t = r.map [e.startChar];
+                  if (! t || ! e.abselem) return;
+                  (e.abselem.elemset || []).forEach (function (node) {
+                     node.addEventListener ('click', function (ev) {
+                        if (ev.shiftKey) {if (! t.rest) Player.token (t); return;}
+                        Player.from (t.start);
+                     });
+                     var title = document.createElementNS ('http://www.w3.org/2000/svg', 'title');
+                     title.textContent = 'Click to play from here, shift-click to hear it alone\n' + t.text;
+                     node.appendChild (title);
+                     t.cells.push (node);
+                  });
+               });
+            });
+         });
+      });
+      return wrap;
+   };
+
    var render = function (piece) {
+      piece.tokens.forEach (function (t) {t.cells = []});
+      piece.sections.forEach (function (s, i) {
+         s.layout = tnote.darezzo.layout (piece, i);
+         s.firstBar = Math.min.apply (null, piece.tokens.filter (function (t) {return t.section === i}).map (function (t) {return t.bar}));
+      });
       var meta = piece.meta;
       $('author').textContent = meta.author || '';
       $('title').textContent  = meta.title || 'Untitled';
@@ -425,12 +547,15 @@
             piece.warnings.map (function (x) {return '<li>' + esc (x) + '</li>'}).join ('') + '</ul>';
          music.appendChild (w);
       }
-      var all = [];
+      // Everything goes into the page at once, so that the page is laid out once.
+      var all = [], frag = document.createDocumentFragment ();
+      if (staffMode) measureRoom ();
       sections.forEach (function (S) {
-         music.appendChild (el ('h2', 'section-title', esc (S.s.title)));
-         music.appendChild (el ('div', 'section-meta', '♩ = ' + S.s.bpm + ' &nbsp;·&nbsp; ' + S.s.bpb + ' beats per bar &nbsp;·&nbsp; ' + S.s.bars + ' bars'));
-         S.bars.sort (function (a, b) {return a.n - b.n}).forEach (function (bar) {music.appendChild (renderBar (bar, S.s)); all.push (bar)});
+         frag.appendChild (el ('h2', 'section-title', esc (S.s.title)));
+         frag.appendChild (el ('div', 'section-meta', '♩ = ' + S.s.bpm + ' &nbsp;·&nbsp; ' + S.s.bpb + ' beats per bar &nbsp;·&nbsp; ' + S.s.bars + ' bars'));
+         S.bars.sort (function (a, b) {return a.n - b.n}).forEach (function (bar) {frag.appendChild (renderBar (bar, S.s)); all.push (bar)});
       });
+      music.appendChild (frag);
       return all;
    };
 
@@ -462,6 +587,10 @@
          }
          box.appendChild (row);
       }
+      var home = el ('a', 'home', 'Home');
+      home.href = 'https://fpereiro.github.io/tnote/';
+      home.title = 'The tnote homepage';
+      box.appendChild (home);
 
       var held = null, release = null;
       var up = function () {
@@ -478,7 +607,7 @@
          Keyboard.on (held);
       };
       box.addEventListener ('pointerdown', function (e) {
-         if (e.button !== 0) return;
+         if (e.button !== 0 || e.target === home) return;
          e.preventDefault ();
          press (e.target);
       });
@@ -645,6 +774,7 @@
          // Moves where playback will start, without playing.
          seek: function (seconds) {pause (); pos = seconds},
          isPlaying: function () {return playing},
+         stop: function () {pause ()},
          // A key of the keyboard: sounds until the function it returns is called, then dies away quickly.
          press: function (pitch) {
             init ();
@@ -718,13 +848,14 @@
 
       // Bars in score order; the repeated bars are recomputed whenever the layout changes.
       var bars = [];
+      var live = function (e) {return e.isConnected};
+      var prune = function (b) {
+         b.els = b.els.filter (live);
+         b.voices.forEach (function (v) {v.tokens.forEach (function (t) {t.cells = t.cells.filter (live)})});
+      };
       var layout = function () {
          main.querySelectorAll ('.bar.repeat').forEach (function (e) {e.remove ()});
-         var live = function (e) {return e.isConnected};
-         bars.forEach (function (b) {
-            b.els = b.els.filter (live);
-            b.voices.forEach (function (v) {v.tokens.forEach (function (t) {t.cells = t.cells.filter (live)})});
-         });
+         bars.forEach (prune);
          var i = 0;
          for (var k = 1; k < count (); k++) {
             while (i < bars.length && pageOf (bars [i].els [0]) < k) i++;
@@ -736,7 +867,10 @@
             // Insert before whatever starts the page: the bar, or the title of its section.
             var first = bars [i].els [0];
             while (first.previousElementSibling && pageOf (first.previousElementSibling) >= k) first = first.previousElementSibling;
-            first.parentNode.insertBefore (renderBar (before, before.section, true), first);
+            var repeat = renderBar (before, before.section, true);
+            first.parentNode.insertBefore (repeat, first);
+            // A repeat shorter than the bar that didn't fit can end up on the page before: then there is none.
+            if (pageOf (repeat) < k) {repeat.remove (); prune (before);}
          }
       };
 
@@ -894,7 +1028,13 @@
             sectionIn.className = p.sections.length > 1 ? '' : 'single';
             if (bars.length) show (bars [0]);
          },
-         bar: show
+         bar: show,
+         // The score was drawn again: the same bar, in its new drawing.
+         redraw: function (b) {
+            bars = b;
+            var same = current && bars.filter (function (x) {return x.section === current.section && x.n === current.n}) [0];
+            if (same || bars.length) {Pager.show (same || bars [0]); show (same || bars [0]);}
+         }
       };
    }) ();
 
@@ -906,16 +1046,21 @@
       return m ? 'https://raw.githubusercontent.com/' + m [1] + '/' + m [2] + '/' + m [3] : url;
    };
 
+   var shown = null;
    var show = function (text, name) {
       var piece;
       try {piece = tnote.parse (text)}
       catch (error) {return setStatus ('Could not parse ' + name + ': ' + error.message, true)}
-      document.body.classList.remove ('nopiece');
-      var bars = render (piece);
-      Pager.load (bars);
-      Player.load (piece);
-      Controls.load (piece, bars);
-      setStatus (name + ' · ' + piece.notes.length + ' notes' + (piece.warnings.length ? ' · ' + piece.warnings.length + ' warnings' : ''));
+      var draw = function () {
+         document.body.classList.remove ('nopiece');
+         shown = piece;
+         var bars = render (piece);
+         Pager.load (bars);
+         Player.load (piece);
+         Controls.load (piece, bars);
+         setStatus (name + ' · ' + piece.notes.length + ' notes' + (piece.warnings.length ? ' · ' + piece.warnings.length + ' warnings' : ''));
+      };
+      staffMode ? busy ('Drawing the staves…', draw) : draw ();
    };
 
    var load = function (url) {
@@ -992,8 +1137,37 @@
       });
    });
 
+   // The mode is kept in the address (?staff=1), so that a link opens the piece in it.
+   $('t-staff').addEventListener ('change', function (e) {
+      var on = e.target.checked, q = new URLSearchParams (location.search);
+      if (on) q.set ('staff', '1'); else q.delete ('staff');
+      history.replaceState (null, '', '?' + q.toString ());
+      // The box goes up at once, also while abcjs is downloaded the first time.
+      var text = on ? 'Drawing the staves…' : 'Writing the letters…';
+      if (shown) {$('busytext').textContent = text; document.body.classList.add ('isbusy');}
+      loadAbcjs (function () {
+         if ($('t-staff').checked !== on) return;
+         staffMode = on;
+         if (! shown) {
+            document.body.classList.toggle ('staffmode', on);
+            return document.body.classList.remove ('isbusy');
+         }
+         busy (text, function () {
+            document.body.classList.toggle ('staffmode', on);
+            Player.stop ();
+            var bars = render (shown);
+            Pager.load (bars);
+            Controls.redraw (bars);
+         });
+      });
+   });
+
    // With no file in the address, the first prelude of the Well-Tempered Clavier is loaded.
    var DEFAULT = 'https://raw.githubusercontent.com/' + REPO + '/master/music/Bach-BVW846-WTC1-1.txt';
+   if (new URLSearchParams (location.search).get ('staff')) {
+      $('t-staff').checked = true;
+      $('t-staff').dispatchEvent (new Event ('change'));
+   }
    load (new URLSearchParams (location.search).get ('file') || DEFAULT);
 }) ();
 </script>

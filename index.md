@@ -124,9 +124,10 @@ As for the notes, this is how you write them:
 The notes in a tnote voice can be abridged in the following ways:
    - Within a bar, if the previous note in the same voice has the same octave, the octave can be omitted. For a chord, the octave that carries over is that of its lowest note.
    - The octave never carries over from one bar to the next: the first note of each voice in each bar must always have its octave, even if it is the same as that of the last note in the previous bar. If a bar starts with rests, the octave goes on its first note. This way, every bar can be read on its own.
-   - If the previous note in the same voice has the same value (duration), the value can be omitted.
+   - Within a bar, if the previous note in the same voice has the same value (duration), the value can be omitted.
+   - The value doesn't carry over from one bar to the next either: the first note (or rest) of each voice in each bar must have its value, unless that value is one beat (`*1`). A first note without a value lasts one beat.
    - Rests don't change the octave that carries over.
-   - Nothing carries over from one section to the next: the first note of each voice in a section must have both octave and value.
+   - Nothing carries over from one section to the next.
    - Abridged notation is the default, but it is entirely optional. It is important to understand that the abridged notation is designed to *not* generate any ambiguities.
    - Besides being shorter, the abridged notation allows to see more clearly the changes in octave and duration between notes.
 
